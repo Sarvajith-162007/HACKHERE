@@ -1,0 +1,175 @@
+{
+  "schema_version": "3.text.1",
+  "generated_at_utc": "2026-12-20T04:37:55+00:00",
+  "approved_licence_policy": [
+    "CC-BY",
+    "CC-BY-SA",
+    "CC0"
+  ],
+  "species_count": 22,
+  "total_manifest_records": 370,
+  "total_valid_records": 89,
+  "total_excluded_licence_records": 281,
+  "duplicate_profiles_removed": 0,
+  "species_profiles_count": 25,
+  "taxonomy_rows_count": 64,
+  "habitats_and_distribution_rows": 449,
+  "vernacular_and_synonyms_rows": 524,
+  "conservation_pointer_rows": 22,
+  "taxonomy_conflicts_flagged": {
+    "oreochromis_niloticus": [
+      "order_mismatch:[('Catalogue_of_Life', 'cichliformes'), ('GBIF_Backbone', 'perciformes')]"
+    ],
+    "etroplus_suratensis": [
+      "order_mismatch:[('Catalogue_of_Life', 'cichliformes'), ('GBIF_Backbone', 'perciformes')]"
+    ]
+  },
+  "sources_valid": {
+    "GBIF_Backbone": 21,
+    "Catalogue_of_Life": 22,
+    "iNaturalist_Taxa": 21,
+    "Wikipedia_EN": 20,
+    "GBIF_Description:Butterflies (Lepidoptera) of the Can Gio Mangrove Biosphere Reserve, Vietnam": 1,
+    "GBIF_Description:WRiMS": 2,
+    "GBIF_Description:New records and an updated checklist of the herpetofauna from Tay Yen Tu Nature Reserve, north-eastern Vietnam": 2
+  },
+  "licences_valid": {
+    "CC-BY": 69,
+    "CC-BY-SA": 20
+  },
+  "info_categories_valid": {
+    "taxonomy": 64,
+    "description": 25
+  },
+  "missing_descriptions_species": [
+    "Calotropis gigantea",
+    "Asystasia gangetica"
+  ],
+  "per_species": {
+    "Pavo cristatus": {
+      "taxonomy_sources": 3,
+      "descriptions": 1,
+      "distributions": 50
+    },
+    "Halcyon smyrnensis": {
+      "taxonomy_sources": 3,
+      "descriptions": 1,
+      "distributions": 9
+    },
+    "Zosterops palpebrosus": {
+      "taxonomy_sources": 3,
+      "descriptions": 1,
+      "distributions": 11
+    },
+    "Jamides celeno": {
+      "taxonomy_sources": 3,
+      "descriptions": 1,
+      "distributions": 0
+    },
+    "Leptosia nina": {
+      "taxonomy_sources": 2,
+      "descriptions": 1,
+      "distributions": 0
+    },
+    "Neptis hylas": {
+      "taxonomy_sources": 3,
+      "descriptions": 2,
+      "distributions": 0
+    },
+    "Panthera pardus": {
+      "taxonomy_sources": 3,
+      "descriptions": 1,
+      "distributions": 19
+    },
+    "Axis axis": {
+      "taxonomy_sources": 3,
+      "descriptions": 1,
+      "distributions": 40
+    },
+    "Macaca radiata": {
+      "taxonomy_sources": 3,
+      "descriptions": 1,
+      "distributions": 3
+    },
+    "Oreochromis niloticus": {
+      "taxonomy_sources": 3,
+      "descriptions": 3,
+      "distributions": 27
+    },
+    "Ocypode ceratophthalmus": {
+      "taxonomy_sources": 3,
+      "descriptions": 1,
+      "distributions": 37
+    },
+    "Etroplus suratensis": {
+      "taxonomy_sources": 3,
+      "descriptions": 1,
+      "distributions": 9
+    },
+    "Calotes versicolor": {
+      "taxonomy_sources": 3,
+      "descriptions": 1,
+      "distributions": 11
+    },
+    "Calotes calotes": {
+      "taxonomy_sources": 3,
+      "descriptions": 1,
+      "distributions": 3
+    },
+    "Varanus bengalensis": {
+      "taxonomy_sources": 3,
+      "descriptions": 1,
+      "distributions": 4
+    },
+    "Duttaphrynus melanostictus": {
+      "taxonomy_sources": 3,
+      "descriptions": 3,
+      "distributions": 28
+    },
+    "Hoplobatrachus tigerinus": {
+      "taxonomy_sources": 3,
+      "descriptions": 1,
+      "distributions": 9
+    },
+    "Euphlyctis cyanophlyctis": {
+      "taxonomy_sources": 3,
+      "descriptions": 1,
+      "distributions": 1
+    },
+    "Mallotus philippensis": {
+      "taxonomy_sources": 3,
+      "descriptions": 1,
+      "distributions": 42
+    },
+    "Calotropis gigantea": {
+      "taxonomy_sources": 3,
+      "descriptions": 0,
+      "distributions": 49
+    },
+    "Hibiscus rosa-sinensis": {
+      "taxonomy_sources": 2,
+      "descriptions": 1,
+      "distributions": 50
+    },
+    "Asystasia gangetica": {
+      "taxonomy_sources": 3,
+      "descriptions": 0,
+      "distributions": 47
+    }
+  },
+  "restricted_or_excluded_sources": {
+    "IUCN_Red_List_API": "Requires API token; standard terms are non-commercial. Not queried.",
+    "POWO": "No verified CC0/CC-BY/CC-BY-SA commercial-safe API. Not scraped."
+  },
+  "errors_by_species": {
+    "Leptosia nina": [
+      "gbif_text:ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
+    ],
+    "Calotropis gigantea": [
+      "wikipedia:HTTPError: 429 Client Error: Too Many Requests for url: https://en.wikipedia.org/api/rest_v1/page/summary/Calotropis_gigantea"
+    ],
+    "Asystasia gangetica": [
+      "wikipedia:HTTPError: 429 Client Error: Too Many Requests for url: https://en.wikipedia.org/api/rest_v1/page/summary/Asystasia_gangetica"
+    ]
+  }
+}

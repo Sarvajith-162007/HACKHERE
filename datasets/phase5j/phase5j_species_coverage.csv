@@ -1,0 +1,23 @@
+kingdom,biological_category,scientific_name,common_name,p3_valid_images,p3_inat_images,p3_gbif_images,p3_top5_author_share_pct,p3_image_status,p5f_poomale_metadata_rows,p5h_wildintel_images,audio_orig_and_mp3_count,audio_status,text_descriptions,globi_interactions,iucn_usable,taxonomy_conflict
+animals,birds,Pavo cristatus,Indian Peafowl,199,193,6,32.2,READY_WITH_LIMITS,0,0,18,LOW_SAMPLE,1,68,0,no
+animals,birds,Halcyon smyrnensis,White-throated Kingfisher,200,194,6,44.0,READY_WITH_LIMITS,0,0,42,ADEQUATE_WITH_LIMITS,1,490,0,no
+animals,birds,Zosterops palpebrosus,Indian White-eye,200,194,6,38.0,READY_WITH_LIMITS,0,0,3,LOW_SAMPLE,1,73,0,no
+animals,insects,Jamides celeno,Common Caerulean,200,194,6,27.5,READY_WITH_LIMITS,0,0,0,NO_RECORDINGS_AVAILABLE_YET,1,173,0,no
+animals,insects,Leptosia nina,Psyche,198,192,6,25.8,READY_WITH_LIMITS,0,0,0,NO_RECORDINGS_AVAILABLE_YET,1,197,0,no
+animals,insects,Neptis hylas,Common Sailor,200,194,6,32.5,READY_WITH_LIMITS,0,0,0,NO_RECORDINGS_AVAILABLE_YET,2,183,0,no
+animals,mammals,Panthera pardus,Leopard,199,97,102,34.7,READY_WITH_LIMITS,12,0,16,LOW_SAMPLE,1,1024,0,no
+animals,mammals,Axis axis,Chital,200,192,8,32.0,READY_WITH_LIMITS,0,0,2,LOW_SAMPLE,1,166,0,no
+animals,mammals,Macaca radiata,Bonnet Macaque,200,194,6,27.0,READY_WITH_LIMITS,8,0,2,LOW_SAMPLE,1,81,0,no
+animals,aquatic,Oreochromis niloticus,Nile Tilapia,198,176,22,24.2,READY_WITH_LIMITS,0,0,0,NO_RECORDINGS_AVAILABLE_YET,3,325,0,yes_order_conflict
+animals,aquatic,Ocypode ceratophthalmus,Horned Ghost Crab,181,142,39,35.9,READY_WITH_LIMITS,0,0,0,NO_RECORDINGS_AVAILABLE_YET,1,5,0,no
+animals,aquatic,Etroplus suratensis,Pearlspot,112,104,8,65.2,LOW_SAMPLE,0,0,0,NO_RECORDINGS_AVAILABLE_YET,1,34,0,yes_order_conflict
+animals,reptiles,Calotes versicolor,Oriental Garden Lizard,200,194,6,30.5,READY_WITH_LIMITS,0,0,0,NO_RECORDINGS_AVAILABLE_YET,1,10,0,no
+animals,reptiles,Calotes calotes,Common Green Forest Lizard,178,18,160,40.4,LOW_SAMPLE,0,0,0,NO_RECORDINGS_AVAILABLE_YET,1,6,0,no
+animals,reptiles,Varanus bengalensis,Bengal Monitor,200,194,6,38.5,READY_WITH_LIMITS,0,0,0,NO_RECORDINGS_AVAILABLE_YET,1,11,0,no
+animals,amphibians,Duttaphrynus melanostictus,Common Indian Toad,200,194,6,27.5,READY_WITH_LIMITS,0,0,21,ADEQUATE_WITH_LIMITS,3,69,0,no
+animals,amphibians,Hoplobatrachus tigerinus,Indian Bullfrog,200,194,6,32.5,READY_WITH_LIMITS,0,0,1,LOW_SAMPLE,1,41,0,no
+animals,amphibians,Euphlyctis cyanophlyctis,Indian Skipper Frog,196,162,34,21.4,READY_WITH_LIMITS,0,0,1,LOW_SAMPLE,1,6,0,no
+plants,trees,Mallotus philippensis,Kamala Tree,194,153,41,44.8,READY_WITH_LIMITS,0,0,n/a,NOT_REQUIRED_PLANT,1,167,0,no
+plants,shrubs,Calotropis gigantea,Giant Milkweed,199,184,15,39.7,READY_WITH_LIMITS,0,0,n/a,NOT_REQUIRED_PLANT,1,145,0,no
+plants,flowers,Hibiscus rosa-sinensis,Chinese Hibiscus,192,0,192,22.9,READY_WITH_LIMITS,0,0,n/a,NOT_REQUIRED_PLANT,1,484,0,no
+plants,herbs,Asystasia gangetica,Coromandel,199,169,30,27.6,READY_WITH_LIMITS,0,0,n/a,NOT_REQUIRED_PLANT,1,114,0,no

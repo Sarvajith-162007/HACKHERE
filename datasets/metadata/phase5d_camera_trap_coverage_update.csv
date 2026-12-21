@@ -1,0 +1,4 @@
+dataset_id,geography,phase5d_raw_images,phase5d_metadata_package,camtrap_dp_deployments,camtrap_dp_observations,camtrap_dp_media_rows,camtrap_dp_http_urls,status
+CT_GBIF_SNAPSHOT_JAPAN_2023,Japan,0,0,0,0,0,0,metadata_only_no_direct_image_binaries
+CT_WILDLIFE_INSIGHTS_PUBLIC,India / Global,0,0,0,0,0,0,requires_user_account_login
+CT_LILA_ALL_7_SETS,International,0,0,0,0,0,0,held_cdla_permissive_1_0

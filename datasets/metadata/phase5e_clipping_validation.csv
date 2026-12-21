@@ -1,0 +1,5 @@
+file_name,dataset_id,aoi_id,crs_preserved,resolution_preserved,dtype_preserved,nodata_preserved,min_val,max_val,mean_valid_val,unique_value_count,unique_values_sample,validation_status
+esa_worldcover_10m_2021_aoi_nilgiris_core.tif,HAB_ESA_WC10_N09E075,AOI_NILGIRIS_CORE,True,True,True,True,10,80,16.957,7,10;20;30;40;50;60;80,valid
+esa_worldcover_10m_2021_aoi_anamalai_valparai_core.tif,HAB_ESA_WC10_N09E075,AOI_ANAMALAI_VALPARAI_CORE,True,True,True,True,10,90,15.505,8,10;20;30;40;50;60;80;90,valid
+hansen_gfc_2023_treecover2000_aoi_nilgiris_core.tif,HAB_HANSEN_TREECOVER2000_20N_070E,AOI_NILGIRIS_CORE,True,True,True,True,0,100,37.846,101,0;1;2;3;4;5;6;7;8;9;10;11;12;13;14;15;16;17;18;19,valid
+hansen_gfc_2023_treecover2000_aoi_anamalai_valparai_core.tif,HAB_HANSEN_TREECOVER2000_20N_070E,AOI_ANAMALAI_VALPARAI_CORE,True,True,True,True,0,100,64.011,101,0;1;2;3;4;5;6;7;8;9;10;11;12;13;14;15;16;17;18;19,valid

@@ -1,0 +1,247 @@
+{
+  "schema_version": "3.audio.1",
+  "generated_at_utc": "2026-12-20T04:37:53+00:00",
+  "approved_licence_policy": [
+    "CC-BY",
+    "CC-BY-SA",
+    "CC0"
+  ],
+  "max_per_species": 10,
+  "xeno_canto_status": {
+    "status": "auth_required_or_unavailable",
+    "endpoint": "https://xeno-canto.org/api/3/recordings",
+    "http_status": 404,
+    "note": "Xeno-canto v2 returned HTTP 404; API v3 requires a registered XC_API_KEY. Not bypassed."
+  },
+  "macaulay_library_status": {
+    "status": "excluded_copyrighted",
+    "note": "Contributors retain copyright; mass/personal downloads require explicit Cornell Lab licensing agreement."
+  },
+  "total_candidates_inspected": 133,
+  "total_downloaded_valid": 36,
+  "status_breakdown": {
+    "downloaded_valid": 36,
+    "invalid_audio": 17,
+    "excluded": 38,
+    "failed": 1,
+    "skipped_duplicate": 41
+  },
+  "formats_valid": {
+    "M4A": 12,
+    "WAV": 14,
+    "MP3": 9,
+    "AAC": 1
+  },
+  "sources_valid": {
+    "iNaturalist_Sound": 36
+  },
+  "licences_valid": {
+    "CC-BY": 28,
+    "CC-BY-SA": 2,
+    "CC0": 6
+  },
+  "counts_by_category": {
+    "amphibians": 12,
+    "birds": 21,
+    "mammals": 3
+  },
+  "counts_by_species": {
+    "Pavo cristatus": 10,
+    "Halcyon smyrnensis": 9,
+    "Zosterops palpebrosus": 2,
+    "Jamides celeno": 0,
+    "Leptosia nina": 0,
+    "Neptis hylas": 0,
+    "Panthera pardus": 0,
+    "Axis axis": 2,
+    "Macaca radiata": 1,
+    "Oreochromis niloticus": 0,
+    "Ocypode ceratophthalmus": 0,
+    "Etroplus suratensis": 0,
+    "Calotes versicolor": 0,
+    "Calotes calotes": 0,
+    "Varanus bengalensis": 0,
+    "Duttaphrynus melanostictus": 10,
+    "Hoplobatrachus tigerinus": 1,
+    "Euphlyctis cyanophlyctis": 1,
+    "Mallotus philippensis": 0,
+    "Calotropis gigantea": 0,
+    "Hibiscus rosa-sinensis": 0,
+    "Asystasia gangetica": 0
+  },
+  "species_without_audio": [
+    "Jamides celeno",
+    "Leptosia nina",
+    "Neptis hylas",
+    "Panthera pardus",
+    "Oreochromis niloticus",
+    "Ocypode ceratophthalmus",
+    "Etroplus suratensis",
+    "Calotes versicolor",
+    "Calotes calotes",
+    "Varanus bengalensis",
+    "Mallotus philippensis",
+    "Calotropis gigantea",
+    "Hibiscus rosa-sinensis",
+    "Asystasia gangetica"
+  ],
+  "total_storage_bytes": 37533482,
+  "total_storage_mb": 35.79,
+  "duration_measurement_note": "WAV durations are measured via Python stdlib 'wave'. Compressed formats (MP3/M4A/OGG/FLAC/WEBM) are validated via magic-byte headers; duration is left blank because ffprobe/mutagen are not installed.",
+  "source_api_stats": {
+    "Pavo cristatus": {
+      "inat_total_any_licence_global": 236,
+      "inat_total_approved_global": 18,
+      "errors": [],
+      "gbif_total_any_licence_global": 547,
+      "gbif_total_approved_global": 39
+    },
+    "Halcyon smyrnensis": {
+      "inat_total_any_licence_global": 300,
+      "inat_total_approved_global": 0,
+      "errors": [],
+      "gbif_total_any_licence_global": 486,
+      "gbif_total_approved_global": 0
+    },
+    "Zosterops palpebrosus": {
+      "inat_total_any_licence_global": 33,
+      "inat_total_approved_global": 4,
+      "errors": [],
+      "gbif_total_any_licence_global": 27,
+      "gbif_total_approved_global": 9
+    },
+    "Jamides celeno": {
+      "inat_total_any_licence_global": 0,
+      "inat_total_approved_global": 0,
+      "errors": [],
+      "gbif_total_any_licence_global": 0,
+      "gbif_total_approved_global": 0
+    },
+    "Leptosia nina": {
+      "inat_total_any_licence_global": 0,
+      "inat_total_approved_global": 0,
+      "errors": [],
+      "gbif_total_any_licence_global": 0,
+      "gbif_total_approved_global": 0
+    },
+    "Neptis hylas": {
+      "inat_total_any_licence_global": 0,
+      "inat_total_approved_global": 0,
+      "errors": [],
+      "gbif_total_any_licence_global": 0,
+      "gbif_total_approved_global": 0
+    },
+    "Panthera pardus": {
+      "inat_total_any_licence_global": 8,
+      "inat_total_approved_global": 0,
+      "errors": [],
+      "gbif_total_any_licence_global": 69,
+      "gbif_total_approved_global": 66
+    },
+    "Axis axis": {
+      "inat_total_any_licence_global": 11,
+      "inat_total_approved_global": 2,
+      "errors": [],
+      "gbif_total_any_licence_global": 11,
+      "gbif_total_approved_global": 6
+    },
+    "Macaca radiata": {
+      "inat_total_any_licence_global": 5,
+      "inat_total_approved_global": 2,
+      "errors": [],
+      "gbif_total_any_licence_global": 3,
+      "gbif_total_approved_global": 2
+    },
+    "Oreochromis niloticus": {
+      "inat_total_any_licence_global": 1,
+      "inat_total_approved_global": 0,
+      "errors": [],
+      "gbif_total_any_licence_global": 1,
+      "gbif_total_approved_global": 0
+    },
+    "Ocypode ceratophthalmus": {
+      "inat_total_any_licence_global": 0,
+      "inat_total_approved_global": 0,
+      "errors": [],
+      "gbif_total_any_licence_global": 0,
+      "gbif_total_approved_global": 0
+    },
+    "Etroplus suratensis": {
+      "inat_total_any_licence_global": 0,
+      "inat_total_approved_global": 0,
+      "errors": [],
+      "gbif_total_any_licence_global": 0,
+      "gbif_total_approved_global": 0
+    },
+    "Calotes versicolor": {
+      "inat_total_any_licence_global": 0,
+      "inat_total_approved_global": 0,
+      "errors": [],
+      "gbif_total_any_licence_global": 0,
+      "gbif_total_approved_global": 0
+    },
+    "Calotes calotes": {
+      "inat_total_any_licence_global": 0,
+      "inat_total_approved_global": 0,
+      "errors": [],
+      "gbif_total_any_licence_global": 0,
+      "gbif_total_approved_global": 0
+    },
+    "Varanus bengalensis": {
+      "inat_total_any_licence_global": 0,
+      "inat_total_approved_global": 0,
+      "errors": [],
+      "gbif_total_any_licence_global": 0,
+      "gbif_total_approved_global": 0
+    },
+    "Duttaphrynus melanostictus": {
+      "inat_total_any_licence_global": 174,
+      "inat_total_approved_global": 22,
+      "errors": [],
+      "gbif_total_any_licence_global": 128,
+      "gbif_total_approved_global": 20
+    },
+    "Hoplobatrachus tigerinus": {
+      "inat_total_any_licence_global": 12,
+      "inat_total_approved_global": 1,
+      "errors": [],
+      "gbif_total_any_licence_global": 12,
+      "gbif_total_approved_global": 1
+    },
+    "Euphlyctis cyanophlyctis": {
+      "inat_total_any_licence_global": 3,
+      "inat_total_approved_global": 1,
+      "errors": [],
+      "gbif_total_any_licence_global": 7,
+      "gbif_total_approved_global": 0
+    },
+    "Mallotus philippensis": {
+      "inat_total_any_licence_global": 0,
+      "inat_total_approved_global": 0,
+      "errors": [],
+      "gbif_total_any_licence_global": 0,
+      "gbif_total_approved_global": 0
+    },
+    "Calotropis gigantea": {
+      "inat_total_any_licence_global": 0,
+      "inat_total_approved_global": 0,
+      "errors": [],
+      "gbif_total_any_licence_global": 0,
+      "gbif_total_approved_global": 0
+    },
+    "Hibiscus rosa-sinensis": {
+      "inat_total_any_licence_global": 0,
+      "inat_total_approved_global": 0,
+      "errors": [],
+      "gbif_total_any_licence_global": 0,
+      "gbif_total_approved_global": 0
+    },
+    "Asystasia gangetica": {
+      "inat_total_any_licence_global": 0,
+      "inat_total_approved_global": 0,
+      "errors": [],
+      "gbif_total_any_licence_global": 0,
+      "gbif_total_approved_global": 0
+    }
+  }
+}

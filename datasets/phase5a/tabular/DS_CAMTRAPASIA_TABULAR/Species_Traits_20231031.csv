@@ -1,0 +1,375 @@
+"uri","class","order","family","genus","species","binomial_verified","taxonomic_level","adult_mass_g","dphy_invertebrate","dphy_vertebrate","dphy_plant","det_diet_breadth_n","trophic_level","activity_cycle","habitat_breadth_n","iucn2020_binomial","IUCN"
+"https://www.ncbi.nlm.nih.gov/taxonomy/8957","Aves","Accipitriformes","Accipitridae","Accipiter","gentilis","Accipiter gentilis","species",NA,NA,NA,NA,NA,NA,NA,NA,"Accipiter gentilis","LC"
+"https://www.ncbi.nlm.nih.gov/taxonomy/56259","Aves","Accipitriformes","Accipitridae",NA,NA,"Accipitridae","family",NA,NA,NA,NA,NA,NA,NA,NA,"Accipitridae",NA
+"https://www.ncbi.nlm.nih.gov/taxonomy/2933618","Mammalia","Chiroptera","Pteropodidae","Acerodon","macklotii","Acerodon macklotii","species",NA,NA,NA,NA,NA,NA,NA,NA,"Acerodon macklotii",NA
+"https://www.ncbi.nlm.nih.gov/taxonomy/451385","Aves","Passeriformes","Sturnidae","Acridotheres","javanicus","Acridotheres javanicus","species",NA,NA,NA,NA,NA,NA,NA,NA,"Acridotheres javanicus","VU"
+"https://www.ncbi.nlm.nih.gov/taxonomy/30401","Aves","Galliformes","Megapodiidae","Aepypodius","arfakianus","Aepypodius arfakianus","species",NA,NA,NA,NA,NA,NA,NA,NA,"Aepypodius arfakianus","LC"
+"https://www.ncbi.nlm.nih.gov/taxonomy/28722","Aves","Passeriformes","Ptilonorhynchidae","Ailuroedus","melanotis","Ailuroedus melanotis","species",NA,NA,NA,NA,NA,NA,NA,NA,"Ailuroedus melanotis","LC"
+"https://www.ncbi.nlm.nih.gov/taxonomy/9649","Mammalia","Carnivora","Ailuridae","Ailurus","fulgens","Ailurus fulgens","species",4747.54,10,10,80,1,1,2,1,"Ailurus fulgens","EN"
+"https://www.ncbi.nlm.nih.gov/taxonomy/8937","Aves","Coraciiformes","Alcedinidae",NA,NA,"Alcedinidae","family",NA,NA,NA,NA,NA,NA,NA,NA,"Alcedinidae",NA
+"https://www.ncbi.nlm.nih.gov/taxonomy/182888","Aves","Passeriformes","Pycnonotidae","Alophoixus","phaeocephalus","Alophoixus phaeocephalus","species",NA,NA,NA,NA,NA,NA,NA,NA,"Alophoixus phaeocephalus","LC"
+"https://www.ncbi.nlm.nih.gov/taxonomy/261959","Aves","Gruiformes","Rallidae","Amaurornis","phoenicurus","Amaurornis phoenicurus","species",NA,NA,NA,NA,NA,NA,NA,NA,"Amaurornis phoenicurus","LC"
+"https://www.ncbi.nlm.nih.gov/taxonomy/866357","Aves","Bucerotiformes","Bucerotidae","Anorrhinus","galeritus","Anorrhinus galeritus","species",NA,NA,NA,NA,NA,NA,NA,NA,"Anorrhinus galeritus","NT"
+"https://www.ncbi.nlm.nih.gov/taxonomy/233787","Aves","Passeriformes","Nectariniidae","Anthreptes","malacensis","Anthreptes malacensis","species",NA,NA,NA,NA,NA,NA,NA,NA,"Anthreptes malacensis","LC"
+"https://www.ncbi.nlm.nih.gov/taxonomy/452597","Mammalia","Carnivora","Mustelidae","Aonyx","cinereus","Aonyx cinereus","species",3000,80,20,0,1,3,1,7,"Aonyx cinereus","VU"
+"https://www.ncbi.nlm.nih.gov/taxonomy/10128","Mammalia","Rodentia","Muridae","Apodemus",NA,"Apodemus","genus",NA,NA,NA,NA,NA,NA,NA,NA,"Apodemus",NA
+"https://www.ncbi.nlm.nih.gov/taxonomy/9104","Aves","Galliformes","Phasianidae","Arborophila",NA,"Arborophila","genus",NA,NA,NA,NA,NA,NA,NA,NA,"Arborophila",NA
+"https://www.ncbi.nlm.nih.gov/taxonomy/1296548","Aves","Galliformes","Phasianidae","Arborophila","brunneopectus","Arborophila brunneopectus","species",NA,NA,NA,NA,NA,NA,NA,NA,"Arborophila brunneopectus","LC"
+"https://www.ncbi.nlm.nih.gov/taxonomy/1717233","Aves","Galliformes","Phasianidae","Tropicoperdix","charltonii","Tropicoperdix charltonii","species",NA,NA,NA,NA,NA,NA,NA,NA,"Tropicoperdix charltonii","VU"
+"https://www.ncbi.nlm.nih.gov/taxonomy/1717231","Aves","Galliformes","Phasianidae","Tropicoperdix","chloropus","Tropicoperdix chloropus","species",NA,NA,NA,NA,NA,NA,NA,NA,"Tropicoperdix chloropus","LC"
+"https://www.ncbi.nlm.nih.gov/taxonomy/2691920","Aves","Galliformes","Phasianidae","Arborophila","hyperythra","Arborophila hyperythra","species",NA,NA,NA,NA,NA,NA,NA,NA,"Arborophila hyperythra","LC"
+"https://www.ncbi.nlm.nih.gov/taxonomy/338144","Aves","Galliformes","Phasianidae","Arborophila","javanica","Arborophila javanica","species",NA,NA,NA,NA,NA,NA,NA,NA,"Arborophila javanica","LC"
+"https://www.ncbi.nlm.nih.gov/taxonomy/1717232","Aves","Galliformes","Phasianidae","Tropicoperdix","merlini","Tropicoperdix merlini","species",NA,NA,NA,NA,NA,NA,NA,NA,"Tropicoperdix merlini",NA
+"https://www.ncbi.nlm.nih.gov/taxonomy/2691922","Aves","Galliformes","Phasianidae","Arborophila","rubrirostris","Arborophila rubrirostris","species",NA,NA,NA,NA,NA,NA,NA,NA,"Arborophila rubrirostris","LC"
+"https://www.ncbi.nlm.nih.gov/taxonomy/604433","Aves","Galliformes","Phasianidae","Arborophila","rufogularis","Arborophila rufogularis","species",NA,NA,NA,NA,NA,NA,NA,NA,"Arborophila rufogularis","LC"
+"https://www.ncbi.nlm.nih.gov/taxonomy/94180","Mammalia","Carnivora","Viverridae","Arctictis","binturong","Arctictis binturong","species",12999.99,0,50,50,3,2,1,2,"Arctictis binturong","VU"
+"https://www.ncbi.nlm.nih.gov/taxonomy/94182","Mammalia","Carnivora","Viverridae","Arctogalidia","trivirgata","Arctogalidia trivirgata","species",2250,20,60,20,4,2,1,1,"Arctogalidia trivirgata","LC"
+"https://www.ncbi.nlm.nih.gov/taxonomy/139309","Mammalia","Carnivora","Mustelidae","Arctonyx","collaris","Arctonyx collaris","species",10500,50,20,30,2,2,1,2,"Arctonyx collaris","VU"
+"https://www.ncbi.nlm.nih.gov/taxonomy/9080","Aves","Galliformes","Phasianidae","Argusianus",NA,"Argusianus","genus",NA,NA,NA,NA,NA,NA,NA,NA,"Argusianus",NA
+"https://www.ncbi.nlm.nih.gov/taxonomy/9081","Aves","Galliformes","Phasianidae","Argusianus","argus","Argusianus argus","species",NA,NA,NA,NA,NA,NA,NA,NA,"Argusianus argus","VU"
+"https://www.ncbi.nlm.nih.gov/taxonomy/75869","Aves","Anseriformes","Anatidae","Asarcornis","scutulata","Asarcornis scutulata","species",NA,NA,NA,NA,NA,NA,NA,NA,"Asarcornis scutulata","EN"
+"https://www.ncbi.nlm.nih.gov/taxonomy/34836","Mammalia","Rodentia","Hystricidae","Atherurus","macrourus","Atherurus macrourus","species",2000,0,0,100,2,2,1,1,"Atherurus macrourus","LC"
+"https://www.ncbi.nlm.nih.gov/taxonomy/30531","Mammalia","Artiodactyla","Cervidae","Axis","axis","Axis axis","species",45500,0,0,100,1,1,2,3,"Axis axis","LC"
+"https://www.ncbi.nlm.nih.gov/taxonomy/948700","Mammalia","Artiodactyla","Cervidae","Axis","kuhlii","Axis kuhlii","species",43000,0,0,100,1,1,2,2,"Axis kuhlii","CR"
+"https://www.ncbi.nlm.nih.gov/taxonomy/388974","Aves","Galliformes","Phasianidae","Bambusicola","fytchii","Bambusicola fytchii","species",NA,NA,NA,NA,NA,NA,NA,NA,"Bambusicola fytchii","LC"
+"https://www.ncbi.nlm.nih.gov/taxonomy/9904","Mammalia","Artiodactyla","Bovidae","Bos","gaurus","Bos gaurus","species",812571.525,0,0,100,1,1,3,1,"Bos gaurus","VU"
+"https://www.ncbi.nlm.nih.gov/taxonomy/9906","Mammalia","Artiodactyla","Bovidae","Bos","javanicus","Bos javanicus","species",683333.335,0,0,100,1,1,2,2,"Bos javanicus","EN"
+"https://www.ncbi.nlm.nih.gov/taxonomy/9913","Mammalia","Artiodactyla","Bovidae","Bos","taurus","Bos taurus","species",NA,NA,NA,NA,NA,NA,NA,NA,"Bos taurus",NA
+"https://www.ncbi.nlm.nih.gov/taxonomy/9917","Mammalia","Artiodactyla","Bovidae","Boselaphus","tragocamelus","Boselaphus tragocamelus","species",180000,0,0,100,2,1,2,3,"Boselaphus tragocamelus","LC"
+"https://www.ncbi.nlm.nih.gov/taxonomy/9895","Mammalia","Artiodactyla","Bovidae",NA,NA,"Bovidae","family",NA,NA,NA,NA,NA,NA,NA,NA,"Bovidae",NA
+"https://www.ncbi.nlm.nih.gov/taxonomy/2866655","Mammalia","Artiodactyla","Bovidae","Bubalus","arnee","Bubalus arnee","species",827250.485,0,0,100,1,1,2,3,"Bubalus arnee","EN"
+"https://www.ncbi.nlm.nih.gov/taxonomy/89462","Mammalia","Artiodactyla","Bovidae","Bubalus","bubalis","Bubalus bubalis","species",NA,NA,NA,NA,NA,NA,NA,NA,"Bubalus bubalis",NA
+"https://www.ncbi.nlm.nih.gov/taxonomy/27596","Mammalia","Artiodactyla","Bovidae","Bubalus","depressicornis","Bubalus depressicornis","species",205994.635,0,0,100,2,1,2,1,"Bubalus depressicornis","EN"
+"https://www.ncbi.nlm.nih.gov/taxonomy/57380","Aves","Bucerotiformes","Bucerotidae",NA,NA,"Bucerotidae","family",NA,NA,NA,NA,NA,NA,NA,NA,"Bucerotidae",NA
+"https://www.ncbi.nlm.nih.gov/taxonomy/37181","Mammalia","Artiodactyla","Bovidae","Budorcas","taxicolor","Budorcas taxicolor","species",294515.33,0,0,100,1,1,2,3,"Budorcas taxicolor","VU"
+"https://www.ncbi.nlm.nih.gov/taxonomy/433628","Aves","Pelecaniformes","Ardeidae","Butorides","striata","Butorides striata","species",NA,NA,NA,NA,NA,NA,NA,NA,"Butorides striata","LC"
+"https://www.ncbi.nlm.nih.gov/taxonomy/64663","Mammalia","Rodentia","Sciuridae","Callosciurus",NA,"Callosciurus","genus",NA,NA,NA,NA,NA,NA,NA,NA,"Callosciurus",NA
+"https://www.ncbi.nlm.nih.gov/taxonomy/64664","Mammalia","Rodentia","Sciuridae","Callosciurus","caniceps","Callosciurus caniceps","species",260.955,20,10,70,4,2,3,3,"Callosciurus caniceps","LC"
+"https://www.ncbi.nlm.nih.gov/taxonomy/64677","Mammalia","Rodentia","Sciuridae","Callosciurus","erythraeus","Callosciurus erythraeus","species",277.615,20,10,70,4,2,3,1,"Callosciurus erythraeus","LC"
+"https://www.ncbi.nlm.nih.gov/taxonomy/127500","Mammalia","Rodentia","Sciuridae","Callosciurus","finlaysonii","Callosciurus finlaysonii","species",278,20,10,70,4,2,3,3,"Callosciurus finlaysonii","LC"
+"https://www.ncbi.nlm.nih.gov/taxonomy/64678","Mammalia","Rodentia","Sciuridae","Callosciurus","notatus","Callosciurus notatus","species",400,20,10,70,4,2,3,4,"Callosciurus notatus","LC"
+"https://www.ncbi.nlm.nih.gov/taxonomy/64676","Mammalia","Rodentia","Sciuridae","Callosciurus","prevostii","Callosciurus prevostii","species",400,20,10,70,4,1,3,1,"Callosciurus prevostii","LC"
+"https://www.ncbi.nlm.nih.gov/taxonomy/187106","Aves","Columbiformes","Columbidae","Caloenas","nicobarica","Caloenas nicobarica","species",NA,NA,NA,NA,NA,NA,NA,NA,"Caloenas nicobarica","NT"
+"https://www.ncbi.nlm.nih.gov/taxonomy/9608","Mammalia","Carnivora","Canidae",NA,NA,"Canidae","family",NA,NA,NA,NA,NA,NA,NA,NA,"Canidae",NA
+"https://www.ncbi.nlm.nih.gov/taxonomy/68724","Mammalia","Carnivora","Canidae","Canis","aureus","Canis aureus","species",11000,10,80,10,1,2,2,5,"Canis aureus","LC"
+"https://www.ncbi.nlm.nih.gov/taxonomy/9615","Mammalia","Carnivora","Canidae","Canis","lupus","Canis lupus","species",29190.755,0,100,0,1,3,2,7,"Canis lupus","LC"
+"https://www.ncbi.nlm.nih.gov/taxonomy/1073286","Mammalia","Artiodactyla","Bovidae","Capricornis","milneedwardsii","Capricornis milneedwardsii","species",95000,0,0,100,1,1,2,4,"Capricornis sumatraensis","VU"
+"https://www.ncbi.nlm.nih.gov/taxonomy/2664340","Mammalia","Artiodactyla","Bovidae","Capricornis","rubidus","Capricornis rubidus","species",95000,0,0,100,1,1,2,3,"Capricornis rubidus","VU"
+"https://www.ncbi.nlm.nih.gov/taxonomy/34865","Mammalia","Artiodactyla","Bovidae","Capricornis","sumatraensis","Capricornis sumatraensis","species",95000,0,0,100,1,1,2,4,"Capricornis sumatraensis","VU"
+"https://www.ncbi.nlm.nih.gov/taxonomy/3055985","Aves","Cuculiformes","Cuculidae","Carpococcyx","radiceus","Carpococcyx radiceus","species",NA,NA,NA,NA,NA,NA,NA,NA,"Carpococcyx radiceus","VU"
+"https://www.ncbi.nlm.nih.gov/taxonomy/8943","Aves","Cuculiformes","Cuculidae","Carpococcyx","renauldi","Carpococcyx renauldi","species",NA,NA,NA,NA,NA,NA,NA,NA,"Carpococcyx renauldi","VU"
+"https://www.ncbi.nlm.nih.gov/taxonomy/3055986","Aves","Cuculiformes","Cuculidae","Carpococcyx","viridis","Carpococcyx viridis","species",NA,NA,NA,NA,NA,NA,NA,NA,"Carpococcyx viridis","CR"
+"https://www.ncbi.nlm.nih.gov/taxonomy/30463","Aves","Casuariiformes","Casuariidae","Casuarius","bennetti","Casuarius bennetti","species",NA,NA,NA,NA,NA,NA,NA,NA,"Casuarius bennetti","LC"
+"https://www.ncbi.nlm.nih.gov/taxonomy/1740858","Aves","Casuariiformes","Casuariidae","Casuarius","unappendiculatus","Casuarius unappendiculatus","species",NA,NA,NA,NA,NA,NA,NA,NA,"Casuarius unappendiculatus","LC"
+"https://www.ncbi.nlm.nih.gov/taxonomy/61454","Mammalia","Carnivora","Felidae","Catopuma","badia","Catopuma badia","species",3429.52,0,100,0,2,3,1,1,"Catopuma badia","EN"
+"https://www.ncbi.nlm.nih.gov/taxonomy/61455","Mammalia","Carnivora","Felidae","Catopuma","temminckii","Catopuma temminckii","species",11500,0,100,0,2,3,1,3,"Catopuma temminckii","NT"
+"https://www.ncbi.nlm.nih.gov/taxonomy/57401","Aves","Cuculiformes","Centropidae","Centropus",NA,"Centropus","genus",NA,NA,NA,NA,NA,NA,NA,NA,"Centropus",NA
+"https://www.ncbi.nlm.nih.gov/taxonomy/3054274","Aves","Cuculiformes","Centropidae","Centropus","goliath","Centropus goliath","species",NA,NA,NA,NA,NA,NA,NA,NA,"Centropus goliath","LC"
+"https://www.ncbi.nlm.nih.gov/taxonomy/57402","Aves","Cuculiformes","Centropidae","Centropus","sinensis","Centropus sinensis","species",NA,NA,NA,NA,NA,NA,NA,NA,"Centropus sinensis","LC"
+"https://www.ncbi.nlm.nih.gov/taxonomy/9850","Mammalia","Artiodactyla","Cervidae",NA,NA,"Cervidae","family",NA,NA,NA,NA,NA,NA,NA,NA,"Cervidae",NA
+"https://www.ncbi.nlm.nih.gov/taxonomy/187108","Aves","Columbiformes","Columbidae","Chalcophaps","indica","Chalcophaps indica","species",NA,NA,NA,NA,NA,NA,NA,NA,"Chalcophaps indica","LC"
+"https://www.ncbi.nlm.nih.gov/taxonomy/262129","Aves","Columbiformes","Columbidae","Chalcophaps","stephani","Chalcophaps stephani","species",NA,NA,NA,NA,NA,NA,NA,NA,"Chalcophaps stephani","LC"
+"https://www.ncbi.nlm.nih.gov/taxonomy/491874","Mammalia","Rodentia","Muridae","Chiropodomys","gliroides","Chiropodomys gliroides","species",25.5,0,0,100,1,1,1,1,"Chiropodomys gliroides","LC"
+"https://www.ncbi.nlm.nih.gov/taxonomy/9397","Mammalia","Chiroptera",NA,NA,NA,"Chiroptera","order",NA,NA,NA,NA,NA,NA,NA,NA,"Chiroptera",NA
+"https://www.ncbi.nlm.nih.gov/taxonomy/94184","Mammalia","Carnivora","Viverridae","Chrotogale","owstoni","Chrotogale owstoni","species",3258.855,70,10,20,2,2,1,1,"Chrotogale owstoni","EN"
+"https://www.ncbi.nlm.nih.gov/taxonomy/52778","Aves","Ciconiiformes","Ciconiidae","Ciconia","stormi","Ciconia stormi","species",NA,NA,NA,NA,NA,NA,NA,NA,"Ciconia stormi","EN"
+"https://www.ncbi.nlm.nih.gov/taxonomy/1948888","Aves","Passeriformes","Muscicapidae","Copsychus","malabaricus","Copsychus malabaricus","species",NA,NA,NA,NA,NA,NA,NA,NA,"Copsychus malabaricus","LC"
+"https://www.ncbi.nlm.nih.gov/taxonomy/758468","Aves","Passeriformes","Muscicapidae","Copsychus","pyrropygus","Copsychus pyrropygus","species",NA,NA,NA,NA,NA,NA,NA,NA,"Copsychus pyrropygus","NT"
+"https://www.ncbi.nlm.nih.gov/taxonomy/343929","Aves","Passeriformes","Muscicapidae","Copsychus","saularis","Copsychus saularis","species",NA,NA,NA,NA,NA,NA,NA,NA,"Copsychus saularis","LC"
+"https://www.ncbi.nlm.nih.gov/taxonomy/632594","Aves","Passeriformes","Muscicapidae","Copsychus","stricklandii","Copsychus stricklandii","species",NA,NA,NA,NA,NA,NA,NA,NA,"Copsychus stricklandii",NA
+"https://www.ncbi.nlm.nih.gov/taxonomy/68455","Reptilia","Crocodylia","Crocodylidae","Crocodylus","siamensis","Crocodylus siamensis","species",NA,NA,NA,NA,NA,NA,NA,NA,"Crocodylus siamensis","CR"
+"https://www.ncbi.nlm.nih.gov/taxonomy/68730","Mammalia","Carnivora","Canidae","Cuon","alpinus","Cuon alpinus","species",15750,0,100,0,1,3,2,3,"Cuon alpinus","EN"
+"https://www.ncbi.nlm.nih.gov/taxonomy/395839","Mammalia","Carnivora","Viverridae","Cynogale","bennetti","Cynogale bennetti","species",NA,NA,NA,NA,NA,NA,NA,NA,"Cynogale bennetti",NA
+"https://www.ncbi.nlm.nih.gov/taxonomy/38616","Mammalia","Diprotodontia","Petauridae","Dactylopsila","trivirgata","Dactylopsila trivirgata","species",406.705,80,0,20,1,3,1,1,"Dactylopsila trivirgata","LC"
+"https://www.ncbi.nlm.nih.gov/taxonomy/38604","Mammalia","Diprotodontia","Macropodidae","Dendrolagus","inustus","Dendrolagus inustus","species",8293.4,0,0,100,2,1,2,1,"Dendrolagus inustus","VU"
+"https://www.ncbi.nlm.nih.gov/taxonomy/2219194","Mammalia","Diprotodontia","Macropodidae","Dendrolagus","ursinus","Dendrolagus ursinus","species",8000,0,0,100,2,1,2,1,"Dendrolagus ursinus","VU"
+"https://www.ncbi.nlm.nih.gov/taxonomy/1603858","Aves","Passeriformes","Motacillidae","Dendronanthus","indicus","Dendronanthus indicus","species",NA,NA,NA,NA,NA,NA,NA,NA,"Dendronanthus indicus","LC"
+"https://www.ncbi.nlm.nih.gov/taxonomy/1343486","Aves","Piciformes","Picidae","Dinopium","benghalense","Dinopium benghalense","species",NA,NA,NA,NA,NA,NA,NA,NA,"Dinopium benghalense","LC"
+"https://www.ncbi.nlm.nih.gov/taxonomy/1198222","Mammalia","Carnivora","Viverridae","Diplogale","hosei","Diplogale hosei","species",5452.04,60,40,0,2,3,1,1,"Diplogale hosei","VU"
+"https://www.ncbi.nlm.nih.gov/taxonomy/926694","Mammalia","Diprotodontia","Macropodidae","Dorcopsis","hageni","Dorcopsis hageni","species",5499.99,0,0,100,2,2,2,2,"Dorcopsis hageni","LC"
+"https://www.ncbi.nlm.nih.gov/taxonomy/461708","Mammalia","Rodentia","Sciuridae","Dremomys","lokriah","Dremomys lokriah","species",199.745,20,0,80,4,2,3,1,"Dremomys lokriah","LC"
+"https://www.ncbi.nlm.nih.gov/taxonomy/226546","Mammalia","Rodentia","Sciuridae","Dremomys","rufigenis","Dremomys rufigenis","species",200.32,20,0,80,4,2,3,2,"Dremomys rufigenis","LC"
+"https://www.ncbi.nlm.nih.gov/taxonomy/1463953","Aves","Columbiformes","Columbidae","Ducula","badia","Ducula badia","species",NA,NA,NA,NA,NA,NA,NA,NA,"Ducula badia","LC"
+"https://www.ncbi.nlm.nih.gov/taxonomy/162630","Mammalia","Eulipotyphla","Erinaceidae","Echinosorex","gymnura","Echinosorex gymnura","species",756.53,50,50,0,3,2,1,2,"Echinosorex gymnura","LC"
+"https://www.ncbi.nlm.nih.gov/taxonomy/9783","Mammalia","Proboscidea","Elephantidae","Elephas","maximus","Elephas maximus","species",3220000,0,0,100,1,1,2,3,"Elephas maximus","EN"
+"https://www.ncbi.nlm.nih.gov/taxonomy/320572","Aves","Passeriformes","Muscicapidae","Enicurus","leschenaulti","Enicurus leschenaulti","species",NA,NA,NA,NA,NA,NA,NA,NA,"Enicurus leschenaulti","LC"
+"https://www.ncbi.nlm.nih.gov/taxonomy/1316415","Aves","Passeriformes","Pittidae","Erythropitta",NA,"Erythropitta","genus",NA,NA,NA,NA,NA,NA,NA,NA,"Erythropitta",NA
+"https://www.ncbi.nlm.nih.gov/taxonomy/2744961","Aves","Passeriformes","Pittidae","Erythropitta","ussheri","Erythropitta ussheri","species",NA,NA,NA,NA,NA,NA,NA,NA,"Erythropitta ussheri","LC"
+"https://www.ncbi.nlm.nih.gov/taxonomy/449352","Aves","Passeriformes","Cinclosomatidae","Eupetes","macrocerus","Eupetes macrocerus","species",NA,NA,NA,NA,NA,NA,NA,NA,"Eupetes macrocerus","NT"
+"https://www.ncbi.nlm.nih.gov/taxonomy/46218","Aves","Galliformes","Phasianidae","Excalfactoria","chinensis","Excalfactoria chinensis","species",NA,NA,NA,NA,NA,NA,NA,NA,"Excalfactoria chinensis",NA
+"https://www.ncbi.nlm.nih.gov/taxonomy/9685","Mammalia","Carnivora","Felidae","Felis","catus","Felis catus","species",NA,NA,NA,NA,NA,NA,NA,NA,"Felis catus",NA
+"https://www.ncbi.nlm.nih.gov/taxonomy/61376","Mammalia","Carnivora","Felidae","Felis","chaus","Felis chaus","species",10000,0,100,0,2,3,2,6,"Felis chaus","LC"
+"https://www.ncbi.nlm.nih.gov/taxonomy/369970","Aves","Passeriformes","Muscicapidae","Ficedula","zanthopygia","Ficedula zanthopygia","species",NA,NA,NA,NA,NA,NA,NA,NA,"Ficedula zanthopygia","LC"
+"https://www.ncbi.nlm.nih.gov/taxonomy/472989","Aves","Galliformes","Phasianidae","Francolinus","pintadeanus","Francolinus pintadeanus","species",NA,NA,NA,NA,NA,NA,NA,NA,"Francolinus pintadeanus","LC"
+"https://www.ncbi.nlm.nih.gov/taxonomy/482537","Mammalia","Dermoptera","Cynocephalidae","Galeopterus","variegatus","Galeopterus variegatus","species",1056.1,0,0,100,1,1,1,2,"Galeopterus variegatus","LC"
+"https://www.ncbi.nlm.nih.gov/taxonomy/187122","Aves","Columbiformes","Columbidae","Gallicolumba","tristigmata","Gallicolumba tristigmata","species",NA,NA,NA,NA,NA,NA,NA,NA,"Gallicolumba tristigmata","LC"
+"https://www.ncbi.nlm.nih.gov/taxonomy/9030","Aves","Galliformes","Phasianidae","Gallus",NA,"Gallus","genus",NA,NA,NA,NA,NA,NA,NA,NA,"Gallus",NA
+"https://www.ncbi.nlm.nih.gov/taxonomy/9031","Aves","Galliformes","Phasianidae","Gallus","gallus","Gallus gallus","species",NA,NA,NA,NA,NA,NA,NA,NA,"Gallus gallus","LC"
+"https://www.ncbi.nlm.nih.gov/taxonomy/238855","Aves","Passeriformes","Leiothrichidae","Garrulax","canorus","Garrulax canorus","species",NA,NA,NA,NA,NA,NA,NA,NA,"Garrulax canorus","LC"
+"https://www.ncbi.nlm.nih.gov/taxonomy/1149625","Aves","Passeriformes","Leiothrichidae","Garrulax","maesi","Garrulax maesi","species",NA,NA,NA,NA,NA,NA,NA,NA,"Garrulax maesi","LC"
+"https://www.ncbi.nlm.nih.gov/taxonomy/1149627","Aves","Passeriformes","Leiothrichidae","Garrulax","palliatus","Garrulax palliatus","species",NA,NA,NA,NA,NA,NA,NA,NA,"Garrulax palliatus","NT"
+"https://www.ncbi.nlm.nih.gov/taxonomy/1743270","Aves","Passeriformes","Turdidae","Geokichla","citrina","Geokichla citrina","species",NA,NA,NA,NA,NA,NA,NA,NA,"Geokichla citrina","LC"
+"https://www.ncbi.nlm.nih.gov/taxonomy/1743340","Aves","Passeriformes","Turdidae","Geokichla","interpres","Geokichla interpres","species",NA,NA,NA,NA,NA,NA,NA,NA,"Geokichla interpres","EN"
+"https://www.ncbi.nlm.nih.gov/taxonomy/752197","Aves","Pelecaniformes","Ardeidae","Gorsachius","melanolophus","Gorsachius melanolophus","species",NA,NA,NA,NA,NA,NA,NA,NA,"Gorsachius melanolophus","LC"
+"https://www.ncbi.nlm.nih.gov/taxonomy/187124","Aves","Columbiformes","Columbidae","Goura","victoria","Goura victoria","species",NA,NA,NA,NA,NA,NA,NA,NA,"Goura victoria","NT"
+"https://www.ncbi.nlm.nih.gov/taxonomy/116992","Aves","Passeriformes","Sturnidae","Gracula","religiosa","Gracula religiosa","species",NA,NA,NA,NA,NA,NA,NA,NA,"Gracula religiosa","LC"
+"https://www.ncbi.nlm.nih.gov/taxonomy/2861762","Aves","Gruiformes","Rallidae","Gymnocrex","rosenbergii","Gymnocrex rosenbergii","species",NA,NA,NA,NA,NA,NA,NA,NA,"Gymnocrex rosenbergii","VU"
+"https://www.ncbi.nlm.nih.gov/taxonomy/1150656","Aves","Gruiformes","Rallidae","Habroptila","wallacii","Habroptila wallacii","species",NA,NA,NA,NA,NA,NA,NA,NA,"Habroptila wallacii","VU"
+"https://www.ncbi.nlm.nih.gov/taxonomy/475776","Aves","Galliformes","Phasianidae","Haematortyx","sanguiniceps","Haematortyx sanguiniceps","species",NA,NA,NA,NA,NA,NA,NA,NA,"Haematortyx sanguiniceps","LC"
+"https://www.ncbi.nlm.nih.gov/taxonomy/9634","Mammalia","Carnivora","Ursidae","Helarctos","malayanus","Helarctos malayanus","species",46000,50,20,30,3,2,1,3,"Helarctos malayanus","VU"
+"https://www.ncbi.nlm.nih.gov/taxonomy/94192","Mammalia","Carnivora","Viverridae","Hemigalus","derbyanus","Hemigalus derbyanus","species",2375,100,0,0,1,3,1,1,"Hemigalus derbyanus","NT"
+"https://www.ncbi.nlm.nih.gov/taxonomy/690596","Aves","Passeriformes","Pycnonotidae","Hemixos","cinereus","Hemixos cinereus","species",NA,NA,NA,NA,NA,NA,NA,NA,"Hemixos cinereus","LC"
+"https://www.ncbi.nlm.nih.gov/taxonomy/9699","Mammalia","Carnivora","Herpestidae","Herpestes",NA,"Herpestes","genus",NA,NA,NA,NA,NA,NA,NA,NA,"Herpestes",NA
+"https://www.ncbi.nlm.nih.gov/taxonomy/643831","Mammalia","Carnivora","Herpestidae","Herpestes","brachyurus","Herpestes brachyurus","species",1396.16,30,60,10,3,2,2,1,"Herpestes brachyurus","NT"
+"https://www.ncbi.nlm.nih.gov/taxonomy/39705","Mammalia","Carnivora","Herpestidae","Urva","edwardsii","Urva edwardsii","species",NA,NA,NA,NA,NA,NA,NA,NA,"Urva edwardsii",NA
+"https://www.ncbi.nlm.nih.gov/taxonomy/140016","Mammalia","Carnivora","Herpestidae","Urva","javanica","Urva javanica","species",NA,NA,NA,NA,NA,NA,NA,NA,"Urva javanica",NA
+"https://www.ncbi.nlm.nih.gov/taxonomy/1585997","Mammalia","Carnivora","Herpestidae","Herpestes","semitorquatus","Herpestes semitorquatus","species",1396.16,30,60,10,3,2,2,1,"Herpestes semitorquatus","NT"
+"https://www.ncbi.nlm.nih.gov/taxonomy/643832","Mammalia","Carnivora","Herpestidae","Herpestes","smithii","Herpestes smithii","species",1702.5,30,60,10,3,3,2,2,"Herpestes smithii","LC"
+"https://www.ncbi.nlm.nih.gov/taxonomy/328699","Mammalia","Carnivora","Herpestidae","Herpestes","urva","Herpestes urva","species",2123.695,30,60,10,3,3,2,4,"Herpestes urva","LC"
+"https://www.ncbi.nlm.nih.gov/taxonomy/9697","Mammalia","Carnivora","Herpestidae",NA,NA,"Herpestidae","family",NA,NA,NA,NA,NA,NA,NA,NA,"Herpestidae",NA
+"https://www.ncbi.nlm.nih.gov/taxonomy/1149634","Aves","Passeriformes","Leiothrichidae","Heterophasia","picaoides","Heterophasia picaoides","species",NA,NA,NA,NA,NA,NA,NA,NA,"Heterophasia picaoides","LC"
+"https://www.ncbi.nlm.nih.gov/taxonomy/9606","Mammalia","Primates","Hominidae","Homo","sapiens","Homo sapiens","species",62035,6,29,65,1,2,3,NA,"Not recognised",NA
+"https://www.ncbi.nlm.nih.gov/taxonomy/95912","Mammalia","Carnivora","Hyaenidae","Hyaena","hyaena","Hyaena hyaena","species",35070.51,10,80,10,1,2,2,2,"Hyaena hyaena","NT"
+"https://www.ncbi.nlm.nih.gov/taxonomy/137537","Aves","Passeriformes","Pittidae","Hydrornis","baudii","Hydrornis baudii","species",NA,NA,NA,NA,NA,NA,NA,NA,"Hydrornis baudii","VU"
+"https://www.ncbi.nlm.nih.gov/taxonomy/397296","Aves","Passeriformes","Pittidae","Hydrornis","elliotii","Hydrornis elliotii","species",NA,NA,NA,NA,NA,NA,NA,NA,"Hydrornis elliotii","LC"
+"https://www.ncbi.nlm.nih.gov/taxonomy/363771","Aves","Passeriformes","Pittidae","Hydrornis","oatesi","Hydrornis oatesi","species",NA,NA,NA,NA,NA,NA,NA,NA,"Hydrornis oatesi","LC"
+"https://www.ncbi.nlm.nih.gov/taxonomy/2744962","Aves","Passeriformes","Pittidae","Hydrornis","schwaneri","Hydrornis schwaneri","species",NA,NA,NA,NA,NA,NA,NA,NA,"Hydrornis schwaneri","LC"
+"https://www.ncbi.nlm.nih.gov/taxonomy/363772","Aves","Passeriformes","Pittidae","Hydrornis","soror","Hydrornis soror","species",NA,NA,NA,NA,NA,NA,NA,NA,"Hydrornis soror","LC"
+"https://www.ncbi.nlm.nih.gov/taxonomy/2494278","Mammalia","Artiodactyla","Cervidae","Hyelaphus","porcinus","Hyelaphus porcinus","species",NA,NA,NA,NA,NA,NA,NA,NA,"Hyelaphus porcinus",NA
+"https://www.ncbi.nlm.nih.gov/taxonomy/9579","Mammalia","Primates","Hylobatidae","Hylobates","agilis","Hylobates agilis","species",5829.08,10,0,90,2,2,3,1,"Hylobates agilis","EN"
+"https://www.ncbi.nlm.nih.gov/taxonomy/9580","Mammalia","Primates","Hylobatidae","Hylobates","lar","Hylobates lar","species",6194.305,10,0,90,2,1,3,1,"Hylobates lar","EN"
+"https://www.ncbi.nlm.nih.gov/taxonomy/10135","Mammalia","Rodentia","Hystricidae",NA,NA,"Hystricidae","family",NA,NA,NA,NA,NA,NA,NA,NA,"Hystricidae",NA
+"https://www.ncbi.nlm.nih.gov/taxonomy/143286","Mammalia","Rodentia","Hystricidae","Hystrix","brachyura","Hystrix brachyura","species",8000,0,0,100,2,1,1,3,"Hystrix brachyura","LC"
+"https://www.ncbi.nlm.nih.gov/taxonomy/1936104","Mammalia","Rodentia","Hystricidae","Hystrix","crassispinis","Hystrix crassispinis","species",4584.6,0,0,100,2,1,1,1,"Hystrix crassispinis","LC"
+"https://www.ncbi.nlm.nih.gov/taxonomy/192883","Mammalia","Rodentia","Hystricidae","Hystrix","indica","Hystrix indica","species",17325,0,0,100,2,1,1,4,"Hystrix indica","LC"
+"https://www.ncbi.nlm.nih.gov/taxonomy/201345","Aves","Passeriformes","Timaliidae","Kenopia","striata","Kenopia striata","species",NA,NA,NA,NA,NA,NA,NA,NA,"Kenopia striata","NT"
+"https://www.ncbi.nlm.nih.gov/taxonomy/2653979","Aves","Strigiformes","Strigidae","Ketupa","ketupu","Ketupa ketupu","species",NA,NA,NA,NA,NA,NA,NA,NA,"Ketupa ketupu","LC"
+"https://www.ncbi.nlm.nih.gov/taxonomy/466050","Aves","Passeriformes","Laniidae","Lanius","tigrinus","Lanius tigrinus","species",NA,NA,NA,NA,NA,NA,NA,NA,"Lanius tigrinus","LC"
+"https://www.ncbi.nlm.nih.gov/taxonomy/1636723","Mammalia","Rodentia","Sciuridae","Lariscus","hosei","Lariscus hosei","species",180,0,0,100,2,1,3,1,"Lariscus hosei","LC"
+"https://www.ncbi.nlm.nih.gov/taxonomy/226558","Mammalia","Rodentia","Sciuridae","Lariscus","insignis","Lariscus insignis","species",174.41,0,0,100,2,1,3,1,"Lariscus insignis","LC"
+"https://www.ncbi.nlm.nih.gov/taxonomy/69073","Mammalia","Rodentia","Muridae","Leopoldamys","sabanus","Leopoldamys sabanus","species",347.61,50,0,50,2,2,1,1,"Leopoldamys sabanus","LC"
+"https://www.ncbi.nlm.nih.gov/taxonomy/52779","Aves","Ciconiiformes","Ciconiidae","Leptoptilos","javanicus","Leptoptilos javanicus","species",NA,NA,NA,NA,NA,NA,NA,NA,"Leptoptilos javanicus","VU"
+"https://www.ncbi.nlm.nih.gov/taxonomy/2791018","Mammalia","Lagomorpha","Leporidae","Lepus","nigricollis","Lepus nigricollis","species",2196.875,0,0,100,1,1,1,3,"Lepus nigricollis","LC"
+"https://www.ncbi.nlm.nih.gov/taxonomy/1418021","Mammalia","Lagomorpha","Leporidae","Lepus","peguensis","Lepus peguensis","species",2267.5,0,0,100,1,1,1,5,"Lepus peguensis","LC"
+"https://www.ncbi.nlm.nih.gov/taxonomy/9041","Aves","Galliformes","Phasianidae","Lophura",NA,"Lophura","genus",NA,NA,NA,NA,NA,NA,NA,NA,"Lophura",NA
+"https://www.ncbi.nlm.nih.gov/taxonomy/9042","Aves","Galliformes","Phasianidae","Lophura","bulweri","Lophura bulweri","species",NA,NA,NA,NA,NA,NA,NA,NA,"Lophura bulweri","VU"
+"https://www.ncbi.nlm.nih.gov/taxonomy/30402","Aves","Galliformes","Phasianidae","Lophura","diardi","Lophura diardi","species",NA,NA,NA,NA,NA,NA,NA,NA,"Lophura diardi","LC"
+"https://www.ncbi.nlm.nih.gov/taxonomy/140443","Aves","Galliformes","Phasianidae","Lophura","erythrophthalma","Lophura erythrophthalma","species",NA,NA,NA,NA,NA,NA,NA,NA,"Lophura erythrophthalma","CR"
+"https://www.ncbi.nlm.nih.gov/taxonomy/9044","Aves","Galliformes","Phasianidae","Lophura","ignita","Lophura ignita","species",NA,NA,NA,NA,NA,NA,NA,NA,"Lophura ignita","VU"
+"https://www.ncbi.nlm.nih.gov/taxonomy/140447","Aves","Galliformes","Phasianidae","Lophura","inornata","Lophura inornata","species",NA,NA,NA,NA,NA,NA,NA,NA,"Lophura inornata","NT"
+"https://www.ncbi.nlm.nih.gov/taxonomy/9046","Aves","Galliformes","Phasianidae","Lophura","nycthemera","Lophura nycthemera","species",NA,NA,NA,NA,NA,NA,NA,NA,"Lophura nycthemera","LC"
+"https://www.ncbi.nlm.nih.gov/taxonomy/466535","Aves","Galliformes","Phasianidae","Lophura","rufa","Lophura rufa","species",NA,NA,NA,NA,NA,NA,NA,NA,"Lophura rufa","VU"
+"https://www.ncbi.nlm.nih.gov/taxonomy/9657","Mammalia","Carnivora","Mustelidae","Lutra","lutra","Lutra lutra","species",7809.345,30,70,0,3,3,2,5,"Lutra lutra","NT"
+"https://www.ncbi.nlm.nih.gov/taxonomy/169417","Mammalia","Carnivora","Mustelidae",NA,NA,"Mustelidae","family",NA,NA,NA,NA,NA,NA,NA,NA,"Mustelidae",NA
+"https://www.ncbi.nlm.nih.gov/taxonomy/452644","Mammalia","Carnivora","Mustelidae","Lutrogale","perspicillata","Lutrogale perspicillata","species",8956.245,30,70,0,3,3,3,5,"Lutrogale perspicillata","VU"
+"https://www.ncbi.nlm.nih.gov/taxonomy/9539","Mammalia","Primates","Cercopithecidae","Macaca",NA,"Macaca","genus",NA,NA,NA,NA,NA,NA,NA,NA,"Macaca",NA
+"https://www.ncbi.nlm.nih.gov/taxonomy/9540","Mammalia","Primates","Cercopithecidae","Macaca","arctoides","Macaca arctoides","species",9353,10,0,90,3,2,3,1,"Macaca arctoides","VU"
+"https://www.ncbi.nlm.nih.gov/taxonomy/9551","Mammalia","Primates","Cercopithecidae","Macaca","assamensis","Macaca assamensis","species",8900,10,0,90,3,2,3,1,"Macaca assamensis","NT"
+"https://www.ncbi.nlm.nih.gov/taxonomy/9541","Mammalia","Primates","Cercopithecidae","Macaca","fascicularis","Macaca fascicularis","species",4569.32,50,0,50,2,3,3,3,"Macaca fascicularis","EN"
+"https://www.ncbi.nlm.nih.gov/taxonomy/90387","Mammalia","Primates","Cercopithecidae","Macaca","leonina","Macaca leonina","species",7603.39,10,0,90,1,1,3,1,"Macaca leonina","VU"
+"https://www.ncbi.nlm.nih.gov/taxonomy/1885588","Mammalia","Primates","Cercopithecidae","Macaca","leucogenys","Macaca leucogenys","species",NA,NA,NA,NA,NA,NA,NA,NA,"Macaca leucogenys","EN"
+"https://www.ncbi.nlm.nih.gov/taxonomy/9544","Mammalia","Primates","Cercopithecidae","Macaca","mulatta","Macaca mulatta","species",6614,10,0,90,3,2,3,4,"Macaca mulatta","LC"
+"https://www.ncbi.nlm.nih.gov/taxonomy/9545","Mammalia","Primates","Cercopithecidae","Macaca","nemestrina","Macaca nemestrina","species",7603.39,10,0,90,1,1,3,2,"Macaca nemestrina","EN"
+"https://www.ncbi.nlm.nih.gov/taxonomy/54600","Mammalia","Primates","Cercopithecidae","Macaca","nigra","Macaca nigra","species",7662.195,10,0,90,1,2,3,1,"Macaca nigra","CR"
+"https://www.ncbi.nlm.nih.gov/taxonomy/90385","Mammalia","Primates","Cercopithecidae","Macaca","ochreata","Macaca ochreata","species",7290.3,10,0,90,3,2,3,1,"Macaca ochreata","VU"
+"https://www.ncbi.nlm.nih.gov/taxonomy/177178","Aves","Galliformes","Megapodiidae","Macrocephalon","maleo","Macrocephalon maleo","species",NA,NA,NA,NA,NA,NA,NA,NA,"Macrocephalon maleo","CR"
+"https://www.ncbi.nlm.nih.gov/taxonomy/1792496","Aves","Passeriformes","Pellorneidae","Pellorneum","malaccense","Pellorneum malaccense","species",NA,NA,NA,NA,NA,NA,NA,NA,"Pellorneum malaccense","NT"
+"https://www.ncbi.nlm.nih.gov/taxonomy/1070450","Aves","Passeriformes","Timaliidae","Malacopteron","affine","Malacopteron affine","species",NA,NA,NA,NA,NA,NA,NA,NA,"Malacopteron affine","NT"
+"https://www.ncbi.nlm.nih.gov/taxonomy/9972","Mammalia","Pholidota","Manidae",NA,NA,"Manidae","family",NA,NA,NA,NA,NA,NA,NA,NA,"Manidae",NA
+"https://www.ncbi.nlm.nih.gov/taxonomy/9973","Mammalia","Pholidota","Manidae","Manis",NA,"Manis","genus",NA,NA,NA,NA,NA,NA,NA,NA,"Manis",NA
+"https://www.ncbi.nlm.nih.gov/taxonomy/1496684","Mammalia","Pholidota","Manidae","Manis","crassicaudata","Manis crassicaudata","species",11963.78,100,0,0,1,3,1,3,"Manis crassicaudata","EN"
+"https://www.ncbi.nlm.nih.gov/taxonomy/9974","Mammalia","Pholidota","Manidae","Manis","javanica","Manis javanica","species",4540.855,100,0,0,1,3,1,4,"Manis javanica","CR"
+"https://www.ncbi.nlm.nih.gov/taxonomy/143292","Mammalia","Pholidota","Manidae","Manis","pentadactyla","Manis pentadactyla","species",3637.5,100,0,0,1,3,1,3,"Manis pentadactyla","CR"
+"https://www.ncbi.nlm.nih.gov/taxonomy/74864","Mammalia","Carnivora","Mustelidae","Martes","flavigula","Martes flavigula","species",2500,10,80,10,3,2,3,3,"Martes flavigula","LC"
+"https://www.ncbi.nlm.nih.gov/taxonomy/9659","Mammalia","Carnivora","Mustelidae","Martes","foina","Martes foina","species",1700,0,70,30,3,2,2,4,"Martes foina","LC"
+"https://www.ncbi.nlm.nih.gov/taxonomy/69080","Mammalia","Rodentia","Muridae","Maxomys",NA,"Maxomys","genus",NA,NA,NA,NA,NA,NA,NA,NA,"Maxomys",NA
+"https://www.ncbi.nlm.nih.gov/taxonomy/69081","Mammalia","Rodentia","Muridae","Maxomys","surifer","Maxomys surifer","species",150.48,10,10,80,3,2,1,2,"Maxomys surifer","LC"
+"https://www.ncbi.nlm.nih.gov/taxonomy/177165","Aves","Galliformes","Megapodiidae","Megapodius","cumingii","Megapodius cumingii","species",NA,NA,NA,NA,NA,NA,NA,NA,"Megapodius cumingii","LC"
+"https://www.ncbi.nlm.nih.gov/taxonomy/177166","Aves","Galliformes","Megapodiidae","Megapodius","decollatus","Megapodius decollatus","species",NA,NA,NA,NA,NA,NA,NA,NA,"Megapodius decollatus","LC"
+"https://www.ncbi.nlm.nih.gov/taxonomy/8979","Aves","Galliformes","Megapodiidae","Megapodius","freycinet","Megapodius freycinet","species",NA,NA,NA,NA,NA,NA,NA,NA,"Megapodius freycinet","LC"
+"https://www.ncbi.nlm.nih.gov/taxonomy/9664","Mammalia","Carnivora","Mustelidae","Mellivora","capensis","Mellivora capensis","species",10000,20,70,10,3,2,3,4,"Mellivora capensis","LC"
+"https://www.ncbi.nlm.nih.gov/taxonomy/204266","Mammalia","Carnivora","Mustelidae","Melogale",NA,"Melogale","genus",NA,NA,NA,NA,NA,NA,NA,NA,"Melogale",NA
+"https://www.ncbi.nlm.nih.gov/taxonomy/204267","Mammalia","Carnivora","Mustelidae","Melogale","moschata","Melogale moschata","species",805.25,40,30,30,3,3,2,4,"Melogale moschata","LC"
+"https://www.ncbi.nlm.nih.gov/taxonomy/470562","Mammalia","Carnivora","Mustelidae","Melogale","personata","Melogale personata","species",1922.63,40,30,30,3,3,2,4,"Melogale personata","LC"
+"https://www.ncbi.nlm.nih.gov/taxonomy/9636","Mammalia","Carnivora","Ursidae","Melursus","ursinus","Melursus ursinus","species",99999.99,70,0,30,2,2,2,3,"Melursus ursinus","VU"
+"https://www.ncbi.nlm.nih.gov/taxonomy/52808","Mammalia","Rodentia","Sciuridae","Menetes","berdmorei","Menetes berdmorei","species",195,0,0,100,2,1,3,3,"Menetes berdmorei","LC"
+"https://www.ncbi.nlm.nih.gov/taxonomy/45806","Aves","Passeriformes","Motacillidae","Motacilla",NA,"Motacilla","genus",NA,NA,NA,NA,NA,NA,NA,NA,"Motacilla",NA
+"https://www.ncbi.nlm.nih.gov/taxonomy/9885","Mammalia","Artiodactyla","Cervidae","Muntiacus",NA,"Muntiacus","genus",NA,NA,NA,NA,NA,NA,NA,NA,"Muntiacus",NA
+"https://www.ncbi.nlm.nih.gov/taxonomy/1826178","Mammalia","Artiodactyla","Cervidae","Muntiacus","atherodes","Muntiacus atherodes","species",18939.1,0,0,100,2,1,2,2,"Muntiacus atherodes","NT"
+"https://www.ncbi.nlm.nih.gov/taxonomy/71855","Mammalia","Artiodactyla","Cervidae","Muntiacus","feae","Muntiacus feae","species",21999.99,0,0,100,2,1,2,1,"Muntiacus feae","DD"
+"https://www.ncbi.nlm.nih.gov/taxonomy/9888","Mammalia","Artiodactyla","Cervidae","Muntiacus","muntjak","Muntiacus muntjak","species",17611.59,0,0,100,2,1,2,2,"Muntiacus muntjak","LC"
+"https://www.ncbi.nlm.nih.gov/taxonomy/9886","Mammalia","Artiodactyla","Cervidae","Muntiacus","reevesi","Muntiacus reevesi","species",13499.94,0,0,100,2,1,2,2,"Muntiacus reevesi","LC"
+"https://www.ncbi.nlm.nih.gov/taxonomy/109295","Mammalia","Artiodactyla","Cervidae","Muntiacus","rooseveltorum","Muntiacus rooseveltorum","species",13499.94,0,0,100,2,1,2,1,"Muntiacus rooseveltorum","DD"
+"https://www.ncbi.nlm.nih.gov/taxonomy/9887","Mammalia","Artiodactyla","Cervidae","Muntiacus","vaginalis","Muntiacus vaginalis","species",17611.59,0,0,100,2,1,2,4,"Muntiacus vaginalis","LC"
+"https://www.ncbi.nlm.nih.gov/taxonomy/109296","Mammalia","Artiodactyla","Cervidae","Muntiacus","vuquangensis","Muntiacus vuquangensis","species",36690.82,0,0,100,1,1,2,1,"Muntiacus vuquangensis","CR"
+"https://www.ncbi.nlm.nih.gov/taxonomy/10066","Mammalia","Rodentia","Muridae",NA,NA,"Muridae","family",NA,NA,NA,NA,NA,NA,NA,NA,"Muridae",NA
+"https://www.ncbi.nlm.nih.gov/taxonomy/36291","Aves","Passeriformes","Muscicapidae",NA,NA,"Muscicapidae","family",NA,NA,NA,NA,NA,NA,NA,NA,"Muscicapidae",NA
+"https://www.ncbi.nlm.nih.gov/taxonomy/9665","Mammalia","Carnivora","Mustelidae","Mustela",NA,"Mustela","genus",NA,NA,NA,NA,NA,NA,NA,NA,"Mustela",NA
+"https://www.ncbi.nlm.nih.gov/taxonomy/272460","Mammalia","Carnivora","Mustelidae","Mustela","kathiah","Mustela kathiah","species",263.74,0,100,0,1,3,2,2,"Mustela kathiah","LC"
+"https://www.ncbi.nlm.nih.gov/taxonomy/415383","Mammalia","Carnivora","Mustelidae","Mustela","nudipes","Mustela nudipes","species",569.42,0,100,0,1,3,2,3,"Mustela nudipes","LC"
+"https://www.ncbi.nlm.nih.gov/taxonomy/244218","Mammalia","Carnivora","Mustelidae","Mustela","strigidorsa","Mustela strigidorsa","species",1500,0,100,0,1,3,2,3,"Mustela strigidorsa","LC"
+"https://www.ncbi.nlm.nih.gov/taxonomy/9655","Mammalia","Carnivora","Mustelidae",NA,NA,"Mustelidae","family",NA,NA,NA,NA,NA,NA,NA,NA,"Mustelidae",NA
+"https://www.ncbi.nlm.nih.gov/taxonomy/311557","Mammalia","Carnivora","Mephitidae","Mydaus","javanensis","Mydaus javanensis","species",2500,80,0,20,2,3,1,4,"Mydaus javanensis","LC"
+"https://www.ncbi.nlm.nih.gov/taxonomy/55045","Mammalia","Carnivora","Mephitidae","Mydaus","marchei","Mydaus marchei","species",2500,80,0,20,2,3,2,4,"Mydaus marchei","LC"
+"https://www.ncbi.nlm.nih.gov/taxonomy/869933","Aves","Passeriformes","Muscicapidae","Myophonus","caeruleus","Myophonus caeruleus","species",NA,NA,NA,NA,NA,NA,NA,NA,"Myophonus caeruleus","LC"
+"https://www.ncbi.nlm.nih.gov/taxonomy/758462","Aves","Passeriformes","Muscicapidae","Myophonus","melanurus","Myophonus melanurus","species",NA,NA,NA,NA,NA,NA,NA,NA,"Myophonus melanurus","LC"
+"https://www.ncbi.nlm.nih.gov/taxonomy/34871","Mammalia","Artiodactyla","Bovidae","Naemorhedus","goral","Naemorhedus goral","species",28231.59,0,0,100,1,1,2,4,"Naemorhedus goral","NT"
+"https://www.ncbi.nlm.nih.gov/taxonomy/427616","Mammalia","Carnivora","Felidae","Neofelis","diardi","Neofelis diardi","species",22500,0,100,0,1,3,3,1,"Neofelis diardi","VU"
+"https://www.ncbi.nlm.nih.gov/taxonomy/61452","Mammalia","Carnivora","Felidae","Neofelis","nebulosa","Neofelis nebulosa","species",19500,0,100,0,1,3,3,1,"Neofelis nebulosa","VU"
+"https://www.ncbi.nlm.nih.gov/taxonomy/104114","Mammalia","Lagomorpha","Leporidae","Nesolagus","netscheri","Nesolagus netscheri","species",1511.67,0,0,100,1,1,1,2,"Nesolagus netscheri","DD"
+"https://www.ncbi.nlm.nih.gov/taxonomy/235651","Mammalia","Lagomorpha","Leporidae","Nesolagus","timminsi","Nesolagus timminsi","species",2107.4,0,0,100,1,1,1,1,"Nesolagus timminsi","EN"
+"https://www.ncbi.nlm.nih.gov/taxonomy/307441","Aves","Accipitriformes","Accipitridae","Nisaetus","alboniger","Nisaetus alboniger","species",NA,NA,NA,NA,NA,NA,NA,NA,"Nisaetus alboniger","LC"
+"https://www.ncbi.nlm.nih.gov/taxonomy/252795","Aves","Accipitriformes","Accipitridae","Nisaetus","cirrhatus","Nisaetus cirrhatus","species",NA,NA,NA,NA,NA,NA,NA,NA,"Nisaetus cirrhatus","LC"
+"https://www.ncbi.nlm.nih.gov/taxonomy/248811","Mammalia","Rodentia","Muridae","Niviventer","confucianus","Niviventer confucianus","species",65,20,0,80,4,2,1,2,"Niviventer confucianus","LC"
+"https://www.ncbi.nlm.nih.gov/taxonomy/325165","Mammalia","Primates","Hylobatidae","Nomascus",NA,"Nomascus","genus",NA,NA,NA,NA,NA,NA,NA,NA,"Nomascus",NA
+"https://www.ncbi.nlm.nih.gov/taxonomy/310934","Mammalia","Primates","Lorisidae","Nycticebus","javanicus","Nycticebus javanicus","species",626,20,0,80,3,2,1,2,"Nycticebus javanicus","CR"
+"https://www.ncbi.nlm.nih.gov/taxonomy/101278","Mammalia","Primates","Lorisidae","Xanthonycticebus","pygmaeus","Xanthonycticebus pygmaeus","species",NA,NA,NA,NA,NA,NA,NA,NA,"Xanthonycticebus pygmaeus",NA
+"https://www.ncbi.nlm.nih.gov/taxonomy/9977","Mammalia","Lagomorpha","Ochotonidae","Ochotona",NA,"Ochotona","genus",NA,NA,NA,NA,NA,NA,NA,NA,"Ochotona",NA
+"https://www.ncbi.nlm.nih.gov/taxonomy/330748","Aves","Passeriformes","Cisticolidae","Orthotomus","atrogularis","Orthotomus atrogularis","species",NA,NA,NA,NA,NA,NA,NA,NA,"Orthotomus atrogularis","LC"
+"https://www.ncbi.nlm.nih.gov/taxonomy/1200317","Aves","Passeriformes","Cisticolidae","Orthotomus","ruficeps","Orthotomus ruficeps","species",NA,NA,NA,NA,NA,NA,NA,NA,"Orthotomus ruficeps","LC"
+"https://www.ncbi.nlm.nih.gov/taxonomy/61408","Mammalia","Carnivora","Felidae","Otocolobus","manul","Otocolobus manul","species",3500,0,100,0,1,3,2,4,"Otocolobus manul","LC"
+"https://www.ncbi.nlm.nih.gov/taxonomy/9675","Mammalia","Carnivora","Viverridae","Paguma","larvata","Paguma larvata","species",4300,20,60,20,3,2,1,3,"Paguma larvata","LC"
+"https://www.ncbi.nlm.nih.gov/taxonomy/9691","Mammalia","Carnivora","Felidae","Panthera","pardus","Panthera pardus","species",53074.995,0,100,0,1,3,1,6,"Panthera pardus","VU"
+"https://www.ncbi.nlm.nih.gov/taxonomy/9694","Mammalia","Carnivora","Felidae","Panthera","tigris","Panthera tigris","species",128800,0,100,0,1,3,2,2,"Panthera tigris","EN"
+"https://www.ncbi.nlm.nih.gov/taxonomy/29064","Mammalia","Carnivora","Felidae","Panthera","uncia","Panthera uncia","species",47812.5,0,100,0,1,3,2,3,"Panthera uncia","VU"
+"https://www.ncbi.nlm.nih.gov/taxonomy/71116","Mammalia","Carnivora","Viverridae","Paradoxurus",NA,"Paradoxurus","genus",NA,NA,NA,NA,NA,NA,NA,NA,"Paradoxurus",NA
+"https://www.ncbi.nlm.nih.gov/taxonomy/71117","Mammalia","Carnivora","Viverridae","Paradoxurus","hermaphroditus","Paradoxurus hermaphroditus","species",3180,20,40,40,4,2,1,4,"Paradoxurus hermaphroditus","LC"
+"https://www.ncbi.nlm.nih.gov/taxonomy/61410","Mammalia","Carnivora","Felidae","Pardofelis","marmorata","Pardofelis marmorata","species",47362.495,0,100,0,1,3,1,1,"Pardofelis marmorata","NT"
+"https://www.ncbi.nlm.nih.gov/taxonomy/9126","Aves","Passeriformes",NA,NA,NA,"Passeriformes","order",NA,NA,NA,NA,NA,NA,NA,NA,"Passeriformes",NA
+"https://www.ncbi.nlm.nih.gov/taxonomy/9050","Aves","Galliformes","Phasianidae","Pavo","muticus","Pavo muticus","species",NA,NA,NA,NA,NA,NA,NA,NA,"Pavo muticus","EN"
+"https://www.ncbi.nlm.nih.gov/taxonomy/1743389","Aves","Passeriformes","Pellorneidae",NA,NA,"Pellorneidae","family",NA,NA,NA,NA,NA,NA,NA,NA,"Pellorneidae",NA
+"https://www.ncbi.nlm.nih.gov/taxonomy/98145","Aves","Passeriformes","Pellorneidae","Pellorneum",NA,"Pellorneum","genus",NA,NA,NA,NA,NA,NA,NA,NA,"Pellorneum",NA
+"https://www.ncbi.nlm.nih.gov/taxonomy/589853","Aves","Passeriformes","Pellorneidae","Pellorneum","capistratum","Pellorneum capistratum","species",NA,NA,NA,NA,NA,NA,NA,NA,"Pellorneum capistratum","LC"
+"https://www.ncbi.nlm.nih.gov/taxonomy/38611","Mammalia","Peramelemorphia",NA,NA,NA,"Peramelemorphia","order",NA,NA,NA,NA,NA,NA,NA,NA,"Peramelemorphia",NA
+"https://www.ncbi.nlm.nih.gov/taxonomy/43551","Aves","Accipitriformes","Accipitridae","Pernis","apivorus","Pernis apivorus","species",NA,NA,NA,NA,NA,NA,NA,NA,"Pernis apivorus","LC"
+"https://www.ncbi.nlm.nih.gov/taxonomy/135717","Mammalia","Rodentia","Sciuridae","Petaurista","elegans","Petaurista elegans","species",1224,10,0,90,3,2,1,1,"Petaurista elegans","LC"
+"https://www.ncbi.nlm.nih.gov/taxonomy/55157","Mammalia","Rodentia","Sciuridae","Petaurista","petaurista","Petaurista petaurista","species",1330,10,0,90,3,2,1,1,"Petaurista petaurista","LC"
+"https://www.ncbi.nlm.nih.gov/taxonomy/65615","Mammalia","Diprotodontia","Phalangeridae","Phalanger","gymnotis","Phalanger gymnotis","species",2400,0,0,100,1,2,1,2,"Phalanger gymnotis","LC"
+"https://www.ncbi.nlm.nih.gov/taxonomy/9005","Aves","Galliformes","Phasianidae",NA,NA,"Phasianidae","family",NA,NA,NA,NA,NA,NA,NA,NA,"Phasianidae",NA
+"https://www.ncbi.nlm.nih.gov/taxonomy/9971","Mammalia","Pholidota",NA,NA,NA,"Pholidota","order",NA,NA,NA,NA,NA,NA,NA,NA,"Pholidota",NA
+"https://www.ncbi.nlm.nih.gov/taxonomy/535306","Aves","Piciformes","Picidae","Picus","puniceus","Picus puniceus","species",NA,NA,NA,NA,NA,NA,NA,NA,"Picus puniceus","LC"
+"https://www.ncbi.nlm.nih.gov/taxonomy/265622","Aves","Passeriformes","Pittidae","Hydrornis","guajana","Hydrornis guajana","species",NA,NA,NA,NA,NA,NA,NA,NA,"Hydrornis guajana",NA
+"https://www.ncbi.nlm.nih.gov/taxonomy/397298","Aves","Passeriformes","Pittidae","Pitta","maxima","Pitta maxima","species",NA,NA,NA,NA,NA,NA,NA,NA,"Pitta maxima","LC"
+"https://www.ncbi.nlm.nih.gov/taxonomy/9163","Aves","Passeriformes","Pittidae","Pitta","sordida","Pitta sordida","species",NA,NA,NA,NA,NA,NA,NA,NA,"Pitta sordida","LC"
+"https://www.ncbi.nlm.nih.gov/taxonomy/9161","Aves","Passeriformes","Pittidae",NA,NA,"Pittidae","family",NA,NA,NA,NA,NA,NA,NA,NA,"Pittidae",NA
+"https://www.ncbi.nlm.nih.gov/taxonomy/8903","Aves","Caprimulgiformes","Podargidae",NA,NA,"Podargidae","family",NA,NA,NA,NA,NA,NA,NA,NA,"Podargidae",NA
+"https://www.ncbi.nlm.nih.gov/taxonomy/9059","Aves","Galliformes","Phasianidae","Polyplectron","bicalcaratum","Polyplectron bicalcaratum","species",NA,NA,NA,NA,NA,NA,NA,NA,"Polyplectron bicalcaratum","LC"
+"https://www.ncbi.nlm.nih.gov/taxonomy/142657","Aves","Galliformes","Phasianidae","Polyplectron","chalcurum","Polyplectron chalcurum","species",NA,NA,NA,NA,NA,NA,NA,NA,"Polyplectron chalcurum","LC"
+"https://www.ncbi.nlm.nih.gov/taxonomy/142660","Aves","Galliformes","Phasianidae","Polyplectron","malacense","Polyplectron malacense","species",NA,NA,NA,NA,NA,NA,NA,NA,"Polyplectron malacense","EN"
+"https://www.ncbi.nlm.nih.gov/taxonomy/9599","Mammalia","Primates","Hominidae","Pongo",NA,"Pongo","genus",NA,NA,NA,NA,NA,NA,NA,NA,"Pongo",NA
+"https://www.ncbi.nlm.nih.gov/taxonomy/9600","Mammalia","Primates","Hominidae","Pongo","pygmaeus","Pongo pygmaeus","species",58941.645,10,10,80,1,2,3,1,"Pongo pygmaeus","CR"
+"https://www.ncbi.nlm.nih.gov/taxonomy/9573","Mammalia","Primates","Cercopithecidae","Presbytis",NA,"Presbytis","genus",NA,NA,NA,NA,NA,NA,NA,NA,"Presbytis",NA
+"https://www.ncbi.nlm.nih.gov/taxonomy/78452","Mammalia","Primates","Cercopithecidae","Presbytis","comata","Presbytis comata","species",6550.07,0,0,100,3,1,3,1,"Presbytis comata","VU"
+"https://www.ncbi.nlm.nih.gov/taxonomy/78453","Mammalia","Primates","Cercopithecidae","Presbytis","femoralis","Presbytis femoralis","species",6466.75,0,0,100,3,1,3,2,"Presbytis femoralis","CR"
+"https://www.ncbi.nlm.nih.gov/taxonomy/1046092","Mammalia","Primates","Cercopithecidae","Presbytis","frontata","Presbytis frontata","species",5855.05,0,0,100,3,1,3,1,"Presbytis frontata","VU"
+"https://www.ncbi.nlm.nih.gov/taxonomy/1046093","Mammalia","Primates","Cercopithecidae","Presbytis","hosei","Presbytis hosei","species",6277.78,0,0,100,3,2,3,1,"Presbytis hosei","VU"
+"https://www.ncbi.nlm.nih.gov/taxonomy/78451","Mammalia","Primates","Cercopithecidae","Presbytis","melalophos","Presbytis melalophos","species",6466.75,0,0,100,3,1,3,1,"Presbytis melalophos","EN"
+"https://www.ncbi.nlm.nih.gov/taxonomy/1046101","Mammalia","Primates","Cercopithecidae","Presbytis","rubicunda","Presbytis rubicunda","species",6324.265,0,0,100,3,1,3,1,"Presbytis rubicunda","VU"
+"https://www.ncbi.nlm.nih.gov/taxonomy/9443","Mammalia","Primates",NA,NA,NA,"Primates","order",NA,NA,NA,NA,NA,NA,NA,NA,"Primates",NA
+"https://www.ncbi.nlm.nih.gov/taxonomy/37029","Mammalia","Carnivora","Felidae","Prionailurus","bengalensis","Prionailurus bengalensis","species",4150,0,100,0,1,3,2,3,"Prionailurus bengalensis","LC"
+"https://www.ncbi.nlm.nih.gov/taxonomy/61403","Mammalia","Carnivora","Felidae","Prionailurus","planiceps","Prionailurus planiceps","species",5141.88,0,100,0,2,3,1,2,"Prionailurus planiceps","EN"
+"https://www.ncbi.nlm.nih.gov/taxonomy/61387","Mammalia","Carnivora","Felidae","Prionailurus","rubiginosus","Prionailurus rubiginosus","species",1350,0,100,0,1,3,1,5,"Prionailurus rubiginosus","NT"
+"https://www.ncbi.nlm.nih.gov/taxonomy/61388","Mammalia","Carnivora","Felidae","Prionailurus","viverrinus","Prionailurus viverrinus","species",10650,20,80,0,4,3,1,5,"Prionailurus viverrinus","VU"
+"https://www.ncbi.nlm.nih.gov/taxonomy/94194","Mammalia","Carnivora","Viverridae","Prionodon","linsang","Prionodon linsang","species",691.415,30,70,0,2,3,1,1,"Prionodon linsang","LC"
+"https://www.ncbi.nlm.nih.gov/taxonomy/205655","Mammalia","Carnivora","Viverridae","Prionodon","pardicolor","Prionodon pardicolor","species",2821.34,30,70,0,2,3,1,3,"Prionodon pardicolor","LC"
+"https://www.ncbi.nlm.nih.gov/taxonomy/59542","Mammalia","Artiodactyla","Bovidae","Pseudois","nayaur","Pseudois nayaur","species",50917.595,0,0,100,1,1,2,3,"Pseudois nayaur","LC"
+"https://www.ncbi.nlm.nih.gov/taxonomy/320338","Mammalia","Scandentia","Tupaiidae","Ptilocercus","lowii","Ptilocercus lowii","species",42.5,40,30,30,3,2,1,1,"Ptilocercus lowii","LC"
+"https://www.ncbi.nlm.nih.gov/taxonomy/54133","Mammalia","Primates","Cercopithecidae","Pygathrix","nemaeus","Pygathrix nemaeus","species",9875,0,0,100,2,1,3,1,"Pygathrix nemaeus","CR"
+"https://www.ncbi.nlm.nih.gov/taxonomy/547197","Aves","Gruiformes","Rallidae","Rallina","eurizonoides","Rallina eurizonoides","species",NA,NA,NA,NA,NA,NA,NA,NA,"Rallina eurizonoides","LC"
+"https://www.ncbi.nlm.nih.gov/taxonomy/1294538","Aves","Gruiformes","Rallidae","Rallina","fasciata","Rallina fasciata","species",NA,NA,NA,NA,NA,NA,NA,NA,"Rallina fasciata","LC"
+"https://www.ncbi.nlm.nih.gov/taxonomy/10114","Mammalia","Rodentia","Muridae","Rattus",NA,"Rattus","genus",NA,NA,NA,NA,NA,NA,NA,NA,"Rattus",NA
+"https://www.ncbi.nlm.nih.gov/taxonomy/508668","Mammalia","Rodentia","Muridae","Rattus","nitidus","Rattus nitidus","species",100.02,30,0,70,3,2,1,3,"Rattus nitidus","LC"
+"https://www.ncbi.nlm.nih.gov/taxonomy/583359","Mammalia","Rodentia","Muridae","Rattus","pyctoris","Rattus pyctoris","species",136,30,0,70,3,2,1,3,"Rattus pyctoris","LC"
+"https://www.ncbi.nlm.nih.gov/taxonomy/10117","Mammalia","Rodentia","Muridae","Rattus","rattus","Rattus rattus","species",200,30,0,70,3,2,1,5,"Rattus rattus","LC"
+"https://www.ncbi.nlm.nih.gov/taxonomy/83755","Mammalia","Rodentia","Muridae","Rattus","tiomanicus","Rattus tiomanicus","species",142.68,30,0,70,3,2,1,3,"Rattus tiomanicus","LC"
+"https://www.ncbi.nlm.nih.gov/taxonomy/226821","Mammalia","Rodentia","Sciuridae","Ratufa","affinis","Ratufa affinis","species",1155.82,10,10,80,3,1,3,1,"Ratufa affinis","NT"
+"https://www.ncbi.nlm.nih.gov/taxonomy/226822","Mammalia","Rodentia","Sciuridae","Ratufa","bicolor","Ratufa bicolor","species",2000,10,10,80,3,1,3,1,"Ratufa bicolor","NT"
+"https://www.ncbi.nlm.nih.gov/taxonomy/151216","Aves","Galliformes","Phasianidae","Rheinardia","ocellata","Rheinardia ocellata","species",NA,NA,NA,NA,NA,NA,NA,NA,"Rheinardia ocellata","CR"
+"https://www.ncbi.nlm.nih.gov/taxonomy/226835","Mammalia","Rodentia","Sciuridae","Rheithrosciurus","macrotis","Rheithrosciurus macrotis","species",1353.27,0,0,100,1,1,3,1,"Rheithrosciurus macrotis","VU"
+"https://www.ncbi.nlm.nih.gov/taxonomy/102233","Mammalia","Perissodactyla","Rhinocerotidae","Rhinoceros","sondaicus","Rhinoceros sondaicus","species",1750000,0,0,100,2,1,2,1,"Rhinoceros sondaicus","CR"
+"https://www.ncbi.nlm.nih.gov/taxonomy/9809","Mammalia","Perissodactyla","Rhinocerotidae","Rhinoceros","unicornis","Rhinoceros unicornis","species",1600000,0,0,100,2,1,2,2,"Rhinoceros unicornis","VU"
+"https://www.ncbi.nlm.nih.gov/taxonomy/9803","Mammalia","Perissodactyla","Rhinocerotidae",NA,NA,"Rhinocerotidae","family",NA,NA,NA,NA,NA,NA,NA,NA,"Rhinocerotidae",NA
+"https://www.ncbi.nlm.nih.gov/taxonomy/226571","Mammalia","Rodentia","Sciuridae","Rhinosciurus","laticaudatus","Rhinosciurus laticaudatus","species",225.65,80,0,20,2,2,3,1,"Rhinosciurus laticaudatus","NT"
+"https://www.ncbi.nlm.nih.gov/taxonomy/512575","Aves","Passeriformes","Rhipiduridae","Rhipidura","javanica","Rhipidura javanica","species",NA,NA,NA,NA,NA,NA,NA,NA,"Rhipidura javanica","LC"
+"https://www.ncbi.nlm.nih.gov/taxonomy/53273","Mammalia","Rodentia","Spalacidae",NA,NA,"Spalacidae","family",NA,NA,NA,NA,NA,NA,NA,NA,"Spalacidae",NA
+"https://www.ncbi.nlm.nih.gov/taxonomy/53274","Mammalia","Rodentia","Spalacidae","Rhizomys",NA,"Rhizomys","genus",NA,NA,NA,NA,NA,NA,NA,NA,"Rhizomys",NA
+"https://www.ncbi.nlm.nih.gov/taxonomy/2055140","Mammalia","Rodentia","Spalacidae","Rhizomys","sumatrensis","Rhizomys sumatrensis","species",2750,0,0,100,3,1,1,1,"Rhizomys sumatrensis","LC"
+"https://www.ncbi.nlm.nih.gov/taxonomy/1303258","Aves","Bucerotiformes","Bucerotidae","Rhyticeros","plicatus","Rhyticeros plicatus","species",NA,NA,NA,NA,NA,NA,NA,NA,"Rhyticeros plicatus","LC"
+"https://www.ncbi.nlm.nih.gov/taxonomy/9989","Mammalia","Rodentia",NA,NA,NA,"Rodentia","order",NA,NA,NA,NA,NA,NA,NA,NA,"Rodentia",NA
+"https://www.ncbi.nlm.nih.gov/taxonomy/30405","Aves","Galliformes","Phasianidae","Rollulus","rouloul","Rollulus rouloul","species",NA,NA,NA,NA,NA,NA,NA,NA,"Rollulus rouloul","VU"
+"https://www.ncbi.nlm.nih.gov/taxonomy/43328","Mammalia","Artiodactyla","Cervidae","Rucervus","duvaucelii","Rucervus duvaucelii","species",171223.86,0,0,100,1,1,2,4,"Rucervus duvaucelii","VU"
+"https://www.ncbi.nlm.nih.gov/taxonomy/1088090","Mammalia","Artiodactyla","Cervidae","Rucervus","eldii","Rucervus eldii","species",95471.61,0,0,100,2,1,2,6,"Rucervus eldii","EN"
+"https://www.ncbi.nlm.nih.gov/taxonomy/1088130","Mammalia","Artiodactyla","Cervidae","Rusa","timorensis","Rusa timorensis","species",63000,0,0,100,1,1,2,4,"Rusa timorensis","VU"
+"https://www.ncbi.nlm.nih.gov/taxonomy/662561","Mammalia","Artiodactyla","Cervidae","Rusa","unicolor","Rusa unicolor","species",177522.9,0,0,100,1,1,2,6,"Rusa unicolor","VU"
+"https://www.ncbi.nlm.nih.gov/taxonomy/9392","Mammalia","Scandentia",NA,NA,NA,"Scandentia","order",NA,NA,NA,NA,NA,NA,NA,NA,"Scandentia",NA
+"https://www.ncbi.nlm.nih.gov/taxonomy/66056","Reptilia","Squamata","Scincidae",NA,NA,"Scincidae","family",NA,NA,NA,NA,NA,NA,NA,NA,"Scincidae",NA
+"https://www.ncbi.nlm.nih.gov/taxonomy/55153","Mammalia","Rodentia","Sciuridae",NA,NA,"Sciuridae","family",NA,NA,NA,NA,NA,NA,NA,NA,"Sciuridae",NA
+"https://www.ncbi.nlm.nih.gov/taxonomy/867382","Mammalia","Primates","Cercopithecidae","Semnopithecus","hector","Semnopithecus hector","species",12679.29,0,0,100,2,1,2,1,"Semnopithecus hector","NT"
+"https://www.ncbi.nlm.nih.gov/taxonomy/9376","Mammalia","Eulipotyphla","Soricidae",NA,NA,"Soricidae","family",NA,NA,NA,NA,NA,NA,NA,NA,"Soricidae",NA
+"https://www.ncbi.nlm.nih.gov/taxonomy/208451","Aves","Accipitriformes","Accipitridae","Spilornis","cheela","Spilornis cheela","species",NA,NA,NA,NA,NA,NA,NA,NA,"Spilornis cheela","LC"
+"https://www.ncbi.nlm.nih.gov/taxonomy/30458","Aves","Strigiformes",NA,NA,NA,"Strigiformes","order",NA,NA,NA,NA,NA,NA,NA,NA,"Strigiformes",NA
+"https://www.ncbi.nlm.nih.gov/taxonomy/9378","Mammalia","Eulipotyphla","Soricidae","Suncus","murinus","Suncus murinus","species",45.87,80,20,0,1,3,1,4,"Suncus murinus","LC"
+"https://www.ncbi.nlm.nih.gov/taxonomy/83761","Mammalia","Rodentia","Muridae","Sundamys","muelleri","Sundamys muelleri","species",345.24,20,10,70,3,2,1,2,"Sundamys muelleri","LC"
+"https://www.ncbi.nlm.nih.gov/taxonomy/226574","Mammalia","Rodentia","Sciuridae","Sundasciurus",NA,"Sundasciurus","genus",NA,NA,NA,NA,NA,NA,NA,NA,"Sundasciurus",NA
+"https://www.ncbi.nlm.nih.gov/taxonomy/1620830","Mammalia","Rodentia","Sciuridae","Sundasciurus","hippurus","Sundasciurus hippurus","species",335.145,10,0,90,2,2,3,1,"Sundasciurus hippurus","NT"
+"https://www.ncbi.nlm.nih.gov/taxonomy/9822","Mammalia","Artiodactyla","Suidae","Sus",NA,"Sus","genus",NA,NA,NA,NA,NA,NA,NA,NA,"Sus",NA
+"https://www.ncbi.nlm.nih.gov/taxonomy/41807","Mammalia","Artiodactyla","Suidae","Sus","barbatus","Sus barbatus","species",102750,10,20,70,1,2,2,1,"Sus barbatus","VU"
+"https://www.ncbi.nlm.nih.gov/taxonomy/315377","Mammalia","Artiodactyla","Suidae","Sus","cebifrons","Sus cebifrons","species",102750,10,20,70,1,2,2,1,"Sus cebifrons","CR"
+"https://www.ncbi.nlm.nih.gov/taxonomy/9823","Mammalia","Artiodactyla","Suidae","Sus","scrofa","Sus scrofa","species",135000,4,0,96,1,2,2,7,"Sus scrofa","LC"
+"https://www.ncbi.nlm.nih.gov/taxonomy/9590","Mammalia","Primates","Hylobatidae","Symphalangus","syndactylus","Symphalangus syndactylus","species",10869.5,10,0,90,1,2,3,1,"Symphalangus syndactylus","EN"
+"https://www.ncbi.nlm.nih.gov/taxonomy/1517991","Aves","Galliformes","Megapodiidae","Talegalla","jobiensis","Talegalla jobiensis","species",NA,NA,NA,NA,NA,NA,NA,NA,"Talegalla jobiensis","LC"
+"https://www.ncbi.nlm.nih.gov/taxonomy/226576","Mammalia","Rodentia","Sciuridae","Tamiops",NA,"Tamiops","genus",NA,NA,NA,NA,NA,NA,NA,NA,"Tamiops",NA
+"https://www.ncbi.nlm.nih.gov/taxonomy/461710","Mammalia","Rodentia","Sciuridae","Tamiops","mcclellandii","Tamiops mcclellandii","species",NA,NA,NA,NA,NA,NA,NA,NA,"Tamiops mcclellandii","LC"
+"https://www.ncbi.nlm.nih.gov/taxonomy/187003","Mammalia","Chiroptera","Emballonuridae","Taphozous","melanopogon","Taphozous melanopogon","species",25.99,100,0,0,1,3,2,3,"Taphozous melanopogon","LC"
+"https://www.ncbi.nlm.nih.gov/taxonomy/9802","Mammalia","Perissodactyla","Tapiridae","Tapirus","indicus","Tapirus indicus","species",296250,0,0,100,1,1,1,3,"Tapirus indicus","EN"
+"https://www.ncbi.nlm.nih.gov/taxonomy/9475","Mammalia","Primates","Tarsiidae",NA,NA,"Tarsiidae","family",NA,NA,NA,NA,NA,NA,NA,NA,"Tarsiidae",NA
+"https://www.ncbi.nlm.nih.gov/taxonomy/201367","Aves","Passeriformes","Timaliidae","Timalia","pileata","Timalia pileata","species",NA,NA,NA,NA,NA,NA,NA,NA,"Timalia pileata","LC"
+"https://www.ncbi.nlm.nih.gov/taxonomy/54136","Mammalia","Primates","Cercopithecidae","Trachypithecus",NA,"Trachypithecus","genus",NA,NA,NA,NA,NA,NA,NA,NA,"Trachypithecus",NA
+"https://www.ncbi.nlm.nih.gov/taxonomy/122765","Mammalia","Primates","Cercopithecidae","Trachypithecus","cristatus","Trachypithecus cristatus","species",7071.5,0,0,100,2,1,3,1,"Trachypithecus cristatus","VU"
+"https://www.ncbi.nlm.nih.gov/taxonomy/54180","Mammalia","Primates","Cercopithecidae","Trachypithecus","francoisi","Trachypithecus francoisi","species",7604.75,0,0,100,2,1,3,2,"Trachypithecus francoisi","EN"
+"https://www.ncbi.nlm.nih.gov/taxonomy/271260","Mammalia","Primates","Cercopithecidae","Trachypithecus","germaini","Trachypithecus germaini","species",7071.5,0,0,100,2,1,3,1,"Trachypithecus germaini","EN"
+"https://www.ncbi.nlm.nih.gov/taxonomy/54181","Mammalia","Primates","Cercopithecidae","Trachypithecus","obscurus","Trachypithecus obscurus","species",7163.94,0,0,100,2,1,3,1,"Trachypithecus obscurus","EN"
+"https://www.ncbi.nlm.nih.gov/taxonomy/61618","Mammalia","Primates","Cercopithecidae","Trachypithecus","phayrei","Trachypithecus phayrei","species",7247.88,0,0,100,2,1,3,1,"Trachypithecus phayrei","EN"
+"https://www.ncbi.nlm.nih.gov/taxonomy/1042121","Mammalia","Primates","Cercopithecidae","Trachypithecus","shortridgei","Trachypithecus shortridgei","species",11450,0,0,100,2,1,3,1,"Trachypithecus shortridgei","EN"
+"https://www.ncbi.nlm.nih.gov/taxonomy/9847","Mammalia","Artiodactyla","Tragulidae","Tragulus",NA,"Tragulus","genus",NA,NA,NA,NA,NA,NA,NA,NA,"Tragulus",NA
+"https://www.ncbi.nlm.nih.gov/taxonomy/1088131","Mammalia","Artiodactyla","Tragulidae","Tragulus","kanchil","Tragulus kanchil","species",3850,0,0,100,2,1,1,3,"Tragulus kanchil","LC"
+"https://www.ncbi.nlm.nih.gov/taxonomy/9848","Mammalia","Artiodactyla","Tragulidae","Tragulus","napu","Tragulus napu","species",3850,0,0,100,2,1,1,2,"Tragulus napu","LC"
+"https://www.ncbi.nlm.nih.gov/taxonomy/115702","Aves","Columbiformes","Columbidae","Treron","vernans","Treron vernans","species",NA,NA,NA,NA,NA,NA,NA,NA,"Treron vernans","LC"
+"https://www.ncbi.nlm.nih.gov/taxonomy/73865","Mammalia","Rodentia","Hystricidae","Trichys","fasciculata","Trichys fasciculata","species",1750,0,0,100,2,1,1,1,"Trichys fasciculata","LC"
+"https://www.ncbi.nlm.nih.gov/taxonomy/9394","Mammalia","Scandentia","Tupaiidae","Tupaia",NA,"Tupaia","genus",NA,NA,NA,NA,NA,NA,NA,NA,"Tupaia",NA
+"https://www.ncbi.nlm.nih.gov/taxonomy/37347","Mammalia","Scandentia","Tupaiidae","Tupaia","belangeri","Tupaia belangeri","species",200,90,0,10,1,2,3,3,"Tupaia belangeri","LC"
+"https://www.ncbi.nlm.nih.gov/taxonomy/9395","Mammalia","Scandentia","Tupaiidae","Tupaia","glis","Tupaia glis","species",159,90,0,10,1,2,3,1,"Tupaia glis","LC"
+"https://www.ncbi.nlm.nih.gov/taxonomy/320343","Mammalia","Scandentia","Tupaiidae","Tupaia","javanica","Tupaia javanica","species",105,90,0,10,1,2,3,1,"Tupaia javanica","LC"
+"https://www.ncbi.nlm.nih.gov/taxonomy/1035795","Mammalia","Scandentia","Tupaiidae","Tupaia","montana","Tupaia montana","species",225.525,90,0,10,1,2,3,1,"Tupaia montana","LC"
+"https://www.ncbi.nlm.nih.gov/taxonomy/1035796","Mammalia","Scandentia","Tupaiidae","Tupaia","picta","Tupaia picta","species",168.05,90,0,10,1,2,3,1,"Tupaia picta","LC"
+"https://www.ncbi.nlm.nih.gov/taxonomy/70687","Mammalia","Scandentia","Tupaiidae","Tupaia","tana","Tupaia tana","species",197.8,90,0,10,1,2,3,1,"Tupaia tana","LC"
+"https://www.ncbi.nlm.nih.gov/taxonomy/9393","Mammalia","Scandentia","Tupaiidae",NA,NA,"Tupaiidae","family",NA,NA,NA,NA,NA,NA,NA,NA,"Tupaiidae",NA
+"https://www.ncbi.nlm.nih.gov/taxonomy/9183","Aves","Passeriformes","Turdidae",NA,NA,"Turdidae","family",NA,NA,NA,NA,NA,NA,NA,NA,"Turdidae",NA
+"https://www.ncbi.nlm.nih.gov/taxonomy/9632","Mammalia","Carnivora","Ursidae",NA,NA,"Ursidae","family",NA,NA,NA,NA,NA,NA,NA,NA,"Ursidae",NA
+"https://www.ncbi.nlm.nih.gov/taxonomy/9642","Mammalia","Carnivora","Ursidae","Ursus","thibetanus","Ursus thibetanus","species",99714.19,10,20,70,2,1,2,5,"Ursus thibetanus","VU"
+"https://www.ncbi.nlm.nih.gov/taxonomy/8556","Reptilia","Squamata","Varanidae","Varanus",NA,"Varanus","genus",NA,NA,NA,NA,NA,NA,NA,NA,"Varanus",NA
+"https://www.ncbi.nlm.nih.gov/taxonomy/62042","Reptilia","Squamata","Varanidae","Varanus","gouldii","Varanus gouldii","species",NA,NA,NA,NA,NA,NA,NA,NA,"Varanus gouldii","LC"
+"https://www.ncbi.nlm.nih.gov/taxonomy/735376","Reptilia","Squamata","Varanidae","Varanus","nebulosus","Varanus nebulosus","species",NA,NA,NA,NA,NA,NA,NA,NA,"Varanus nebulosus",NA
+"https://www.ncbi.nlm.nih.gov/taxonomy/169851","Reptilia","Squamata","Varanidae","Varanus","rudicollis","Varanus rudicollis","species",NA,NA,NA,NA,NA,NA,NA,NA,"Varanus rudicollis","DD"
+"https://www.ncbi.nlm.nih.gov/taxonomy/62051","Reptilia","Squamata","Varanidae","Varanus","salvator","Varanus salvator","species",NA,NA,NA,NA,NA,NA,NA,NA,"Varanus salvator","LC"
+"https://www.ncbi.nlm.nih.gov/taxonomy/205656","Mammalia","Carnivora","Viverridae","Viverra","megaspila","Viverra megaspila","species",9250,10,70,20,2,2,2,3,"Viverra megaspila","EN"
+"https://www.ncbi.nlm.nih.gov/taxonomy/71121","Mammalia","Carnivora","Viverridae","Viverra","tangalunga","Viverra tangalunga","species",7349.99,10,70,20,2,2,2,2,"Viverra tangalunga","LC"
+"https://www.ncbi.nlm.nih.gov/taxonomy/94178","Mammalia","Carnivora","Viverridae","Viverra","zibetha","Viverra zibetha","species",10000,10,80,10,3,2,2,3,"Viverra zibetha","LC"
+"https://www.ncbi.nlm.nih.gov/taxonomy/94195","Mammalia","Carnivora","Viverridae","Viverricula",NA,"Viverricula","genus",NA,NA,NA,NA,NA,NA,NA,NA,"Viverricula",NA
+"https://www.ncbi.nlm.nih.gov/taxonomy/94196","Mammalia","Carnivora","Viverridae","Viverricula","indica","Viverricula indica","species",2959.44,20,60,20,3,2,2,5,"Viverricula indica","LC"
+"https://www.ncbi.nlm.nih.gov/taxonomy/9673","Mammalia","Carnivora","Viverridae",NA,NA,"Viverridae","family",NA,NA,NA,NA,NA,NA,NA,NA,"Viverridae",NA
+"https://www.ncbi.nlm.nih.gov/taxonomy/2494276","Mammalia","Carnivora","Canidae","Vulpes","bengalensis","Vulpes bengalensis","species",2157.2,20,60,20,3,2,1,2,"Vulpes bengalensis","LC"
+"https://www.ncbi.nlm.nih.gov/taxonomy/9627","Mammalia","Carnivora","Canidae","Vulpes","vulpes","Vulpes vulpes","species",4580.3,1,88,11,2,2,2,6,"Vulpes vulpes","LC"
+"https://www.ncbi.nlm.nih.gov/taxonomy/36288","Aves","Passeriformes","Turdidae","Zoothera","dauma","Zoothera dauma","species",NA,NA,NA,NA,NA,NA,NA,NA,"Zoothera dauma","LC"
+"https://www.gbif.org/species/9910236","Mammalia","Carnivora","Mustelidae","Arctonyx","hoevenii","Arctonyx hoevenii","species",10500,45,24,31,2,2,1,3,"Arctonyx hoevenii","LC"
+"https://www.gbif.org/species/2440139","Mammalia","Diprotodontia","Macropodidae","Dorcopsis","muelleri","Dorcopsis muelleri","species",5000,0,0,100,2,1,2,1,"Dorcopsis muelleri","LC"
+"https://www.gbif.org/species/2436436","Mammalia","Primates","Hominidae","Homo","sapiens","Homo sapiens","species",62035,6,29,65,1,2,3,NA,"Not recognised",NA
+"https://www.gbif.org/species/8069697","Aves","Bucerotiformes","Bucerotidae","Horizocerus","albocristatus","Horizocerus albocristatus","species",NA,NA,NA,NA,NA,NA,NA,NA,"Horizocerus albocristatus","LC"
+"https://www.gbif.org/species/6101085","Aves","Passeriformes","Pittidae","Pitta","cyanea","Pitta cyanea","species",NA,NA,NA,NA,NA,NA,NA,NA,"Pitta cyanea",NA
+"https://www.gbif.org/species/6101086","Aves","Passeriformes","Pittidae","Hydrornis","irena","Hydrornis irena","species",NA,NA,NA,NA,NA,NA,NA,NA,"Hydrornis irena","NT"
+"https://www.gbif.org/species/6101084","Aves","Passeriformes","Pittidae","Pitta","schneideri","Pitta schneideri","species",NA,NA,NA,NA,NA,NA,NA,NA,"Pitta schneideri",NA
+"https://www.gbif.org/species/5219887","Mammalia","Rodentia","Hystricidae","Hystrix","javanica","Hystrix javanica","species",8000,0,0,100,2,1,1,2,"Hystrix javanica","LC"
+"https://www.gbif.org/species/2433632","Mammalia","Carnivora","Mustelidae","Melogale","orientalis","Melogale orientalis","species",1922.63,40,30,30,3,2,2,3,"Melogale orientalis","LC"
+"https://www.gbif.org/species/7262013","Mammalia","Primates","Cercopithecidae","Presbytis","siamensis","Presbytis siamensis","species",6460,0,0,100,3,1,3,1,"Presbytis siamensis","NT"
+"https://www.gbif.org/species/2441213","Mammalia","Artiodactyla","Suidae","Sus",NA,"Sus","genus",NA,NA,NA,NA,NA,NA,NA,NA,"Sus",NA
+"https://www.gbif.org/species/8082581","Aves","Galliformes","Phasianidae","Synoicus","chinensis","Synoicus chinensis","species",NA,NA,NA,NA,NA,NA,NA,NA,"Synoicus chinensis","LC"

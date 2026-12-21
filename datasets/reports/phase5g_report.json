@@ -1,0 +1,35 @@
+{
+  "schema_version": "5g.ct_discovery.1",
+  "phase": "5G_alternative_camera_trap_discovery",
+  "generated_at_utc": "2026-12-21T07:12:05+00:00",
+  "discovery_only": true,
+  "archives_downloaded": 0,
+  "total_sources_catalogued": 14,
+  "status_counts": {
+    "approved_candidate_selective": 2,
+    "duplicate_overlap_skip": 2,
+    "approved_candidate_selective_verify_labels": 1,
+    "approved_candidate_large_archive_requires_budget": 1,
+    "approved_candidate_small_under_50mb": 1,
+    "blocked_ssl_verification_do_not_bypass": 2,
+    "rejected_non_commercial": 3,
+    "held_cdla_permissive": 1,
+    "blocked_requires_auth_or_manual_check": 1
+  },
+  "verified_http_200_jpeg_repos_count": 5,
+  "non_overlapping_approved_candidates": [
+    "CT5G_HF_WILDINTEL_CAMTRAPDP",
+    "CT5G_HF_WILDINTEL_IBERIAN_REV0001",
+    "CT5G_HF_IMAGEOMICS_THEWILDS",
+    "CT5G_ZENODO_BORNEO_6627707",
+    "CT5G_FIGSHARE_TRAIT_32737458"
+  ],
+  "outputs": [
+    "datasets/metadata/phase5g_camera_trap_source_inventory.csv",
+    "datasets/metadata/phase5g_licence_verification.csv",
+    "datasets/reports/phase5g_image_availability_report.csv",
+    "datasets/metadata/phase5g_species_geography_coverage.csv",
+    "datasets/reports/phase5g_acquisition_recommendation.md",
+    "datasets/reports/phase5g_report.json"
+  ]
+}

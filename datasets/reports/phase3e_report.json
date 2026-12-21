@@ -1,0 +1,40 @@
+{
+  "schema_version": "3e.field_prep.1",
+  "phase": "3E_field_recording_preparation",
+  "generated_at_utc": "2026-12-21T05:05:00+00:00",
+  "new_audio_downloaded": 0,
+  "synthetic_audio_created": 0,
+  "existing_dataset_integrity": {
+    "images_preserved": 4245,
+    "original_animal_audio_preserved": 106,
+    "environmental_background_preserved": 3,
+    "validated_mp3_preserved": 106,
+    "species_with_verified_mp3": 9,
+    "species_without_verified_mp3": 9
+  },
+  "field_recordings_directory": "datasets/audio/field_recordings/",
+  "approved_publication_licences": ["CC0", "CC-BY", "CC-BY-SA"],
+  "species_tiers": {
+    "documented_feasible_direct_observation": ["Ocypode ceratophthalmus"],
+    "documented_feasible_specialist_hydrophone": ["Oreochromis niloticus"],
+    "rare_opportunistic_direct_observation": ["Varanus bengalensis"],
+    "uncertain_requires_expert_advice": [
+      "Etroplus suratensis",
+      "Jamides celeno",
+      "Neptis hylas"
+    ],
+    "impractical_or_non_vocal": [
+      "Calotes versicolor",
+      "Calotes calotes",
+      "Leptosia nina"
+    ]
+  },
+  "outputs": [
+    "datasets/metadata/phase3e_species_acoustic_feasibility.csv",
+    "datasets/metadata/phase3e_recording_metadata_template.csv",
+    "datasets/reports/phase3e_field_recording_protocol.md",
+    "datasets/reports/phase3e_field_collection_checklist.md",
+    "datasets/reports/phase3e_species_recording_plan.md",
+    "datasets/reports/phase3e_report.json"
+  ]
+}

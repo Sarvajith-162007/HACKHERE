@@ -1,0 +1,40 @@
+dataset_id,domain,source_repository,archive_size_mb,auth_required,access_url,decision
+CT_GBIF_SNAPSHOT_JAPAN_2023,camera_trap,GBIF (NIES Japan),verify before download,no,https://www.gbif.org/dataset/f0a42d7d-1eda-4ec8-ac66-c1343acea3bc,Approved for a future controlled download
+CT_WILDLIFE_INSIGHTS_PUBLIC,camera_trap,Wildlife Insights (Conservation International et al.),Project-dependent,yes_free_account,https://app.wildlifeinsights.org/,Requires authentication
+CT_ZENODO_SINHARAJA_SL,camera_trap,Zenodo (Wildlife Circle USJ),unknown (files restricted),yes_request_access,https://zenodo.org/records/15511660,Requires authentication
+CT_LILA_CALTECH_CT,camera_trap,LILA Science (LILA BC),multi-GB full bucket (selective subset possible),no,https://lila.science/datasets/caltech-camera-traps,Requires explicit licence approval
+CT_LILA_WCS_CT,camera_trap,LILA Science (Wildlife Conservation Society),tens–hundreds of GB full (selective cloud fetch possible),no,https://lila.science/datasets/wcs-camera-traps,Requires explicit licence approval
+CT_LILA_SNAPSHOT_SERENGETI,camera_trap,LILA Science (University of Minnesota Lion Center),hundreds of GB–TB full (selective fetch only),no,https://lila.science/datasets/snapshot-serengeti,Requires explicit licence approval
+CT_LILA_WELLINGTON,camera_trap,LILA Science,multi-GB full,no,https://lila.science/datasets/wellington-camera-traps,Requires explicit licence approval
+CT_LILA_ISLAND_CONS,camera_trap,LILA Science,multi-GB full,no,https://lila.science/datasets/island-conservation-camera-traps,Requires explicit licence approval
+CT_LILA_MISSOURI,camera_trap,LILA Science,multi-GB full (smaller than CCT/WCS),no,https://lila.science/datasets/missouri-camera-traps,Requires explicit licence approval
+CT_LILA_DESERT_LION,camera_trap,LILA Science,multi-GB full,no,https://lila.science/datasets/desert-lion-conservation-camera-traps,Requires explicit licence approval
+CT_PHASE5A_CAMTRAPASIA,camera_trap,Zenodo,1.21 MB (acquired; 10.56 MB full package incl. raw/figures),no,https://zenodo.org/records/10780971,Duplicate or overlapping
+CT_PHASE5A_VALPARAI_NCF,camera_trap,GBIF / Nature Conservation Foundation,0.03 MB (acquired),no,https://www.gbif.org/dataset/a013718d-4d97-4fea-85d4-7f976c6cbb35,Duplicate or overlapping
+CT_DRYAD_TIGERS_INDIA,camera_trap,Dryad,0.02 MB,yes_browser_or_api_auth,https://datadryad.org/stash/dataset/doi%3A10.5061%2Fdryad.bcc2fqzd2,Requires authentication
+CT_GBIF_WII_RAJAJI,camera_trap,GBIF / Wildlife Institute of India,unverified,no,https://www.gbif.org/dataset/e61455a4-352d-4c55-83ea-dbca254e3b29,Unsuitable
+CT_GBIF_WCS_CAMBODIA,camera_trap,GBIF / WCS Cambodia,unverified,no,https://www.gbif.org/dataset/423e89b5-3c05-4ebe-8671-ddade9409b11,Unsuitable
+CT_GBIF_WG_MACHINE_OBS_SPECTROGRAMS,camera_trap,GBIF (mostly Xeno-canto),N/A,no,https://www.gbif.org/occurrence/search?country=IN&basisOfRecord=MACHINE_OBSERVATION&mediaType=StillImage,Unsuitable
+HAB_ESA_WC10_N06E075,habitat_water,ESA / AWS Open Data (COG),13.81,no,https://esa-worldcover.s3.eu-central-1.amazonaws.com/v200/2021/map/ESA_WorldCover_10m_2021_v200_N06E075_Map.tif,Approved for a future controlled download
+HAB_ESA_WC10_N09E075,habitat_water,ESA / AWS Open Data (COG),72.09,no,https://esa-worldcover.s3.eu-central-1.amazonaws.com/v200/2021/map/ESA_WorldCover_10m_2021_v200_N09E075_Map.tif,Approved for a future controlled download
+HAB_ESA_WC10_N12E072,habitat_water,ESA / AWS Open Data (COG),10.96,no,https://esa-worldcover.s3.eu-central-1.amazonaws.com/v200/2021/map/ESA_WorldCover_10m_2021_v200_N12E072_Map.tif,Approved for a future controlled download
+HAB_ESA_WC10_N12E075,habitat_water,ESA / AWS Open Data (COG),121.74,no,https://esa-worldcover.s3.eu-central-1.amazonaws.com/v200/2021/map/ESA_WorldCover_10m_2021_v200_N12E075_Map.tif,Too large for current acquisition limits
+HAB_ESA_WC10_N15E072,habitat_water,ESA / AWS Open Data (COG),74.23,no,https://esa-worldcover.s3.eu-central-1.amazonaws.com/v200/2021/map/ESA_WorldCover_10m_2021_v200_N15E072_Map.tif,Approved for a future controlled download
+HAB_ESA_WC10_N18E072,habitat_water,ESA / AWS Open Data (COG),119.94,no,https://esa-worldcover.s3.eu-central-1.amazonaws.com/v200/2021/map/ESA_WorldCover_10m_2021_v200_N18E072_Map.tif,Too large for current acquisition limits
+HAB_ESA_WC10_N21E072,habitat_water,ESA / AWS Open Data (COG),127.64,no,https://esa-worldcover.s3.eu-central-1.amazonaws.com/v200/2021/map/ESA_WorldCover_10m_2021_v200_N21E072_Map.tif,Too large for current acquisition limits
+HAB_JRC_GSW_OCCURRENCE_70E_20N,habitat_water,European Commission JRC (GCS),46.87,no,https://storage.googleapis.com/global-surface-water/downloads2021/occurrence/occurrence_70E_20Nv1_4_2021.tif,Approved for a future controlled download
+HAB_JRC_GSW_OCCURRENCE_70E_10N,habitat_water,European Commission JRC (GCS),31.98,no,https://storage.googleapis.com/global-surface-water/downloads2021/occurrence/occurrence_70E_10Nv1_4_2021.tif,Approved for a future controlled download
+HAB_JRC_GSW_SEASONALITY_70E_20N,habitat_water,European Commission JRC (GCS),24.65,no,https://storage.googleapis.com/global-surface-water/downloads2021/seasonality/seasonality_70E_20Nv1_4_2021.tif,Approved for a future controlled download
+HAB_JRC_GSW_SEASONALITY_70E_10N,habitat_water,European Commission JRC (GCS),13.86,no,https://storage.googleapis.com/global-surface-water/downloads2021/seasonality/seasonality_70E_10Nv1_4_2021.tif,Approved for a future controlled download
+HAB_JRC_GSW_RECURRENCE_70E_20N,habitat_water,European Commission JRC (GCS),33.13,no,https://storage.googleapis.com/global-surface-water/downloads2021/recurrence/recurrence_70E_20Nv1_4_2021.tif,Approved for a future controlled download
+HAB_JRC_GSW_RECURRENCE_70E_10N,habitat_water,European Commission JRC (GCS),15.46,no,https://storage.googleapis.com/global-surface-water/downloads2021/recurrence/recurrence_70E_10Nv1_4_2021.tif,Approved for a future controlled download
+HAB_JRC_GSW_TRANSITIONS_70E_20N,habitat_water,European Commission JRC (GCS),22.17,no,https://storage.googleapis.com/global-surface-water/downloads2021/transitions/transitions_70E_20Nv1_4_2021.tif,Approved for a future controlled download
+HAB_JRC_GSW_TRANSITIONS_70E_10N,habitat_water,European Commission JRC (GCS),13.49,no,https://storage.googleapis.com/global-surface-water/downloads2021/transitions/transitions_70E_10Nv1_4_2021.tif,Approved for a future controlled download
+HAB_HANSEN_TREECOVER2000_20N_070E,habitat_water,UMD GLAD / Google GCS,139.92,no,https://storage.googleapis.com/earthenginepartners-hansen/GFC-2023-v1.11/Hansen_GFC-2023-v1.11_treecover2000_20N_070E.tif,Too large for current acquisition limits
+HAB_HANSEN_TREECOVER2000_10N_070E,habitat_water,UMD GLAD / Google GCS,38.14,no,https://storage.googleapis.com/earthenginepartners-hansen/GFC-2023-v1.11/Hansen_GFC-2023-v1.11_treecover2000_10N_070E.tif,Approved for a future controlled download
+HAB_HANSEN_DATAMASK_20N_070E,habitat_water,UMD GLAD / Google GCS,25.9,no,https://storage.googleapis.com/earthenginepartners-hansen/GFC-2023-v1.11/Hansen_GFC-2023-v1.11_datamask_20N_070E.tif,Approved for a future controlled download
+HAB_HANSEN_DATAMASK_10N_070E,habitat_water,UMD GLAD / Google GCS,18.83,no,https://storage.googleapis.com/earthenginepartners-hansen/GFC-2023-v1.11/Hansen_GFC-2023-v1.11_datamask_10N_070E.tif,Approved for a future controlled download
+HAB_RESOLVE_ECOREGIONS_2017,habitat_water,RESOLVE / GCS,142.33,no,https://storage.googleapis.com/teow2016/Ecoregions2017.zip,Too large for current acquisition limits
+HAB_CGLS_LC100_2019,habitat_water,Zenodo (Copernicus Global Land Service),1633.97,no,https://zenodo.org/records/3939050,Too large for current acquisition limits
+HAB_HYDROSHEDS_BASINS_AS,habitat_water,HydroSHEDS (WWF / McGill),12.28,no,https://data.hydrosheds.org/file/HydroBASINS/standard/hybas_as_lev06_v1c.zip,Requires explicit licence approval
+HAB_WDPA_PROTECTED_PLANET,habitat_water,UNEP-WCMC & IUCN,,no_non_commercial,https://www.protectedplanet.net/,Unsuitable

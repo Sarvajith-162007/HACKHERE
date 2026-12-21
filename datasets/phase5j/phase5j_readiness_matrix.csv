@@ -1,0 +1,12 @@
+component,status,can_start_stage1_prep,primary_blockers_or_limits
+General Image Classification Prep (22 spp),READY WITH LIMITATIONS,YES,Ordinary wildlife photos (no wild WG camera-trap); author/date/source grouping required before splits
+India / Western Ghats Camera-Trap Image Pipeline,BLOCKED,NO,0 verified WG raw camera-trap JPEGs (Poomale metadata-only; WI API 401; LILA CDLA; WII NC)
+Global Camera-Trap Workflow Validation (Spain 100),READY WITH LIMITATIONS,YES_WORKFLOW_ONLY,Single camera deployment (100% camera leakage if split randomly); European fauna only
+Animal Audio — Covered 9 spp (Birds/Mammals/Amphibians),READY WITH LIMITATIONS,YES_PARTIAL,Small sample counts on some species; must group by recording/author/source; exclude MP3 dup copies
+Animal Audio — Remaining 9 spp (Insects/Aquatic/Reptiles),GAP,NO,0 legally usable recordings found across 7 open repos; field protocol ready (Phase 3E)
+Environmental Background Audio,GAP,NO,Only 3 background OGG recordings
+"Text Descriptions, Taxonomy & Synonyms",READY WITH LIMITATIONS,YES,22/22 descriptions; 2 order conflicts unresolved; IUCN commercial status unavailable
+Ecological Interactions & Tabular WG Data (5A),READY WITH LIMITATIONS,YES,GloBI 3872 rows + TreeGhats/Flora/GRIIS; 5 Dryad sets blocked HTTP 401
+Geospatial / Habitat / Climate Context (5B/5D/5E),READY WITH LIMITATIONS,YES,Partial WG WorldCover clips; coarse 90m DEM; water-quality metrics absent
+Independent Test Evaluation Readiness (Overall),GAP,PARTIAL_WITH_GROUPING,No independent held-out WG camera-trap images; single-camera WildINTEL; scarce audio per species
+Phase 5I Integration,GAP,N/A,Phase 5I was not found in workspace

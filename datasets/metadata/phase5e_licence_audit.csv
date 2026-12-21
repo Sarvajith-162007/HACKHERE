@@ -1,0 +1,5 @@
+dataset_id,product_name,licence,licence_url,commercial_reuse,attribution,phase5e_decision
+HAB_ESA_WC10_N09E075,ESA WorldCover 10m 2021 v200 (tile N09E075),CC-BY 4.0,https://creativecommons.org/licenses/by/4.0/,yes_with_attribution,© ESA WorldCover project 2021 / Contains modified Copernicus Sentinel data,approved_and_clipped
+HAB_HANSEN_TREECOVER2000_20N_070E,Hansen GFC 2023 v1.11 treecover2000 (tile 20N_070E),CC-BY 4.0,https://creativecommons.org/licenses/by/4.0/,yes_with_attribution,"Hansen/UMD/Google/USGS/NASA (2023 v1.11), CC-BY 4.0",approved_and_clipped
+CT_WILDLIFE_INSIGHTS_PUBLIC,Wildlife Insights Incoming Packages,Mixed per project (accept CC0/CC-BY/CC-BY-SA ONLY),https://www.wildlifeinsights.org/about-wildlife-insights-ai,verify_per_project,Per-project projects.csv citation,intake_directory_ready_awaiting_user_export
+CT_LILA_ALL_7_SETS,LILA Science Camera Traps,CDLA-Permissive-1.0,https://cdla.dev/permissive-1-0/,yes_with_attribution_cdla,LILA BC,held_cdla_not_approved

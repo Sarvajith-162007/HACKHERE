@@ -1,0 +1,19 @@
+kingdom,category,species_id,scientific_name,common_name,candidates_inspected,existing_phase3_valid,new_phase3b_valid,total_valid_distinct,meets_min_50,meets_preferred_100,unique_geo_regions,unique_seasons,call_type_hints,formats,total_mb
+animals,birds,pavo_cristatus,Pavo cristatus,Indian Peafowl,144,18,0,18,no,no,global;india;western_ghats,monsoon_JJAS;post_monsoon_ON;pre_monsoon_MAM;winter_DJF,call;chorus;scream_honk,M4A:3;MP3:6;WAV:9,11.04
+animals,birds,halcyon_smyrnensis,Halcyon smyrnensis,White-throated Kingfisher,217,42,0,42,no,no,global;india;western_ghats,monsoon_JJAS;post_monsoon_ON;pre_monsoon_MAM;winter_DJF,call,M4A:9;MP3:4;WAV:29,49.81
+animals,birds,zosterops_palpebrosus,Zosterops palpebrosus,Indian White-eye,43,3,0,3,no,no,global;india;western_ghats,winter_DJF,none,MP3:2;WAV:1,2.18
+animals,insects,jamides_celeno,Jamides celeno,Common Caerulean,0,0,0,0,no,no,none,none,none,none,0.00
+animals,insects,leptosia_nina,Leptosia nina,Psyche,0,0,0,0,no,no,none,none,none,none,0.00
+animals,insects,neptis_hylas,Neptis hylas,Common Sailor,0,0,0,0,no,no,none,none,none,none,0.00
+animals,mammals,panthera_pardus,Panthera pardus,Leopard,102,0,16,16,no,no,none,monsoon_JJAS;post_monsoon_ON;winter_DJF,call,WAV:16,197.25
+animals,mammals,axis_axis,Axis axis,Chital,19,2,0,2,no,no,global,post_monsoon_ON;winter_DJF,none,M4A:2,1.04
+animals,mammals,macaca_radiata,Macaca radiata,Bonnet Macaque,9,2,0,2,no,no,global;india;western_ghats,winter_DJF,alarm,WAV:2,11.20
+animals,aquatic,oreochromis_niloticus,Oreochromis niloticus,Nile Tilapia,1,0,0,0,no,no,none,none,none,none,0.00
+animals,aquatic,ocypode_ceratophthalmus,Ocypode ceratophthalmus,Horned Ghost Crab,0,0,0,0,no,no,none,none,none,none,0.00
+animals,aquatic,etroplus_suratensis,Etroplus suratensis,Pearlspot,0,0,0,0,no,no,none,none,none,none,0.00
+animals,reptiles,calotes_versicolor,Calotes versicolor,Oriental Garden Lizard,0,0,0,0,no,no,none,none,none,none,0.00
+animals,reptiles,calotes_calotes,Calotes calotes,Common Green Forest Lizard,0,0,0,0,no,no,none,none,none,none,0.00
+animals,reptiles,varanus_bengalensis,Varanus bengalensis,Bengal Monitor,0,0,0,0,no,no,none,none,none,none,0.00
+animals,amphibians,duttaphrynus_melanostictus,Duttaphrynus melanostictus,Common Indian Toad,203,21,0,21,no,no,global;india;western_ghats,monsoon_JJAS;post_monsoon_ON;pre_monsoon_MAM;winter_DJF,call,AAC:1;M4A:9;MP3:3;WAV:8,38.60
+animals,amphibians,hoplobatrachus_tigerinus,Hoplobatrachus tigerinus,Indian Bullfrog,12,1,0,1,no,no,global;india;western_ghats,monsoon_JJAS,none,WAV:1,1.79
+animals,amphibians,euphlyctis_cyanophlyctis,Euphlyctis cyanophlyctis,Indian Skipper Frog,4,1,0,1,no,no,global;india;western_ghats,winter_DJF,none,MP3:1,0.17

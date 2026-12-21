@@ -1,0 +1,28 @@
+{
+  "schema_version": "5e.cog_clip.1",
+  "phase": "5E_aoi_clipped_habitat_and_ct_intake",
+  "generated_at_utc": "2026-12-21T06:19:25+00:00",
+  "rasterio_selfcheck": {
+    "roundtrip_ok": true,
+    "rasterio_version": "1.5.2",
+    "gdal_version": "3.12.2"
+  },
+  "aoi_geojson": "datasets/phase5e/metadata/phase5e_wg_nilgiris_aoi.geojson",
+  "combined_bytes": 8016814,
+  "combined_mb": 7.6454,
+  "within_50mb_budget": true,
+  "clipped_files_count": 4,
+  "cdla_downloaded": 0,
+  "videos_downloaded": 0,
+  "wildlife_insights_intake_dir": "datasets/phase5e/camera_trap/incoming/",
+  "wildlife_insights_packages_received": 0,
+  "outputs": [
+    "datasets/reports/phase5e_aoi_definition.md",
+    "datasets/metadata/phase5e_geospatial_manifest.csv",
+    "datasets/metadata/phase5e_clipping_validation.csv",
+    "datasets/metadata/phase5e_licence_audit.csv",
+    "datasets/reports/phase5e_camera_trap_intake_readme.md",
+    "datasets/reports/phase5e_acquisition_report.json",
+    "datasets/reports/phase5e_acquisition_report.md"
+  ]
+}

@@ -1,0 +1,11 @@
+dataset_a,dataset_b,overlap_type,verified_evidence,deduplication_strategy
+DS_INAT_API_LIVE,DS_GBIF_GLOBAL,syndicated_observations,"2,047 cross-source duplicate observations caught & deduplicated in Phase 3 Step 1","Deduplicate by observation/occurrence ID, normalized URL, coordinates+date, and SHA-256"
+DS_INAT_API_LIVE,DS_INAT_2021_FGVC8,subset_of_same_platform,FGVC8 2021 derived from pre-2020 iNaturalist observations; 513 cross-dataset species overlaps in Phase 2 catalog,Prefer selective live iNaturalist API (CC0/CC-BY/CC-BY-SA) over monolithic FGVC8 archive (89.15% NC)
+DS_GBIF_GLOBAL,DS_EBIRD_EOD_GBIF,publisher_inside_aggregator,EOD (1.67B rows) is the dominant bird dataset indexed inside GBIF India/WG queries,Track datasetKey 4fa7b334-ce0d-4e88-aaae-2e0c138d049e explicitly; avoid double-counting occurrences
+DS_EBIRD_EOD_GBIF,DS_EBIRD_EBD_RAW,same_observations_different_licence,Both originate from Cornell eBird checklists (EOD = CC-BY 4.0; raw EBD = non-commercial terms),Use DS_EBIRD_EOD_GBIF exclusively for commercial-safe pipelines
+DS_GBIF_GLOBAL,DS_GBIF_IBP_PUB; DS_GBIF_BISLE_FROG; DS_GBIF_IFP_HERBARIUM; DS_GBIF_WII_HERBARIUM; DS_GBIF_MANAR_NILGIRIS,child_datasets_inside_gbif,Each verified Indian/WG dataset is indexed in GBIF with its own datasetKey & DOI,Query by datasetKey when ingesting targeted datasets; deduplicate against global pulls by occurrenceID
+DS_PLANTNET_300K_V2,DS_DUP_PLANTNET_MIRROR,exact_mirror,"GitHub mirror points to Zenodo 10419064 (same 306,087 images / 1,000 species)",Track & fetch Zenodo 10419064 only; inspect per-image CSV licences
+DS_FREESOUND_API,DS_FSD50K,curated_subset_of_platform,"FSD50K consists of 51,197 curated Freesound clips",Deduplicate by Freesound ID if both are ever accessed
+DS_NCBI_SRA_GENBANK,DS_EMBL_EBI_ENA,reciprocal_archive_mirror,"INSDC daily sequence & metadata exchange between NCBI, EBI, and DDBJ",Query one endpoint only; canonicalize by INSDC BioProject/run accession
+DS_GLOBAL_MANGROVE_WATCH,DS_DUP_ZENODO_GMW_MASK,companion_version_overlap,Both derive from Global Mangrove Watch coastal remote-sensing program,Select one canonical extent layer to prevent double-counting area
+DS_GBIF_GLOBAL,DS_OBIS_INDOBIS,marine_cross_indexing,Selected marine publishers push Darwin Core occurrences to both OBIS and GBIF,Deduplicate marine records by occurrenceID + institutionCode + catalogNumber

@@ -1,0 +1,6271 @@
+{
+  "schema_version": "2.0",
+  "phase": 2,
+  "generated_at_utc": "2026-12-19T14:39:30+00:00",
+  "total_datasets_checked": 8,
+  "inspected_count": 4,
+  "partial_count": 4,
+  "unavailable_or_restricted_count": 0,
+  "total_metadata_download_bytes": 59936701,
+  "cross_dataset_overlaps": {
+    "overlapping_species_count": 513,
+    "overlapping_species": {
+      "Acacia auriculiformis": {
+        "sources": [
+          "GBIF",
+          "PlantNet_300K_v2"
+        ],
+        "counts_by_source": {
+          "GBIF": 7,
+          "PlantNet_300K_v2": 34
+        }
+      },
+      "Acacia confusa": {
+        "sources": [
+          "PlantNet_300K_v2",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "PlantNet_300K_v2": 6,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Acacia dealbata": {
+        "sources": [
+          "PlantNet_300K_v2",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "PlantNet_300K_v2": 1285,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Acacia longifolia": {
+        "sources": [
+          "PlantNet_300K_v2",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "PlantNet_300K_v2": 130,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Acacia mangium": {
+        "sources": [
+          "GBIF",
+          "PlantNet_300K_v2"
+        ],
+        "counts_by_source": {
+          "GBIF": 2,
+          "PlantNet_300K_v2": 27
+        }
+      },
+      "Acacia mearnsii": {
+        "sources": [
+          "PlantNet_300K_v2",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "PlantNet_300K_v2": 130,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Acacia melanoxylon": {
+        "sources": [
+          "PlantNet_300K_v2",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "PlantNet_300K_v2": 104,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Acacia pycnantha": {
+        "sources": [
+          "PlantNet_300K_v2",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "PlantNet_300K_v2": 57,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Acacia saligna": {
+        "sources": [
+          "PlantNet_300K_v2",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "PlantNet_300K_v2": 105,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Acalypha hispida": {
+        "sources": [
+          "GBIF",
+          "PlantNet_300K_v2"
+        ],
+        "counts_by_source": {
+          "GBIF": 3,
+          "PlantNet_300K_v2": 191
+        }
+      },
+      "Acalypha wilkesiana": {
+        "sources": [
+          "GBIF",
+          "PlantNet_300K_v2"
+        ],
+        "counts_by_source": {
+          "GBIF": 1,
+          "PlantNet_300K_v2": 299
+        }
+      },
+      "Achyranthes aspera": {
+        "sources": [
+          "PlantNet_300K_v2",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "PlantNet_300K_v2": 103,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Acraea terpsicore": {
+        "sources": [
+          "GBIF",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "GBIF": 2,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Actitis hypoleucos": {
+        "sources": [
+          "GBIF",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "GBIF": 14,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Adonis vernalis": {
+        "sources": [
+          "PlantNet_300K_v2",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "PlantNet_300K_v2": 164,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Aegopodium podagraria": {
+        "sources": [
+          "PlantNet_300K_v2",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "PlantNet_300K_v2": 2983,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Ageratum conyzoides": {
+        "sources": [
+          "GBIF",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "GBIF": 2,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Ageratum houstonianum": {
+        "sources": [
+          "GBIF",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "GBIF": 2,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Agriocnemis pygmaea": {
+        "sources": [
+          "GBIF",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "GBIF": 2,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Alcea rosea": {
+        "sources": [
+          "PlantNet_300K_v2",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "PlantNet_300K_v2": 5357,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Alcedo atthis": {
+        "sources": [
+          "GBIF",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "GBIF": 1,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Alliaria petiolata": {
+        "sources": [
+          "PlantNet_300K_v2",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "PlantNet_300K_v2": 8570,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Alocasia odora": {
+        "sources": [
+          "PlantNet_300K_v2",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "PlantNet_300K_v2": 59,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Amaurornis phoenicurus": {
+        "sources": [
+          "GBIF",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "GBIF": 7,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Anas acuta": {
+        "sources": [
+          "GBIF",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "GBIF": 5,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Anas poecilorhyncha": {
+        "sources": [
+          "GBIF",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "GBIF": 1,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Anastomus oscitans": {
+        "sources": [
+          "GBIF",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "GBIF": 6,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Anemonastrum canadense": {
+        "sources": [
+          "PlantNet_300K_v2",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "PlantNet_300K_v2": 175,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Anemone coronaria": {
+        "sources": [
+          "PlantNet_300K_v2",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "PlantNet_300K_v2": 846,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Anemone hortensis": {
+        "sources": [
+          "PlantNet_300K_v2",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "PlantNet_300K_v2": 439,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Anemone multifida": {
+        "sources": [
+          "PlantNet_300K_v2",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "PlantNet_300K_v2": 7,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Anemone virginiana": {
+        "sources": [
+          "PlantNet_300K_v2",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "PlantNet_300K_v2": 70,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Anemonoides nemorosa": {
+        "sources": [
+          "PlantNet_300K_v2",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "PlantNet_300K_v2": 4235,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Anemonoides ranunculoides": {
+        "sources": [
+          "PlantNet_300K_v2",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "PlantNet_300K_v2": 599,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Anemonoides sylvestris": {
+        "sources": [
+          "PlantNet_300K_v2",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "PlantNet_300K_v2": 591,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Angelica archangelica": {
+        "sources": [
+          "PlantNet_300K_v2",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "PlantNet_300K_v2": 298,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Angelica atropurpurea": {
+        "sources": [
+          "PlantNet_300K_v2",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "PlantNet_300K_v2": 67,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Angelica sylvestris": {
+        "sources": [
+          "PlantNet_300K_v2",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "PlantNet_300K_v2": 2196,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Anhinga melanogaster": {
+        "sources": [
+          "GBIF",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "GBIF": 1,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Anoplolepis gracilipes": {
+        "sources": [
+          "GBIF",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "GBIF": 5,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Anser anser": {
+        "sources": [
+          "GBIF",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "GBIF": 1,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Anser cygnoides": {
+        "sources": [
+          "GBIF",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "GBIF": 2,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Anthus rufulus": {
+        "sources": [
+          "GBIF",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "GBIF": 1,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Aphis nerii": {
+        "sources": [
+          "GBIF",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "GBIF": 2,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Apis cerana": {
+        "sources": [
+          "GBIF",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "GBIF": 2,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Aralia californica": {
+        "sources": [
+          "PlantNet_300K_v2",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "PlantNet_300K_v2": 8,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Aralia elata": {
+        "sources": [
+          "PlantNet_300K_v2",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "PlantNet_300K_v2": 105,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Aralia hispida": {
+        "sources": [
+          "PlantNet_300K_v2",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "PlantNet_300K_v2": 9,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Aralia nudicaulis": {
+        "sources": [
+          "PlantNet_300K_v2",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "PlantNet_300K_v2": 173,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Aralia racemosa": {
+        "sources": [
+          "PlantNet_300K_v2",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "PlantNet_300K_v2": 46,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Aralia spinosa": {
+        "sources": [
+          "PlantNet_300K_v2",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "PlantNet_300K_v2": 58,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Ardea alba": {
+        "sources": [
+          "GBIF",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "GBIF": 6,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Ardea cinerea": {
+        "sources": [
+          "GBIF",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "GBIF": 8,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Ardea purpurea": {
+        "sources": [
+          "GBIF",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "GBIF": 4,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Ardeola grayii": {
+        "sources": [
+          "GBIF",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "GBIF": 10,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Argemone mexicana": {
+        "sources": [
+          "GBIF",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "GBIF": 7,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Artocarpus heterophyllus": {
+        "sources": [
+          "GBIF",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "GBIF": 2,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Asclepias curassavica": {
+        "sources": [
+          "GBIF",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "GBIF": 1,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Asystasia gangetica": {
+        "sources": [
+          "GBIF",
+          "PlantNet_300K_v2",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "GBIF": 1,
+          "PlantNet_300K_v2": 244,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Axis axis": {
+        "sources": [
+          "GBIF",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "GBIF": 1,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Aythya fuligula": {
+        "sources": [
+          "GBIF",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "GBIF": 1,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Azadirachta indica": {
+        "sources": [
+          "GBIF",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "GBIF": 2,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Barbarea orthoceras": {
+        "sources": [
+          "PlantNet_300K_v2",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "PlantNet_300K_v2": 67,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Barbarea vulgaris": {
+        "sources": [
+          "PlantNet_300K_v2",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "PlantNet_300K_v2": 1355,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Bixa orellana": {
+        "sources": [
+          "GBIF",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "GBIF": 3,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Boselaphus tragocamelus": {
+        "sources": [
+          "GBIF",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "GBIF": 1,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Brodiaea elegans": {
+        "sources": [
+          "PlantNet_300K_v2",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "PlantNet_300K_v2": 13,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Butomus umbellatus": {
+        "sources": [
+          "PlantNet_300K_v2",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "PlantNet_300K_v2": 380,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Caesalpinia pulcherrima": {
+        "sources": [
+          "GBIF",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "GBIF": 6,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Calendula arvensis": {
+        "sources": [
+          "PlantNet_300K_v2",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "PlantNet_300K_v2": 1291,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Calendula officinalis": {
+        "sources": [
+          "PlantNet_300K_v2",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "PlantNet_300K_v2": 6046,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Calochortus gunnisonii": {
+        "sources": [
+          "PlantNet_300K_v2",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "PlantNet_300K_v2": 7,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Calochortus leichtlinii": {
+        "sources": [
+          "PlantNet_300K_v2",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "PlantNet_300K_v2": 6,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Calochortus luteus": {
+        "sources": [
+          "PlantNet_300K_v2",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "PlantNet_300K_v2": 6,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Calochortus macrocarpus": {
+        "sources": [
+          "PlantNet_300K_v2",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "PlantNet_300K_v2": 14,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Calochortus splendens": {
+        "sources": [
+          "PlantNet_300K_v2",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "PlantNet_300K_v2": 4,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Calochortus tolmiei": {
+        "sources": [
+          "PlantNet_300K_v2",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "PlantNet_300K_v2": 6,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Calotropis gigantea": {
+        "sources": [
+          "GBIF",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "GBIF": 22,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Calotropis procera": {
+        "sources": [
+          "GBIF",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "GBIF": 4,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Calycanthus floridus": {
+        "sources": [
+          "PlantNet_300K_v2",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "PlantNet_300K_v2": 360,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Calycanthus occidentalis": {
+        "sources": [
+          "PlantNet_300K_v2",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "PlantNet_300K_v2": 6,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Capra hircus": {
+        "sources": [
+          "GBIF",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "GBIF": 1,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Cardiospermum halicacabum": {
+        "sources": [
+          "GBIF",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "GBIF": 7,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Carica papaya": {
+        "sources": [
+          "GBIF",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "GBIF": 1,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Cascabela thevetia": {
+        "sources": [
+          "GBIF",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "GBIF": 1,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Castalius rosimon": {
+        "sources": [
+          "GBIF",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "GBIF": 2,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Casuarina equisetifolia": {
+        "sources": [
+          "PlantNet_300K_v2",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "PlantNet_300K_v2": 123,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Catharanthus roseus": {
+        "sources": [
+          "GBIF",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "GBIF": 2,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Catochrysops strabo": {
+        "sources": [
+          "GBIF",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "GBIF": 1,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Catopsilia pomona": {
+        "sources": [
+          "GBIF",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "GBIF": 1,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Celosia argentea": {
+        "sources": [
+          "GBIF",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "GBIF": 2,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Cenchrus ciliaris": {
+        "sources": [
+          "PlantNet_300K_v2",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "PlantNet_300K_v2": 46,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Cenchrus setaceus": {
+        "sources": [
+          "PlantNet_300K_v2",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "PlantNet_300K_v2": 387,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Centropus sinensis": {
+        "sources": [
+          "GBIF",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "GBIF": 5,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Cepora nerissa": {
+        "sources": [
+          "GBIF",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "GBIF": 1,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Ceriagrion cerinorubellum": {
+        "sources": [
+          "GBIF",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "GBIF": 3,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Ceriagrion coromandelianum": {
+        "sources": [
+          "GBIF",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "GBIF": 2,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Ceryle rudis": {
+        "sources": [
+          "GBIF",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "GBIF": 3,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Chaerophyllum aromaticum": {
+        "sources": [
+          "PlantNet_300K_v2",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "PlantNet_300K_v2": 4,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Chaerophyllum tainturieri": {
+        "sources": [
+          "PlantNet_300K_v2",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "PlantNet_300K_v2": 15,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Charadrius alexandrinus": {
+        "sources": [
+          "GBIF",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "GBIF": 1,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Cheilomenes sexmaculata": {
+        "sources": [
+          "GBIF",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "GBIF": 3,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Chromolaena odorata": {
+        "sources": [
+          "GBIF",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "GBIF": 8,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Ciconia episcopus": {
+        "sources": [
+          "GBIF",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "GBIF": 2,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Circus aeruginosus": {
+        "sources": [
+          "GBIF",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "GBIF": 3,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Cirsium altissimum": {
+        "sources": [
+          "PlantNet_300K_v2",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "PlantNet_300K_v2": 33,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Cirsium arvense": {
+        "sources": [
+          "PlantNet_300K_v2",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "PlantNet_300K_v2": 4275,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Cirsium discolor": {
+        "sources": [
+          "PlantNet_300K_v2",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "PlantNet_300K_v2": 19,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Cirsium heterophyllum": {
+        "sources": [
+          "PlantNet_300K_v2",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "PlantNet_300K_v2": 225,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Cirsium horridulum": {
+        "sources": [
+          "PlantNet_300K_v2",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "PlantNet_300K_v2": 24,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Cirsium muticum": {
+        "sources": [
+          "PlantNet_300K_v2",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "PlantNet_300K_v2": 8,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Cirsium oleraceum": {
+        "sources": [
+          "PlantNet_300K_v2",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "PlantNet_300K_v2": 853,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Cirsium palustre": {
+        "sources": [
+          "PlantNet_300K_v2",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "PlantNet_300K_v2": 1045,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Cirsium texanum": {
+        "sources": [
+          "PlantNet_300K_v2",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "PlantNet_300K_v2": 38,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Cirsium undulatum": {
+        "sources": [
+          "PlantNet_300K_v2",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "PlantNet_300K_v2": 10,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Cirsium vulgare": {
+        "sources": [
+          "PlantNet_300K_v2",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "PlantNet_300K_v2": 6472,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Clethra alnifolia": {
+        "sources": [
+          "PlantNet_300K_v2",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "PlantNet_300K_v2": 151,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Clitoria ternatea": {
+        "sources": [
+          "GBIF",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "GBIF": 9,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Cocos nucifera": {
+        "sources": [
+          "GBIF",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "GBIF": 4,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Codiaeum variegatum": {
+        "sources": [
+          "GBIF",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "GBIF": 1,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Collomia grandiflora": {
+        "sources": [
+          "PlantNet_300K_v2",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "PlantNet_300K_v2": 44,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Columba livia": {
+        "sources": [
+          "GBIF",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "GBIF": 4,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Comptonia peregrina": {
+        "sources": [
+          "PlantNet_300K_v2",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "PlantNet_300K_v2": 22,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Conoclinium coelestinum": {
+        "sources": [
+          "PlantNet_300K_v2",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "PlantNet_300K_v2": 181,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Copsychus saularis": {
+        "sources": [
+          "GBIF",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "GBIF": 2,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Corvus macrorhynchos": {
+        "sources": [
+          "GBIF",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "GBIF": 1,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Corvus splendens": {
+        "sources": [
+          "GBIF",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "GBIF": 6,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Couroupita guianensis": {
+        "sources": [
+          "GBIF",
+          "PlantNet_300K_v2"
+        ],
+        "counts_by_source": {
+          "GBIF": 2,
+          "PlantNet_300K_v2": 251
+        }
+      },
+      "Crassocephalum crepidioides": {
+        "sources": [
+          "GBIF",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "GBIF": 4,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Crotalaria retusa": {
+        "sources": [
+          "GBIF",
+          "PlantNet_300K_v2"
+        ],
+        "counts_by_source": {
+          "GBIF": 1,
+          "PlantNet_300K_v2": 81
+        }
+      },
+      "Crotalaria spectabilis": {
+        "sources": [
+          "PlantNet_300K_v2",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "PlantNet_300K_v2": 7,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Cucurbita foetidissima": {
+        "sources": [
+          "PlantNet_300K_v2",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "PlantNet_300K_v2": 20,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Cyanthillium cinereum": {
+        "sources": [
+          "GBIF",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "GBIF": 11,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Cymbalaria muralis": {
+        "sources": [
+          "PlantNet_300K_v2",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "PlantNet_300K_v2": 3386,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Dalbergia sissoo": {
+        "sources": [
+          "GBIF",
+          "PlantNet_300K_v2"
+        ],
+        "counts_by_source": {
+          "GBIF": 1,
+          "PlantNet_300K_v2": 5
+        }
+      },
+      "Dalea purpurea": {
+        "sources": [
+          "PlantNet_300K_v2",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "PlantNet_300K_v2": 39,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Danaus chrysippus": {
+        "sources": [
+          "GBIF",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "GBIF": 3,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Danaus genutia": {
+        "sources": [
+          "GBIF",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "GBIF": 1,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Daphne gnidium": {
+        "sources": [
+          "PlantNet_300K_v2",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "PlantNet_300K_v2": 914,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Daphne laureola": {
+        "sources": [
+          "PlantNet_300K_v2",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "PlantNet_300K_v2": 827,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Daphne mezereum": {
+        "sources": [
+          "PlantNet_300K_v2",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "PlantNet_300K_v2": 916,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Daphnis nerii": {
+        "sources": [
+          "GBIF",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "GBIF": 2,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Daucus carota": {
+        "sources": [
+          "PlantNet_300K_v2",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "PlantNet_300K_v2": 9010,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Daucus pusillus": {
+        "sources": [
+          "PlantNet_300K_v2",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "PlantNet_300K_v2": 21,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Delias eucharis": {
+        "sources": [
+          "GBIF",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "GBIF": 2,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Delonix regia": {
+        "sources": [
+          "GBIF",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "GBIF": 2,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Dendrocitta vagabunda": {
+        "sources": [
+          "GBIF",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "GBIF": 5,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Dicrurus macrocercus": {
+        "sources": [
+          "GBIF",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "GBIF": 10,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Dicrurus paradiseus": {
+        "sources": [
+          "GBIF",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "GBIF": 4,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Diervilla lonicera": {
+        "sources": [
+          "PlantNet_300K_v2",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "PlantNet_300K_v2": 79,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Dryas octopetala": {
+        "sources": [
+          "PlantNet_300K_v2",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "PlantNet_300K_v2": 413,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Dryopteris carthusiana": {
+        "sources": [
+          "PlantNet_300K_v2",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "PlantNet_300K_v2": 54,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Dryopteris cristata": {
+        "sources": [
+          "PlantNet_300K_v2",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "PlantNet_300K_v2": 36,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Dryopteris expansa": {
+        "sources": [
+          "PlantNet_300K_v2",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "PlantNet_300K_v2": 18,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Dryopteris filix-mas": {
+        "sources": [
+          "PlantNet_300K_v2",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "PlantNet_300K_v2": 1291,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Dryopteris fragrans": {
+        "sources": [
+          "PlantNet_300K_v2",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "PlantNet_300K_v2": 17,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Dryopteris intermedia": {
+        "sources": [
+          "PlantNet_300K_v2",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "PlantNet_300K_v2": 66,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Dryopteris marginalis": {
+        "sources": [
+          "PlantNet_300K_v2",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "PlantNet_300K_v2": 33,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Duttaphrynus melanostictus": {
+        "sources": [
+          "GBIF",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "GBIF": 5,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Eclipta prostrata": {
+        "sources": [
+          "GBIF",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "GBIF": 9,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Egretta garzetta": {
+        "sources": [
+          "GBIF",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "GBIF": 7,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Eleusine indica": {
+        "sources": [
+          "GBIF",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "GBIF": 2,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Elodea canadensis": {
+        "sources": [
+          "PlantNet_300K_v2",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "PlantNet_300K_v2": 29,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Empetrum nigrum": {
+        "sources": [
+          "PlantNet_300K_v2",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "PlantNet_300K_v2": 213,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Epipactis atrorubens": {
+        "sources": [
+          "PlantNet_300K_v2",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "PlantNet_300K_v2": 444,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Epipactis gigantea": {
+        "sources": [
+          "PlantNet_300K_v2",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "PlantNet_300K_v2": 4,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Epipactis helleborine": {
+        "sources": [
+          "PlantNet_300K_v2",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "PlantNet_300K_v2": 1168,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Epipactis palustris": {
+        "sources": [
+          "PlantNet_300K_v2",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "PlantNet_300K_v2": 307,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Epipremnum aureum": {
+        "sources": [
+          "GBIF",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "GBIF": 1,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Erechtites hieraciifolius": {
+        "sources": [
+          "PlantNet_300K_v2",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "PlantNet_300K_v2": 225,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Euchrysops cnejus": {
+        "sources": [
+          "GBIF",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "GBIF": 3,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Eudocima phalonia": {
+        "sources": [
+          "GBIF",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "GBIF": 6,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Eudynamys scolopaceus": {
+        "sources": [
+          "GBIF",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "GBIF": 2,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Euodice malabarica": {
+        "sources": [
+          "GBIF",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "GBIF": 3,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Euphorbia hypericifolia": {
+        "sources": [
+          "GBIF",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "GBIF": 2,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Euploea core": {
+        "sources": [
+          "GBIF",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "GBIF": 1,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Eurema hecabe": {
+        "sources": [
+          "GBIF",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "GBIF": 1,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Euthalia aconthea": {
+        "sources": [
+          "GBIF",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "GBIF": 3,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Evolvulus alsinoides": {
+        "sources": [
+          "GBIF",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "GBIF": 4,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Falcaria vulgaris": {
+        "sources": [
+          "PlantNet_300K_v2",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "PlantNet_300K_v2": 157,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Felis catus": {
+        "sources": [
+          "GBIF",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "GBIF": 1,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Ficus microcarpa": {
+        "sources": [
+          "GBIF",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "GBIF": 1,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Ficus pumila": {
+        "sources": [
+          "GBIF",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "GBIF": 2,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Ficus religiosa": {
+        "sources": [
+          "GBIF",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "GBIF": 2,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Foeniculum vulgare": {
+        "sources": [
+          "GBIF",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "GBIF": 4,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Fragaria chiloensis": {
+        "sources": [
+          "PlantNet_300K_v2",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "PlantNet_300K_v2": 81,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Fragaria vesca": {
+        "sources": [
+          "PlantNet_300K_v2",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "PlantNet_300K_v2": 4828,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Fragaria virginiana": {
+        "sources": [
+          "PlantNet_300K_v2",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "PlantNet_300K_v2": 27,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Fragaria viridis": {
+        "sources": [
+          "PlantNet_300K_v2",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "PlantNet_300K_v2": 319,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Fulica atra": {
+        "sources": [
+          "GBIF",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "GBIF": 3,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Funambulus pennantii": {
+        "sources": [
+          "GBIF",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "GBIF": 1,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Galega officinalis": {
+        "sources": [
+          "PlantNet_300K_v2",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "PlantNet_300K_v2": 536,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Gallinula chloropus": {
+        "sources": [
+          "GBIF",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "GBIF": 4,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Gamochaeta pensylvanica": {
+        "sources": [
+          "GBIF",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "GBIF": 4,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Garrya elliptica": {
+        "sources": [
+          "PlantNet_300K_v2",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "PlantNet_300K_v2": 50,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Gliricidia sepium": {
+        "sources": [
+          "GBIF",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "GBIF": 1,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Gomphocarpus fruticosus": {
+        "sources": [
+          "PlantNet_300K_v2",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "PlantNet_300K_v2": 82,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Gomphocarpus physocarpus": {
+        "sources": [
+          "PlantNet_300K_v2",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "PlantNet_300K_v2": 275,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Gomphrena celosioides": {
+        "sources": [
+          "GBIF",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "GBIF": 2,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Graphium agamemnon": {
+        "sources": [
+          "GBIF",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "GBIF": 4,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Halcyon smyrnensis": {
+        "sources": [
+          "GBIF",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "GBIF": 15,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Haliaeetus leucogaster": {
+        "sources": [
+          "GBIF",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "GBIF": 3,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Haliastur indus": {
+        "sources": [
+          "GBIF",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "GBIF": 1,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Hasarius adansoni": {
+        "sources": [
+          "GBIF",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "GBIF": 1,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Helminthotheca echioides": {
+        "sources": [
+          "PlantNet_300K_v2",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "PlantNet_300K_v2": 1614,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Hepatica nobilis": {
+        "sources": [
+          "PlantNet_300K_v2",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "PlantNet_300K_v2": 2439,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Herbertia lahue": {
+        "sources": [
+          "PlantNet_300K_v2",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "PlantNet_300K_v2": 27,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Hieraaetus pennatus": {
+        "sources": [
+          "GBIF",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "GBIF": 2,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Hippophae rhamnoides": {
+        "sources": [
+          "PlantNet_300K_v2",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "PlantNet_300K_v2": 526,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Hirschfeldia incana": {
+        "sources": [
+          "PlantNet_300K_v2",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "PlantNet_300K_v2": 272,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Hirundo rustica": {
+        "sources": [
+          "GBIF",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "GBIF": 2,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Hirundo smithii": {
+        "sources": [
+          "GBIF",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "GBIF": 1,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Holodiscus discolor": {
+        "sources": [
+          "PlantNet_300K_v2",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "PlantNet_300K_v2": 150,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Honckenya peploides": {
+        "sources": [
+          "PlantNet_300K_v2",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "PlantNet_300K_v2": 243,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Humulus lupulus": {
+        "sources": [
+          "PlantNet_300K_v2",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "PlantNet_300K_v2": 2511,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Hyoscyamus niger": {
+        "sources": [
+          "PlantNet_300K_v2",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "PlantNet_300K_v2": 301,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Hypericum androsaemum": {
+        "sources": [
+          "PlantNet_300K_v2",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "PlantNet_300K_v2": 1699,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Hypericum calycinum": {
+        "sources": [
+          "PlantNet_300K_v2",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "PlantNet_300K_v2": 2429,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Hypericum hypericoides": {
+        "sources": [
+          "PlantNet_300K_v2",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "PlantNet_300K_v2": 34,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Hypericum kalmianum": {
+        "sources": [
+          "PlantNet_300K_v2",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "PlantNet_300K_v2": 13,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Hypericum maculatum": {
+        "sources": [
+          "PlantNet_300K_v2",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "PlantNet_300K_v2": 363,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Hypericum mutilum": {
+        "sources": [
+          "PlantNet_300K_v2",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "PlantNet_300K_v2": 10,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Hypericum perforatum": {
+        "sources": [
+          "PlantNet_300K_v2",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "PlantNet_300K_v2": 7674,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Hypericum punctatum": {
+        "sources": [
+          "PlantNet_300K_v2",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "PlantNet_300K_v2": 22,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Hypericum tetrapetalum": {
+        "sources": [
+          "PlantNet_300K_v2",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "PlantNet_300K_v2": 6,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Hypolimnas bolina": {
+        "sources": [
+          "GBIF",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "GBIF": 4,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Hypolimnas misippus": {
+        "sources": [
+          "GBIF",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "GBIF": 7,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Hypothymis azurea": {
+        "sources": [
+          "GBIF",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "GBIF": 4,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Hypsipetes leucocephalus": {
+        "sources": [
+          "GBIF",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "GBIF": 1,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Ipomoea cairica": {
+        "sources": [
+          "GBIF",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "GBIF": 1,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Ipomoea carnea": {
+        "sources": [
+          "GBIF",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "GBIF": 6,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Ipomoea hederifolia": {
+        "sources": [
+          "GBIF",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "GBIF": 5,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Ipomoea indica": {
+        "sources": [
+          "GBIF",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "GBIF": 4,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Ipomoea obscura": {
+        "sources": [
+          "GBIF",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "GBIF": 1,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Ipomoea pes-caprae": {
+        "sources": [
+          "GBIF",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "GBIF": 1,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Ipomoea triloba": {
+        "sources": [
+          "GBIF",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "GBIF": 1,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Iva annua": {
+        "sources": [
+          "PlantNet_300K_v2",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "PlantNet_300K_v2": 11,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Iva frutescens": {
+        "sources": [
+          "PlantNet_300K_v2",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "PlantNet_300K_v2": 8,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Ixora coccinea": {
+        "sources": [
+          "GBIF",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "GBIF": 2,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Jamides celeno": {
+        "sources": [
+          "GBIF",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "GBIF": 12,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Junonia atlites": {
+        "sources": [
+          "GBIF",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "GBIF": 1,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Junonia iphita": {
+        "sources": [
+          "GBIF",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "GBIF": 4,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Junonia lemonias": {
+        "sources": [
+          "GBIF",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "GBIF": 1,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Keckiella cordifolia": {
+        "sources": [
+          "PlantNet_300K_v2",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "PlantNet_300K_v2": 4,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Kigelia africana": {
+        "sources": [
+          "GBIF",
+          "PlantNet_300K_v2"
+        ],
+        "counts_by_source": {
+          "GBIF": 3,
+          "PlantNet_300K_v2": 123
+        }
+      },
+      "Kniphofia uvaria": {
+        "sources": [
+          "PlantNet_300K_v2",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "PlantNet_300K_v2": 1884,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Lactuca biennis": {
+        "sources": [
+          "PlantNet_300K_v2",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "PlantNet_300K_v2": 21,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Lactuca canadensis": {
+        "sources": [
+          "PlantNet_300K_v2",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "PlantNet_300K_v2": 51,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Lactuca floridana": {
+        "sources": [
+          "PlantNet_300K_v2",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "PlantNet_300K_v2": 52,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Lactuca serriola": {
+        "sources": [
+          "PlantNet_300K_v2",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "PlantNet_300K_v2": 3788,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Lamium album": {
+        "sources": [
+          "PlantNet_300K_v2",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "PlantNet_300K_v2": 2088,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Lamium amplexicaule": {
+        "sources": [
+          "PlantNet_300K_v2",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "PlantNet_300K_v2": 1031,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Lamium galeobdolon": {
+        "sources": [
+          "PlantNet_300K_v2",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "PlantNet_300K_v2": 3424,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Lamium maculatum": {
+        "sources": [
+          "PlantNet_300K_v2",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "PlantNet_300K_v2": 2266,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Lamium purpureum": {
+        "sources": [
+          "PlantNet_300K_v2",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "PlantNet_300K_v2": 5628,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Lampides boeticus": {
+        "sources": [
+          "GBIF",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "GBIF": 5,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Lanius schach": {
+        "sources": [
+          "GBIF",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "GBIF": 6,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Lantana camara": {
+        "sources": [
+          "GBIF",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "GBIF": 16,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Lantana montevidensis": {
+        "sources": [
+          "GBIF",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "GBIF": 1,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Lapsana communis": {
+        "sources": [
+          "PlantNet_300K_v2",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "PlantNet_300K_v2": 3484,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Lathraea squamaria": {
+        "sources": [
+          "PlantNet_300K_v2",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "PlantNet_300K_v2": 341,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Lavandula stoechas": {
+        "sources": [
+          "PlantNet_300K_v2",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "PlantNet_300K_v2": 1916,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Leersia oryzoides": {
+        "sources": [
+          "PlantNet_300K_v2",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "PlantNet_300K_v2": 22,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Leonotis nepetifolia": {
+        "sources": [
+          "GBIF",
+          "PlantNet_300K_v2",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "GBIF": 2,
+          "PlantNet_300K_v2": 20,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Lepas anserifera": {
+        "sources": [
+          "GBIF",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "GBIF": 3,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Lepidochelys olivacea": {
+        "sources": [
+          "GBIF",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "GBIF": 6,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Leptocoma zeylonica": {
+        "sources": [
+          "GBIF",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "GBIF": 1,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Leptosia nina": {
+        "sources": [
+          "GBIF",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "GBIF": 7,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Leptotes plinius": {
+        "sources": [
+          "GBIF",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "GBIF": 2,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Leucaena leucocephala": {
+        "sources": [
+          "GBIF",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "GBIF": 3,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Limnanthes douglasii": {
+        "sources": [
+          "PlantNet_300K_v2",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "PlantNet_300K_v2": 63,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Liriodendron tulipifera": {
+        "sources": [
+          "PlantNet_300K_v2",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "PlantNet_300K_v2": 2626,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Liriope muscari": {
+        "sources": [
+          "PlantNet_300K_v2",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "PlantNet_300K_v2": 315,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Lonchura striata": {
+        "sources": [
+          "GBIF",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "GBIF": 1,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Lupinus albifrons": {
+        "sources": [
+          "PlantNet_300K_v2",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "PlantNet_300K_v2": 71,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Lupinus angustifolius": {
+        "sources": [
+          "PlantNet_300K_v2",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "PlantNet_300K_v2": 661,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Lupinus arboreus": {
+        "sources": [
+          "PlantNet_300K_v2",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "PlantNet_300K_v2": 131,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Lupinus argenteus": {
+        "sources": [
+          "PlantNet_300K_v2",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "PlantNet_300K_v2": 12,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Lupinus bicolor": {
+        "sources": [
+          "PlantNet_300K_v2",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "PlantNet_300K_v2": 19,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Lupinus hirsutissimus": {
+        "sources": [
+          "PlantNet_300K_v2",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "PlantNet_300K_v2": 4,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Lupinus nootkatensis": {
+        "sources": [
+          "PlantNet_300K_v2",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "PlantNet_300K_v2": 17,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Lupinus perennis": {
+        "sources": [
+          "PlantNet_300K_v2",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "PlantNet_300K_v2": 13,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Lupinus polyphyllus": {
+        "sources": [
+          "PlantNet_300K_v2",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "PlantNet_300K_v2": 2804,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Lupinus texensis": {
+        "sources": [
+          "PlantNet_300K_v2",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "PlantNet_300K_v2": 24,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Lycoris radiata": {
+        "sources": [
+          "PlantNet_300K_v2",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "PlantNet_300K_v2": 90,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Macaca radiata": {
+        "sources": [
+          "GBIF",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "GBIF": 1,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Macaranga tanarius": {
+        "sources": [
+          "GBIF",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "GBIF": 1,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Macroptilium lathyroides": {
+        "sources": [
+          "GBIF",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "GBIF": 4,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Maianthemum bifolium": {
+        "sources": [
+          "PlantNet_300K_v2",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "PlantNet_300K_v2": 435,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Maianthemum canadense": {
+        "sources": [
+          "PlantNet_300K_v2",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "PlantNet_300K_v2": 231,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Maianthemum racemosum": {
+        "sources": [
+          "PlantNet_300K_v2",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "PlantNet_300K_v2": 248,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Maianthemum stellatum": {
+        "sources": [
+          "PlantNet_300K_v2",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "PlantNet_300K_v2": 70,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Maianthemum trifolium": {
+        "sources": [
+          "PlantNet_300K_v2",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "PlantNet_300K_v2": 4,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Mangifera indica": {
+        "sources": [
+          "GBIF",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "GBIF": 2,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Mareca strepera": {
+        "sources": [
+          "GBIF",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "GBIF": 1,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Mazus pumilus": {
+        "sources": [
+          "GBIF",
+          "PlantNet_300K_v2",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "GBIF": 6,
+          "PlantNet_300K_v2": 13,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Mecardonia procumbens": {
+        "sources": [
+          "PlantNet_300K_v2",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "PlantNet_300K_v2": 14,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Medicago polymorpha": {
+        "sources": [
+          "GBIF",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "GBIF": 7,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Melampodium leucanthum": {
+        "sources": [
+          "PlantNet_300K_v2",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "PlantNet_300K_v2": 10,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Meleagris gallopavo": {
+        "sources": [
+          "GBIF",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "GBIF": 1,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Melilotus albus": {
+        "sources": [
+          "PlantNet_300K_v2",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "PlantNet_300K_v2": 1723,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Melilotus indicus": {
+        "sources": [
+          "PlantNet_300K_v2",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "PlantNet_300K_v2": 708,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Melilotus officinalis": {
+        "sources": [
+          "PlantNet_300K_v2",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "PlantNet_300K_v2": 986,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Mercurialis annua": {
+        "sources": [
+          "PlantNet_300K_v2",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "PlantNet_300K_v2": 1535,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Mercurialis perennis": {
+        "sources": [
+          "PlantNet_300K_v2",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "PlantNet_300K_v2": 910,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Merops orientalis": {
+        "sources": [
+          "GBIF",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "GBIF": 5,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Merops philippinus": {
+        "sources": [
+          "GBIF",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "GBIF": 2,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Mertensia ciliata": {
+        "sources": [
+          "PlantNet_300K_v2",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "PlantNet_300K_v2": 13,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Mertensia maritima": {
+        "sources": [
+          "PlantNet_300K_v2",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "PlantNet_300K_v2": 72,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Mertensia paniculata": {
+        "sources": [
+          "PlantNet_300K_v2",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "PlantNet_300K_v2": 8,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Mertensia virginica": {
+        "sources": [
+          "PlantNet_300K_v2",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "PlantNet_300K_v2": 147,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Microcarbo niger": {
+        "sources": [
+          "GBIF",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "GBIF": 3,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Milvus migrans": {
+        "sources": [
+          "GBIF",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "GBIF": 6,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Mimosa pudica": {
+        "sources": [
+          "GBIF",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "GBIF": 4,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Mirabilis jalapa": {
+        "sources": [
+          "GBIF",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "GBIF": 3,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Mitella diphylla": {
+        "sources": [
+          "PlantNet_300K_v2",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "PlantNet_300K_v2": 8,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Moehringia lateriflora": {
+        "sources": [
+          "PlantNet_300K_v2",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "PlantNet_300K_v2": 5,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Moehringia trinervia": {
+        "sources": [
+          "PlantNet_300K_v2",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "PlantNet_300K_v2": 106,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Momordica charantia": {
+        "sources": [
+          "GBIF",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "GBIF": 5,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Morinda citrifolia": {
+        "sources": [
+          "GBIF",
+          "PlantNet_300K_v2",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "GBIF": 1,
+          "PlantNet_300K_v2": 274,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Motacilla alba": {
+        "sources": [
+          "GBIF",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "GBIF": 1,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Motacilla flava": {
+        "sources": [
+          "GBIF",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "GBIF": 2,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Muntingia calabura": {
+        "sources": [
+          "GBIF",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "GBIF": 3,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Murraya paniculata": {
+        "sources": [
+          "GBIF",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "GBIF": 1,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Mussaenda erythrophylla": {
+        "sources": [
+          "GBIF",
+          "PlantNet_300K_v2"
+        ],
+        "counts_by_source": {
+          "GBIF": 2,
+          "PlantNet_300K_v2": 144
+        }
+      },
+      "Mycteria leucocephala": {
+        "sources": [
+          "GBIF",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "GBIF": 5,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Nandina domestica": {
+        "sources": [
+          "PlantNet_300K_v2",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "PlantNet_300K_v2": 1155,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Narthecium ossifragum": {
+        "sources": [
+          "PlantNet_300K_v2",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "PlantNet_300K_v2": 147,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Neolamarckia cadamba": {
+        "sources": [
+          "GBIF",
+          "PlantNet_300K_v2"
+        ],
+        "counts_by_source": {
+          "GBIF": 1,
+          "PlantNet_300K_v2": 25
+        }
+      },
+      "Neotinea tridentata": {
+        "sources": [
+          "PlantNet_300K_v2",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "PlantNet_300K_v2": 182,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Neotinea ustulata": {
+        "sources": [
+          "PlantNet_300K_v2",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "PlantNet_300K_v2": 432,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Nephila pilipes": {
+        "sources": [
+          "GBIF",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "GBIF": 5,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Nephrolepis cordifolia": {
+        "sources": [
+          "PlantNet_300K_v2",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "PlantNet_300K_v2": 489,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Neptis hylas": {
+        "sources": [
+          "GBIF",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "GBIF": 6,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Nerium oleander": {
+        "sources": [
+          "GBIF",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "GBIF": 2,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Netta rufina": {
+        "sources": [
+          "GBIF",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "GBIF": 3,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Numenius arquata": {
+        "sources": [
+          "GBIF",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "GBIF": 1,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Nycticorax nycticorax": {
+        "sources": [
+          "GBIF",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "GBIF": 1,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Nymphaea alba": {
+        "sources": [
+          "PlantNet_300K_v2",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "PlantNet_300K_v2": 1131,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Nymphaea candida": {
+        "sources": [
+          "PlantNet_300K_v2",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "PlantNet_300K_v2": 94,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Nymphaea nouchali": {
+        "sources": [
+          "PlantNet_300K_v2",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "PlantNet_300K_v2": 61,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Nymphaea odorata": {
+        "sources": [
+          "PlantNet_300K_v2",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "PlantNet_300K_v2": 79,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Nymphaea rubra": {
+        "sources": [
+          "GBIF",
+          "PlantNet_300K_v2"
+        ],
+        "counts_by_source": {
+          "GBIF": 4,
+          "PlantNet_300K_v2": 4
+        }
+      },
+      "Nymphoides indica": {
+        "sources": [
+          "PlantNet_300K_v2",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "PlantNet_300K_v2": 19,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Oecophylla smaragdina": {
+        "sources": [
+          "GBIF",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "GBIF": 4,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Oenothera hartwegii": {
+        "sources": [
+          "PlantNet_300K_v2",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "PlantNet_300K_v2": 5,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Oldenlandia corymbosa": {
+        "sources": [
+          "GBIF",
+          "PlantNet_300K_v2",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "GBIF": 1,
+          "PlantNet_300K_v2": 43,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Ophrys apifera": {
+        "sources": [
+          "PlantNet_300K_v2",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "PlantNet_300K_v2": 1881,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Ophrys fusca": {
+        "sources": [
+          "PlantNet_300K_v2",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "PlantNet_300K_v2": 7,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Ophrys insectifera": {
+        "sources": [
+          "PlantNet_300K_v2",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "PlantNet_300K_v2": 258,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Ophrys lutea": {
+        "sources": [
+          "PlantNet_300K_v2",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "PlantNet_300K_v2": 273,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Ophrys scolopax": {
+        "sources": [
+          "PlantNet_300K_v2",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "PlantNet_300K_v2": 451,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Ophrys sphegodes": {
+        "sources": [
+          "PlantNet_300K_v2",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "PlantNet_300K_v2": 6,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Ophrys tenthredinifera": {
+        "sources": [
+          "PlantNet_300K_v2",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "PlantNet_300K_v2": 132,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Oriolus chinensis": {
+        "sources": [
+          "GBIF",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "GBIF": 1,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Oriolus xanthornus": {
+        "sources": [
+          "GBIF",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "GBIF": 1,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Orthotomus sutorius": {
+        "sources": [
+          "GBIF",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "GBIF": 3,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Osmunda claytoniana": {
+        "sources": [
+          "PlantNet_300K_v2",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "PlantNet_300K_v2": 73,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Osmunda regalis": {
+        "sources": [
+          "PlantNet_300K_v2",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "PlantNet_300K_v2": 390,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Osmundastrum cinnamomeum": {
+        "sources": [
+          "PlantNet_300K_v2",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "PlantNet_300K_v2": 20,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Oxydendrum arboreum": {
+        "sources": [
+          "PlantNet_300K_v2",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "PlantNet_300K_v2": 25,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Pachliopta aristolochiae": {
+        "sources": [
+          "GBIF",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "GBIF": 2,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Paederia foetida": {
+        "sources": [
+          "PlantNet_300K_v2",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "PlantNet_300K_v2": 24,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Pancratium maritimum": {
+        "sources": [
+          "PlantNet_300K_v2",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "PlantNet_300K_v2": 1294,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Pandion haliaetus": {
+        "sources": [
+          "GBIF",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "GBIF": 1,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Pantala flavescens": {
+        "sources": [
+          "GBIF",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "GBIF": 1,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Panthera pardus": {
+        "sources": [
+          "GBIF",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "GBIF": 3,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Papaver dubium": {
+        "sources": [
+          "PlantNet_300K_v2",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "PlantNet_300K_v2": 514,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Papaver rhoeas": {
+        "sources": [
+          "PlantNet_300K_v2",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "PlantNet_300K_v2": 5008,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Papaver somniferum": {
+        "sources": [
+          "PlantNet_300K_v2",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "PlantNet_300K_v2": 3060,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Papilio polytes": {
+        "sources": [
+          "GBIF",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "GBIF": 4,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Parantica aglea": {
+        "sources": [
+          "GBIF",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "GBIF": 2,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Paratrechina longicornis": {
+        "sources": [
+          "GBIF",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "GBIF": 1,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Parthenium hysterophorus": {
+        "sources": [
+          "GBIF",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "GBIF": 4,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Passer domesticus": {
+        "sources": [
+          "GBIF",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "GBIF": 1,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Pavo cristatus": {
+        "sources": [
+          "GBIF",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "GBIF": 9,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Pelargonium capitatum": {
+        "sources": [
+          "PlantNet_300K_v2",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "PlantNet_300K_v2": 4,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Pelecanus philippensis": {
+        "sources": [
+          "GBIF",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "GBIF": 1,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Pernis ptilorhynchus": {
+        "sources": [
+          "GBIF",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "GBIF": 6,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Persicaria chinensis": {
+        "sources": [
+          "GBIF",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "GBIF": 3,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Phalacrocorax carbo": {
+        "sources": [
+          "GBIF",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "GBIF": 1,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Phalanta phalantha": {
+        "sources": [
+          "GBIF",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "GBIF": 1,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Phalaris aquatica": {
+        "sources": [
+          "PlantNet_300K_v2",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "PlantNet_300K_v2": 40,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Phalaris arundinacea": {
+        "sources": [
+          "PlantNet_300K_v2",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "PlantNet_300K_v2": 679,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Phyllanthus reticulatus": {
+        "sources": [
+          "GBIF",
+          "PlantNet_300K_v2"
+        ],
+        "counts_by_source": {
+          "GBIF": 2,
+          "PlantNet_300K_v2": 6
+        }
+      },
+      "Phyllanthus tenellus": {
+        "sources": [
+          "PlantNet_300K_v2",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "PlantNet_300K_v2": 115,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Phyllanthus urinaria": {
+        "sources": [
+          "PlantNet_300K_v2",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "PlantNet_300K_v2": 83,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Physalis angulata": {
+        "sources": [
+          "GBIF",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "GBIF": 2,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Pistia stratiotes": {
+        "sources": [
+          "GBIF",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "GBIF": 5,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Platalea leucorodia": {
+        "sources": [
+          "GBIF",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "GBIF": 2,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Plegadis falcinellus": {
+        "sources": [
+          "GBIF",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "GBIF": 5,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Plexippus paykulli": {
+        "sources": [
+          "GBIF",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "GBIF": 10,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Plumbago zeylanica": {
+        "sources": [
+          "GBIF",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "GBIF": 5,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Pontederia crassipes": {
+        "sources": [
+          "GBIF",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "GBIF": 7,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Porpita porpita": {
+        "sources": [
+          "GBIF",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "GBIF": 4,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Potentilla indica": {
+        "sources": [
+          "PlantNet_300K_v2",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "PlantNet_300K_v2": 386,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Prosotas nora": {
+        "sources": [
+          "GBIF",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "GBIF": 5,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Psidium guajava": {
+        "sources": [
+          "GBIF",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "GBIF": 1,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Psilopogon haemacephalus": {
+        "sources": [
+          "GBIF",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "GBIF": 1,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Psittacula krameri": {
+        "sources": [
+          "GBIF",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "GBIF": 3,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Pulsatilla alpina": {
+        "sources": [
+          "PlantNet_300K_v2",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "PlantNet_300K_v2": 1686,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Pulsatilla patens": {
+        "sources": [
+          "PlantNet_300K_v2",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "PlantNet_300K_v2": 21,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Punica granatum": {
+        "sources": [
+          "PlantNet_300K_v2",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "PlantNet_300K_v2": 3514,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Pycnonotus cafer": {
+        "sources": [
+          "GBIF",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "GBIF": 4,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Pycnonotus jocosus": {
+        "sources": [
+          "GBIF",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "GBIF": 3,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Pycnonotus leucotis": {
+        "sources": [
+          "GBIF",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "GBIF": 4,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Pyracantha coccinea": {
+        "sources": [
+          "PlantNet_300K_v2",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "PlantNet_300K_v2": 4079,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Ricinus communis": {
+        "sources": [
+          "GBIF",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "GBIF": 13,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Riparia riparia": {
+        "sources": [
+          "GBIF",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "GBIF": 1,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Rivina humilis": {
+        "sources": [
+          "GBIF",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "GBIF": 3,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Rumohra adiantiformis": {
+        "sources": [
+          "PlantNet_300K_v2",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "PlantNet_300K_v2": 42,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Sagittaria lancifolia": {
+        "sources": [
+          "PlantNet_300K_v2",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "PlantNet_300K_v2": 14,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Sagittaria latifolia": {
+        "sources": [
+          "PlantNet_300K_v2",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "PlantNet_300K_v2": 99,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Sagittaria sagittifolia": {
+        "sources": [
+          "PlantNet_300K_v2",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "PlantNet_300K_v2": 81,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Saxicola caprata": {
+        "sources": [
+          "GBIF",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "GBIF": 1,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Saxicola maurus": {
+        "sources": [
+          "GBIF",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "GBIF": 2,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Sedum acre": {
+        "sources": [
+          "PlantNet_300K_v2",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "PlantNet_300K_v2": 2126,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Sedum album": {
+        "sources": [
+          "PlantNet_300K_v2",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "PlantNet_300K_v2": 3086,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Sedum dasyphyllum": {
+        "sources": [
+          "PlantNet_300K_v2",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "PlantNet_300K_v2": 776,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Sedum lanceolatum": {
+        "sources": [
+          "PlantNet_300K_v2",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "PlantNet_300K_v2": 13,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Sedum obtusatum": {
+        "sources": [
+          "PlantNet_300K_v2",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "PlantNet_300K_v2": 7,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Sedum sexangulare": {
+        "sources": [
+          "PlantNet_300K_v2",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "PlantNet_300K_v2": 324,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Sedum spathulifolium": {
+        "sources": [
+          "PlantNet_300K_v2",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "PlantNet_300K_v2": 335,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Sedum ternatum": {
+        "sources": [
+          "PlantNet_300K_v2",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "PlantNet_300K_v2": 61,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Senecio minimus": {
+        "sources": [
+          "PlantNet_300K_v2",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "PlantNet_300K_v2": 10,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Senna alata": {
+        "sources": [
+          "GBIF",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "GBIF": 1,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Senna occidentalis": {
+        "sources": [
+          "GBIF",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "GBIF": 1,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Smilax aspera": {
+        "sources": [
+          "PlantNet_300K_v2",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "PlantNet_300K_v2": 1476,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Smilax bona-nox": {
+        "sources": [
+          "PlantNet_300K_v2",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "PlantNet_300K_v2": 136,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Smilax glauca": {
+        "sources": [
+          "PlantNet_300K_v2",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "PlantNet_300K_v2": 14,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Smilax herbacea": {
+        "sources": [
+          "PlantNet_300K_v2",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "PlantNet_300K_v2": 24,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Smilax laurifolia": {
+        "sources": [
+          "PlantNet_300K_v2",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "PlantNet_300K_v2": 4,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Smilax rotundifolia": {
+        "sources": [
+          "PlantNet_300K_v2",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "PlantNet_300K_v2": 146,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Smilax tamnoides": {
+        "sources": [
+          "PlantNet_300K_v2",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "PlantNet_300K_v2": 17,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Solanum americanum": {
+        "sources": [
+          "GBIF",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "GBIF": 1,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Solanum mauritianum": {
+        "sources": [
+          "GBIF",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "GBIF": 3,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Solanum nigrum": {
+        "sources": [
+          "GBIF",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "GBIF": 2,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Solanum pseudocapsicum": {
+        "sources": [
+          "GBIF",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "GBIF": 2,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Spathodea campanulata": {
+        "sources": [
+          "GBIF",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "GBIF": 4,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Spatula clypeata": {
+        "sources": [
+          "GBIF",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "GBIF": 3,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Spergularia rubra": {
+        "sources": [
+          "PlantNet_300K_v2",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "PlantNet_300K_v2": 5,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Sphagneticola trilobata": {
+        "sources": [
+          "GBIF",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "GBIF": 3,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Spilornis cheela": {
+        "sources": [
+          "GBIF",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "GBIF": 1,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Spoladea recurvalis": {
+        "sources": [
+          "GBIF",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "GBIF": 5,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Stanleya pinnata": {
+        "sources": [
+          "PlantNet_300K_v2",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "PlantNet_300K_v2": 11,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Stellaria aquatica": {
+        "sources": [
+          "PlantNet_300K_v2",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "PlantNet_300K_v2": 212,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Stellaria media": {
+        "sources": [
+          "GBIF",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "GBIF": 2,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Streptopelia decaocto": {
+        "sources": [
+          "GBIF",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "GBIF": 4,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Suastus gremius": {
+        "sources": [
+          "GBIF",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "GBIF": 2,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Sus scrofa": {
+        "sources": [
+          "GBIF",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "GBIF": 2,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Sylvia curruca": {
+        "sources": [
+          "GBIF",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "GBIF": 1,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Syntomoides imaon": {
+        "sources": [
+          "GBIF",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "GBIF": 1,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Tadorna ferruginea": {
+        "sources": [
+          "GBIF",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "GBIF": 1,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Tagetes lucida": {
+        "sources": [
+          "PlantNet_300K_v2",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "PlantNet_300K_v2": 11,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Tagetes lunulata": {
+        "sources": [
+          "PlantNet_300K_v2",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "PlantNet_300K_v2": 4,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Talicada nyseus": {
+        "sources": [
+          "GBIF",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "GBIF": 1,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Terpsiphone paradisi": {
+        "sources": [
+          "GBIF",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "GBIF": 4,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Thelacantha brevispina": {
+        "sources": [
+          "GBIF",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "GBIF": 1,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Theobroma cacao": {
+        "sources": [
+          "GBIF",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "GBIF": 2,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Thespesia populnea": {
+        "sources": [
+          "GBIF",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "GBIF": 1,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Threskiornis melanocephalus": {
+        "sources": [
+          "GBIF",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "GBIF": 7,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Thunbergia alata": {
+        "sources": [
+          "GBIF",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "GBIF": 3,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Tirumala limniace": {
+        "sources": [
+          "GBIF",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "GBIF": 1,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Tirumala septentrionis": {
+        "sources": [
+          "GBIF",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "GBIF": 4,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Trachelospermum jasminoides": {
+        "sources": [
+          "PlantNet_300K_v2",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "PlantNet_300K_v2": 2442,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Tradescantia fluminensis": {
+        "sources": [
+          "PlantNet_300K_v2",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "PlantNet_300K_v2": 1302,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Tradescantia occidentalis": {
+        "sources": [
+          "PlantNet_300K_v2",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "PlantNet_300K_v2": 20,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Tradescantia ohiensis": {
+        "sources": [
+          "PlantNet_300K_v2",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "PlantNet_300K_v2": 185,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Tradescantia pallida": {
+        "sources": [
+          "GBIF",
+          "PlantNet_300K_v2",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "GBIF": 1,
+          "PlantNet_300K_v2": 2523,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Tradescantia spathacea": {
+        "sources": [
+          "GBIF",
+          "PlantNet_300K_v2",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "GBIF": 2,
+          "PlantNet_300K_v2": 1155,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Tradescantia virginiana": {
+        "sources": [
+          "PlantNet_300K_v2",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "PlantNet_300K_v2": 1400,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Tradescantia zebrina": {
+        "sources": [
+          "GBIF",
+          "PlantNet_300K_v2",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "GBIF": 1,
+          "PlantNet_300K_v2": 2469,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Triadica sebifera": {
+        "sources": [
+          "PlantNet_300K_v2",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "PlantNet_300K_v2": 95,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Tribulus terrestris": {
+        "sources": [
+          "GBIF",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "GBIF": 1,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Tridax procumbens": {
+        "sources": [
+          "GBIF",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "GBIF": 27,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Trifolium angustifolium": {
+        "sources": [
+          "PlantNet_300K_v2",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "PlantNet_300K_v2": 411,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Trifolium arvense": {
+        "sources": [
+          "PlantNet_300K_v2",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "PlantNet_300K_v2": 812,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Trifolium aureum": {
+        "sources": [
+          "PlantNet_300K_v2",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "PlantNet_300K_v2": 205,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Trifolium campestre": {
+        "sources": [
+          "PlantNet_300K_v2",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "PlantNet_300K_v2": 905,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Trifolium dubium": {
+        "sources": [
+          "PlantNet_300K_v2",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "PlantNet_300K_v2": 778,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Trifolium fragiferum": {
+        "sources": [
+          "PlantNet_300K_v2",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "PlantNet_300K_v2": 165,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Trifolium hirtum": {
+        "sources": [
+          "PlantNet_300K_v2",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "PlantNet_300K_v2": 45,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Trifolium hybridum": {
+        "sources": [
+          "PlantNet_300K_v2",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "PlantNet_300K_v2": 233,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Trifolium incarnatum": {
+        "sources": [
+          "PlantNet_300K_v2",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "PlantNet_300K_v2": 1651,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Trifolium medium": {
+        "sources": [
+          "PlantNet_300K_v2",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "PlantNet_300K_v2": 306,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Trifolium montanum": {
+        "sources": [
+          "PlantNet_300K_v2",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "PlantNet_300K_v2": 235,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Trifolium pratense": {
+        "sources": [
+          "PlantNet_300K_v2",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "PlantNet_300K_v2": 6330,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Trifolium repens": {
+        "sources": [
+          "GBIF",
+          "PlantNet_300K_v2",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "GBIF": 1,
+          "PlantNet_300K_v2": 4193,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Trifolium resupinatum": {
+        "sources": [
+          "PlantNet_300K_v2",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "PlantNet_300K_v2": 210,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Trifolium subterraneum": {
+        "sources": [
+          "PlantNet_300K_v2",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "PlantNet_300K_v2": 41,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Tringa glareola": {
+        "sources": [
+          "GBIF",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "GBIF": 3,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Tringa stagnatilis": {
+        "sources": [
+          "GBIF",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "GBIF": 2,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Trithemis festiva": {
+        "sources": [
+          "GBIF",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "GBIF": 1,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Trithemis pallidinervis": {
+        "sources": [
+          "GBIF",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "GBIF": 1,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Turdoides striata": {
+        "sources": [
+          "GBIF",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "GBIF": 4,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Turnera ulmifolia": {
+        "sources": [
+          "GBIF",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "GBIF": 2,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Upupa epops": {
+        "sources": [
+          "GBIF",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "GBIF": 4,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Urena lobata": {
+        "sources": [
+          "GBIF",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "GBIF": 8,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Vachellia farnesiana": {
+        "sources": [
+          "GBIF",
+          "PlantNet_300K_v2",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "GBIF": 5,
+          "PlantNet_300K_v2": 5,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Vachellia rigidula": {
+        "sources": [
+          "PlantNet_300K_v2",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "PlantNet_300K_v2": 4,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Vanellus indicus": {
+        "sources": [
+          "GBIF",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "GBIF": 2,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Varanus salvator": {
+        "sources": [
+          "GBIF",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "GBIF": 1,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Veronica salicifolia": {
+        "sources": [
+          "PlantNet_300K_v2",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "PlantNet_300K_v2": 628,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Viscaria vulgaris": {
+        "sources": [
+          "PlantNet_300K_v2",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "PlantNet_300K_v2": 166,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Wigandia urens": {
+        "sources": [
+          "PlantNet_300K_v2",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "PlantNet_300K_v2": 23,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Xenus cinereus": {
+        "sources": [
+          "GBIF",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "GBIF": 2,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Xylococcus bicolor": {
+        "sources": [
+          "PlantNet_300K_v2",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "PlantNet_300K_v2": 4,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Ypthima baldus": {
+        "sources": [
+          "GBIF",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "GBIF": 1,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Zantedeschia aethiopica": {
+        "sources": [
+          "GBIF",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "GBIF": 1,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Zemeros flegyas": {
+        "sources": [
+          "GBIF",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "GBIF": 1,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Zizina otis": {
+        "sources": [
+          "GBIF",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "GBIF": 8,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Zizula hylax": {
+        "sources": [
+          "GBIF",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "GBIF": 2,
+          "iNaturalist_2021": 10
+        }
+      },
+      "Zosterops palpebrosus": {
+        "sources": [
+          "GBIF",
+          "iNaturalist_2021"
+        ],
+        "counts_by_source": {
+          "GBIF": 14,
+          "iNaturalist_2021": 10
+        }
+      }
+    }
+  },
+  "datasets": [
+    {
+      "dataset_name": "GBIF",
+      "provider": "Global Biodiversity Information Facility (GBIF)",
+      "metadata_source": "https://api.gbif.org/v1/occurrence/search",
+      "discovery_status": "inspected",
+      "total_species_identified": 562,
+      "total_image_records_identified": 1634,
+      "missing_scientific_name_records": 22,
+      "species_counts_by_category": {
+        "other_plants": 290,
+        "birds": 134,
+        "insects": 85,
+        "other_animals": 36,
+        "mammals": 12,
+        "aquatic": 3,
+        "amphibians": 2
+      },
+      "image_counts_by_species_top": {
+        "Tridax procumbens": 27,
+        "Calotropis gigantea": 22,
+        "Begonia floccifera": 18,
+        "Lantana camara": 16,
+        "Begonia hirtella": 15,
+        "Halcyon smyrnensis": 15,
+        "Mallotus philippensis": 15,
+        "Actitis hypoleucos": 14,
+        "Zosterops palpebrosus": 14,
+        "Ricinus communis": 13,
+        "Jamides celeno": 12,
+        "Oxystelma wallichii": 12,
+        "Cyanthillium cinereum": 11,
+        "Amata cyssea": 10,
+        "Ardeola grayii": 10,
+        "Dicrurus macrocercus": 10,
+        "Ficus racemosa": 10,
+        "Leucas aspera": 10,
+        "Plexippus paykulli": 10,
+        "Solanum torvum": 10,
+        "Blumea virens": 9,
+        "Causonis trifolia": 9,
+        "Clitoria ternatea": 9,
+        "Eclipta prostrata": 9,
+        "Pavo cristatus": 9,
+        "Ardea cinerea": 8,
+        "Chromolaena odorata": 8,
+        "Plocamopherus ceylonicus": 8,
+        "Rhynchosia densiflora": 8,
+        "Urena lobata": 8,
+        "Zizina otis": 8,
+        "Acacia auriculiformis": 7,
+        "Amaurornis phoenicurus": 7,
+        "Argemone mexicana": 7,
+        "Cardiospermum halicacabum": 7,
+        "Egretta garzetta": 7,
+        "Hypolimnas misippus": 7,
+        "Ischnura rubilio": 7,
+        "Leptosia nina": 7,
+        "Maesa indica": 7,
+        "Medicago polymorpha": 7,
+        "Oenanthe fusca": 7,
+        "Pogostemon benghalensis": 7,
+        "Pontederia crassipes": 7,
+        "Threskiornis melanocephalus": 7,
+        "Thunbergia erecta": 7,
+        "Anastomus oscitans": 6,
+        "Ardea alba": 6,
+        "Caesalpinia pulcherrima": 6,
+        "Cipadessa baccifera": 6,
+        "Corvus splendens": 6,
+        "Eudocima phalonia": 6,
+        "Ipomoea carnea": 6,
+        "Lanius schach": 6,
+        "Lepidochelys olivacea": 6,
+        "Mazus pumilus": 6,
+        "Memecylon heyneanum": 6,
+        "Milvus migrans": 6,
+        "Neptis hylas": 6,
+        "Ocyceros birostris": 6,
+        "Parathyma ranga": 6,
+        "Pernis ptilorhynchus": 6,
+        "Pseudibis papillosa": 6,
+        "Solanum sisymbriifolium": 6,
+        "Abutilon indicum": 5,
+        "Acrocephalus stentoreus": 5,
+        "Anas acuta": 5,
+        "Anoplolepis gracilipes": 5,
+        "Boerhavia diffusa": 5,
+        "Borassus flabellifer": 5,
+        "Camellia sinensis": 5,
+        "Centropus sinensis": 5,
+        "Cyornis tickelliae": 5,
+        "Dendrocitta vagabunda": 5,
+        "Duttaphrynus melanostictus": 5,
+        "Euphorbia pulcherrima": 5,
+        "Ficus hispida": 5,
+        "Hemidesmus indicus": 5,
+        "Ipomoea hederifolia": 5,
+        "Lampides boeticus": 5,
+        "Merops orientalis": 5,
+        "Momordica charantia": 5,
+        "Motacilla maderaspatensis": 5,
+        "Mycteria leucocephala": 5,
+        "Nephila pilipes": 5,
+        "Pistia stratiotes": 5,
+        "Plegadis falcinellus": 5,
+        "Plumbago zeylanica": 5,
+        "Polyrhachis exercita": 5,
+        "Prosotas nora": 5,
+        "Solanum laxum": 5,
+        "Solanum virginianum": 5,
+        "Spilopelia chinensis": 5,
+        "Spoladea recurvalis": 5,
+        "Strobilanthes lupulina": 5,
+        "Tetramorium lanuginosum": 5,
+        "Thunbergia coccinea": 5,
+        "Turbinaria mesenterina": 5,
+        "Vachellia farnesiana": 5,
+        "Aegle marmelos": 4,
+        "Ailanthus excelsa": 4,
+        "Ardea purpurea": 4,
+        "Barleria courtallica": 4,
+        "Butea monosperma": 4,
+        "Calotropis procera": 4,
+        "Campanula dimorphantha": 4,
+        "Cocos nucifera": 4,
+        "Coelognathus helena": 4,
+        "Columba livia": 4,
+        "Crassocephalum crepidioides": 4,
+        "Cyrtophora cicatrosa": 4,
+        "Dicliptera paniculata": 4,
+        "Dicrurus paradiseus": 4,
+        "Diplocyclos palmatus": 4,
+        "Eudocima materna": 4,
+        "Euphorbia milii": 4,
+        "Evolvulus alsinoides": 4,
+        "Ficus benghalensis": 4,
+        "Ficus tsjakela": 4,
+        "Foeniculum vulgare": 4,
+        "Fowlea piscator": 4,
+        "Gallinula chloropus": 4,
+        "Gamochaeta pensylvanica": 4,
+        "Glycosmis pentaphylla": 4,
+        "Graphium agamemnon": 4,
+        "Hypolimnas bolina": 4,
+        "Hypothymis azurea": 4,
+        "Ipomoea indica": 4,
+        "Junonia iphita": 4,
+        "Kydia calycina": 4,
+        "Macroptilium lathyroides": 4,
+        "Mimosa pudica": 4,
+        "Monomorium atomum": 4,
+        "Nymphaea rubra": 4,
+        "Oecophylla smaragdina": 4,
+        "Papilio polytes": 4,
+        "Parthenium hysterophorus": 4,
+        "Porpita porpita": 4,
+        "Pseudoconyza viscosa": 4,
+        "Pycnonotus cafer": 4,
+        "Pycnonotus leucotis": 4,
+        "Spathodea campanulata": 4,
+        "Staurogyne zeylanica": 4,
+        "Streptopelia decaocto": 4,
+        "Terpsiphone paradisi": 4,
+        "Tirumala septentrionis": 4,
+        "Turdoides striata": 4,
+        "Upupa epops": 4,
+        "Acalypha hispida": 3,
+        "Acmella uliginosa": 3,
+        "Alternanthera sessilis": 3,
+        "Ariadne merione": 3,
+        "Barleria buxifolia": 3,
+        "Barleria longiflora": 3,
+        "Bixa orellana": 3,
+        "Blumea axillaris": 3,
+        "Caesulia axillaris": 3,
+        "Camponotus compressus": 3,
+        "Ceriagrion cerinorubellum": 3,
+        "Ceryle rudis": 3,
+        "Cheilomenes sexmaculata": 3,
+        "Chrysilla volupe": 3,
+        "Circus aeruginosus": 3,
+        "Colebrookea oppositifolia": 3,
+        "Colotis amata": 3,
+        "Crossandra infundibuliformis": 3,
+        "Crossopriza lyoni": 3,
+        "Cyathocline purpurea": 3,
+        "Danaus chrysippus": 3,
+        "Datura metel": 3,
+        "Echinops echinatus": 3,
+        "Eoanthidium salemense": 3,
+        "Euchrysops cnejus": 3,
+        "Euodice malabarica": 3,
+        "Euthalia aconthea": 3,
+        "Floscopa scandens": 3,
+        "Fulica atra": 3,
+        "Gasteracantha geminata": 3,
+        "Haliaeetus leucogaster": 3,
+        "Indomenella indica": 3,
+        "Ipomoea eriocarpa": 3,
+        "Isocentris filalis": 3,
+        "Kigelia africana": 3,
+        "Lepas anserifera": 3,
+        "Leucaena leucocephala": 3,
+        "Merremia hederacea": 3,
+        "Microcarbo niger": 3,
+        "Mirabilis jalapa": 3,
+        "Monomorium floricola": 3,
+        "Muntingia calabura": 3,
+        "Myrmicaria brunnea": 3,
+        "Netta rufina": 3,
+        "Ophisops leschenaultii": 3,
+        "Orthotomus sutorius": 3,
+        "Ouret lanata": 3,
+        "Panthera pardus": 3,
+        "Passiflora vesicaria": 3,
+        "Persicaria chinensis": 3,
+        "Plumeria pudica": 3,
+        "Prosopis juliflora": 3,
+        "Psittacula krameri": 3,
+        "Pycnonotus jocosus": 3,
+        "Reinwardtia indica": 3,
+        "Rivina humilis": 3,
+        "Solanum mauritianum": 3,
+        "Solanum seaforthianum": 3,
+        "Solenopsis geminata": 3,
+        "Spatula clypeata": 3,
+        "Sphagneticola trilobata": 3,
+        "Strobilanthes lurida": 3,
+        "Tabebuia aurea": 3,
+        "Tectona grandis": 3,
+        "Terminalia anogeissiana": 3,
+        "Thunbergia alata": 3,
+        "Trichodesma indicum": 3,
+        "Tringa glareola": 3,
+        "Vanellus duvaucelii": 3,
+        "Acacia mangium": 2,
+        "Acanthus ilicifolius": 2,
+        "Acraea terpsicore": 2,
+        "Aerva javanica": 2,
+        "Ageratum conyzoides": 2,
+        "Ageratum houstonianum": 2,
+        "Agriocnemis pygmaea": 2,
+        "Albizia lebbeck": 2,
+        "Allamanda cathartica": 2,
+        "Alstroemeria aurea": 2,
+        "Andrographis echioides": 2,
+        "Anser cygnoides": 2,
+        "Aphis nerii": 2,
+        "Apis cerana": 2,
+        "Artocarpus heterophyllus": 2,
+        "Azadirachta indica": 2,
+        "Barleria involucrata": 2,
+        "Basella alba": 2,
+        "Bauhinia purpurea": 2,
+        "Buceros bicornis": 2,
+        "Caryota urens": 2,
+        "Castalius rosimon": 2,
+        "Catharanthus roseus": 2,
+        "Celosia argentea": 2,
+        "Cenchrus setosus": 2,
+        "Ceriagrion coromandelianum": 2,
+        "Chelonodon patoca": 2,
+        "Chroicocephalus brunnicephalus": 2,
+        "Ciconia episcopus": 2,
+        "Clerodendrum infortunatum": 2,
+        "Clerodendrum thomsoniae": 2,
+        "Coccinia grandis": 2,
+        "Cocculus hirsutus": 2
+      },
+      "image_counts_by_species_total_keys": 562,
+      "licence_summary": {
+        "http://creativecommons.org/licenses/by-nc/4.0/legalcode": 1362,
+        "http://creativecommons.org/licenses/by/4.0/legalcode": 204,
+        "http://creativecommons.org/publicdomain/zero/1.0/legalcode": 68
+      },
+      "geographical_coverage": {
+        "global": 953,
+        "india": 953,
+        "western_ghats": 600
+      },
+      "metadata_files_retrieved": [
+        {
+          "path": "C:\\Users\\sarva_gkmekek\\Desktop\\HACKHERE_FILES\\datasets\\raw_metadata\\gbif\\search_western_ghats_animals.json",
+          "size_bytes": 3314934,
+          "url": "https://api.gbif.org/v1/occurrence/search",
+          "cached": true
+        },
+        {
+          "path": "C:\\Users\\sarva_gkmekek\\Desktop\\HACKHERE_FILES\\datasets\\raw_metadata\\gbif\\search_western_ghats_plants.json",
+          "size_bytes": 3279694,
+          "url": "https://api.gbif.org/v1/occurrence/search",
+          "cached": true
+        },
+        {
+          "path": "C:\\Users\\sarva_gkmekek\\Desktop\\HACKHERE_FILES\\datasets\\raw_metadata\\gbif\\search_india_animals.json",
+          "size_bytes": 3358363,
+          "url": "https://api.gbif.org/v1/occurrence/search",
+          "cached": true
+        },
+        {
+          "path": "C:\\Users\\sarva_gkmekek\\Desktop\\HACKHERE_FILES\\datasets\\raw_metadata\\gbif\\search_india_plants.json",
+          "size_bytes": 3264427,
+          "url": "https://api.gbif.org/v1/occurrence/search",
+          "cached": true
+        }
+      ],
+      "metadata_download_bytes": 13217418,
+      "image_retrieval_mechanism": "GBIF Occurrence API returns external publisher URLs in media[].identifier (GBIF does not host image binaries; external link rot possible).",
+      "access_restrictions": "CC0, CC BY, or CC BY-NC per record/publisher. Must cite GBIF download DOI.",
+      "errors_and_limitations": [
+        "Query 'western_ghats_animals' matched 761,116 StillImage occurrence records on GBIF (sampled 300).",
+        "Query 'western_ghats_plants' matched 170,657 StillImage occurrence records on GBIF (sampled 300).",
+        "Query 'india_animals' matched 1,635,866 StillImage occurrence records on GBIF (sampled 300).",
+        "Query 'india_plants' matched 406,688 StillImage occurrence records on GBIF (sampled 300).",
+        "GBIF results represent a bounded metadata sample (up to 300 occurrences per regional query), not exhaustive full-GBIF counts. Image URLs are externally hosted and were not downloaded or probed."
+      ]
+    },
+    {
+      "dataset_name": "PlantNet_300K_v2",
+      "provider": "Pl@ntNet / Zenodo (DOI: 10.5281/zenodo.10419064)",
+      "metadata_source": "https://zenodo.org/api/records/10419064",
+      "discovery_status": "inspected",
+      "total_species_identified": 1000,
+      "total_image_records_identified": 306087,
+      "missing_scientific_name_records": 2954,
+      "species_counts_by_category": {
+        "other_plants": 1000
+      },
+      "image_counts_by_species_top": {
+        "Daucus carota": 9010,
+        "Alliaria petiolata": 8570,
+        "Hypericum perforatum": 7674,
+        "Valeriana rubra": 6669,
+        "Cirsium vulgare": 6472,
+        "Trifolium pratense": 6330,
+        "Calendula officinalis": 6046,
+        "Lamium purpureum": 5628,
+        "Alcea rosea": 5357,
+        "Papaver rhoeas": 5008,
+        "Fragaria vesca": 4828,
+        "Cirsium arvense": 4275,
+        "Anemonoides nemorosa": 4235,
+        "Trifolium repens": 4193,
+        "Tagetes erecta": 4175,
+        "Pyracantha coccinea": 4079,
+        "Lactuca serriola": 3788,
+        "Punica granatum": 3514,
+        "Lapsana communis": 3484,
+        "Lamium galeobdolon": 3424,
+        "Lavandula angustifolia": 3423,
+        "Cymbalaria muralis": 3386,
+        "Pelargonium zonale": 3318,
+        "Sedum album": 3086,
+        "Papaver somniferum": 3060,
+        "Aegopodium podagraria": 2983,
+        "Lupinus polyphyllus": 2804,
+        "Anthurium andraeanum": 2802,
+        "Eriocapitella hupehensis": 2749,
+        "Liriodendron tulipifera": 2626,
+        "Tradescantia pallida": 2523,
+        "Humulus lupulus": 2511,
+        "Tradescantia zebrina": 2469,
+        "Trachelospermum jasminoides": 2442,
+        "Hepatica nobilis": 2439,
+        "Hypericum calycinum": 2429,
+        "Lamium maculatum": 2266,
+        "Angelica sylvestris": 2196,
+        "Pelargonium graveolens": 2172,
+        "Zamioculcas zamiifolia": 2164,
+        "Sedum acre": 2126,
+        "Lamium album": 2088,
+        "Salvia yangii": 1996,
+        "Heptapleurum arboricola": 1974,
+        "Petrosedum sediforme": 1964,
+        "Lavandula stoechas": 1916,
+        "Kniphofia uvaria": 1884,
+        "Ophrys apifera": 1881,
+        "Cucurbita pepo": 1800,
+        "Melilotus albus": 1723,
+        "Hypericum androsaemum": 1699,
+        "Pulsatilla alpina": 1686,
+        "Trifolium incarnatum": 1651,
+        "Petrosedum rupestre": 1629,
+        "Helminthotheca echioides": 1614,
+        "Sedum palmeri": 1595,
+        "Mercurialis annua": 1535,
+        "Smilax aspera": 1476,
+        "Tradescantia virginiana": 1400,
+        "Fittonia albivenis": 1358,
+        "Barbarea vulgaris": 1355,
+        "Tradescantia fluminensis": 1302,
+        "Pancratium maritimum": 1294,
+        "Calendula arvensis": 1291,
+        "Dryopteris filix-mas": 1291,
+        "Acacia dealbata": 1285,
+        "Pelargonium inquinans": 1278,
+        "Epipactis helleborine": 1168,
+        "Nandina domestica": 1155,
+        "Tradescantia spathacea": 1155,
+        "Nymphaea alba": 1131,
+        "Cucurbita maxima": 1113,
+        "Papaver orientale": 1093,
+        "Cirsium palustre": 1045,
+        "Lamium amplexicaule": 1031,
+        "Chaerophyllum temulum": 993,
+        "Melilotus officinalis": 986,
+        "Lophiolepis eriophora": 982,
+        "Heptapleurum actinophyllum": 953,
+        "Althaea officinalis": 932,
+        "Lactuca sativa": 928,
+        "Anthericum liliago": 924,
+        "Daphne mezereum": 916,
+        "Daphne gnidium": 914,
+        "Mercurialis perennis": 910,
+        "Trifolium campestre": 905,
+        "Lavandula dentata": 882,
+        "Cirsium oleraceum": 853,
+        "Anemone coronaria": 846,
+        "Daphne laureola": 827,
+        "Lamium hybridum": 827,
+        "Sedum adolphi": 826,
+        "Trifolium arvense": 812,
+        "Pulsatilla vulgaris": 808,
+        "Trifolium dubium": 778,
+        "Sedum dasyphyllum": 776,
+        "Peperomia obtusifolia": 716,
+        "Lactuca muralis": 715,
+        "Melilotus indicus": 708,
+        "Nephrolepis exaltata": 688,
+        "Phalaris arundinacea": 679,
+        "Lupinus angustifolius": 661,
+        "Lactuca perennis": 641,
+        "Sedum morganianum": 630,
+        "Veronica salicifolia": 628,
+        "Dendrobium nobile": 616,
+        "Thapsia villosa": 607,
+        "Anemonoides ranunculoides": 599,
+        "Lithodora fruticosa": 592,
+        "Anemonoides sylvestris": 591,
+        "Anemonoides blanda": 569,
+        "Lathraea clandestina": 564,
+        "Metasequoia glyptostroboides": 543,
+        "Galega officinalis": 536,
+        "Hippophae rhamnoides": 526,
+        "Lactuca virosa": 523,
+        "Papaver dubium": 514,
+        "Adenostyles alpina": 500,
+        "Nephrolepis cordifolia": 489,
+        "Lavandula latifolia": 475,
+        "Pelargonium ×": 454,
+        "Ophrys scolopax": 451,
+        "Alocasia sanderiana": 447,
+        "Epipactis atrorubens": 444,
+        "Cicerbita alpina": 440,
+        "Sedum ×": 440,
+        "Anemone hortensis": 439,
+        "Maianthemum bifolium": 435,
+        "Neotinea ustulata": 432,
+        "Dryas octopetala": 413,
+        "Trifolium stellatum": 413,
+        "Trifolium angustifolium": 411,
+        "Cucurbita moschata": 407,
+        "Ophrys holosericea": 401,
+        "Oreomecon alpina": 400,
+        "Osmunda regalis": 390,
+        "Cenchrus setaceus": 387,
+        "Potentilla indica": 386,
+        "Butomus umbellatus": 380,
+        "Alocasia macrorrhizos": 374,
+        "Gypsophila vaccaria": 366,
+        "Limbarda crithmoides": 366,
+        "Trifolium alpinum": 364,
+        "Hypericum maculatum": 363,
+        "Calycanthus floridus": 360,
+        "Fragaria ×": 343,
+        "Lathraea squamaria": 341,
+        "Sedum spathulifolium": 335,
+        "Peperomia caperata": 334,
+        "Adenostyles alliariae": 331,
+        "Cirsium acaulon": 327,
+        "Phonus lanatus": 327,
+        "Tradescantia sillamontana": 326,
+        "Acacia retinodes": 325,
+        "Sedum sexangulare": 324,
+        "Barbarea verna": 321,
+        "Fragaria viridis": 319,
+        "Sedum burrito": 319,
+        "Liriope muscari": 315,
+        "Sedum pachyphyllum": 314,
+        "Hypericum hirsutum": 309,
+        "Epipactis palustris": 307,
+        "Trifolium medium": 306,
+        "Casuarina cunninghamiana": 305,
+        "Trifolium rubens": 304,
+        "Hyoscyamus niger": 301,
+        "Acalypha wilkesiana": 299,
+        "Angelica archangelica": 298,
+        "Telekia speciosa": 295,
+        "Althaea cannabina": 294,
+        "Hyoscyamus albus": 293,
+        "Secale cereale": 292,
+        "Roemeria argemone": 291,
+        "Chaerophyllum hirsutum": 290,
+        "Peperomia magnoliifolia": 288,
+        "Cereus jamacaru": 287,
+        "Aphelandra squarrosa": 285,
+        "Pelargonium peltatum": 282,
+        "Gomphocarpus physocarpus": 275,
+        "Phedimus spurius": 275,
+        "Morinda citrifolia": 274,
+        "Cirsium spinosissimum": 273,
+        "Ophrys lutea": 273,
+        "Hirschfeldia incana": 272,
+        "Peperomia serpens": 267,
+        "Freesia refracta": 266,
+        "Ophrys insectifera": 258,
+        "Anemonastrum narcissiflorum": 254,
+        "Hypericum patulum": 252,
+        "Couroupita guianensis": 251,
+        "Maianthemum racemosum": 248,
+        "Asystasia gangetica": 244,
+        "Honckenya peploides": 243,
+        "Trifolium montanum": 235,
+        "Selenicereus anthonyanus": 233,
+        "Trifolium hybridum": 233,
+        "Carthamus tinctorius": 232,
+        "Petrosedum forsterianum": 232,
+        "Maianthemum canadense": 231,
+        "Daphne cneorum": 226,
+        "Cirsium heterophyllum": 225,
+        "Erechtites hieraciifolius": 225,
+        "Peperomia argyraea": 224,
+        "Pulsatilla vernalis": 224,
+        "Cicerbita plumieri": 221,
+        "Meum athamanticum": 214,
+        "Empetrum nigrum": 213,
+        "Stellaria aquatica": 212,
+        "Trifolium resupinatum": 210,
+        "Moehringia ciliata": 205,
+        "Trifolium aureum": 205,
+        "Loropetalum chinense": 201,
+        "Sedum hispanicum": 201,
+        "Acalypha hispida": 191,
+        "Anthericum ramosum": 191,
+        "Tradescantia ohiensis": 185,
+        "Trifolium alpestre": 183,
+        "Neotinea tridentata": 182,
+        "Conoclinium coelestinum": 181,
+        "Mussaenda philippica": 178,
+        "Gynura aurantiaca": 177,
+        "Phedimus aizoon": 177,
+        "Anemonastrum canadense": 175,
+        "Valeriana angustifolia": 175,
+        "Aralia nudicaulis": 173,
+        "Cytinus hypocistis": 171,
+        "Trifolium badium": 169,
+        "Hypericum tetrapterum": 167,
+        "Viscaria vulgaris": 166,
+        "Trifolium fragiferum": 165,
+        "Adonis vernalis": 164,
+        "Pilosocereus pachycladus": 163,
+        "Hyoseris radiata": 161,
+        "Nephrolepis biserrata": 161,
+        "Lithops pseudotruncatella": 160,
+        "Peperomia pellucida": 160,
+        "Breynia disticha": 159,
+        "Falcaria vulgaris": 157,
+        "Atocion rupestre": 156,
+        "Anemonoides apennina": 155,
+        "Scilla peruviana": 154,
+        "Clethra alnifolia": 151,
+        "Holodiscus discolor": 150,
+        "Mertensia virginica": 147,
+        "Narthecium ossifragum": 147,
+        "Sedum anglicum": 147,
+        "Smilax rotundifolia": 146,
+        "Acalypha virginica": 145,
+        "Mussaenda erythrophylla": 144,
+        "Sedum clavatum": 144
+      },
+      "image_counts_by_species_total_keys": 990,
+      "licence_summary": {
+        "cc-by-sa": 305614,
+        "cc-by-nc": 376,
+        "cc-by-nc-sa": 97
+      },
+      "geographical_coverage": {
+        "unknown": 306087
+      },
+      "metadata_files_retrieved": [
+        {
+          "path": "C:\\Users\\sarva_gkmekek\\Desktop\\HACKHERE_FILES\\datasets\\raw_metadata\\plantnet\\zenodo_record_10419064.json",
+          "size_bytes": 11848,
+          "url": "https://zenodo.org/api/records/10419064",
+          "cached": true
+        },
+        {
+          "path": "C:\\Users\\sarva_gkmekek\\Desktop\\HACKHERE_FILES\\datasets\\raw_metadata\\plantnet\\species_metadata.csv",
+          "size_bytes": 106651,
+          "url": "https://zenodo.org/api/records/10419064/files/species_metadata.csv/content",
+          "cached": true
+        },
+        {
+          "path": "C:\\Users\\sarva_gkmekek\\Desktop\\HACKHERE_FILES\\datasets\\raw_metadata\\plantnet\\plantnet300K_metadata.csv",
+          "size_bytes": 27738434,
+          "url": "https://zenodo.org/api/records/10419064/files/plantnet300K_metadata.csv/content",
+          "cached": true
+        }
+      ],
+      "metadata_download_bytes": 27856933,
+      "image_retrieval_mechanism": "Zenodo archive download (per-species selective extraction after full archive fetch; no direct per-image URLs in CSV)",
+      "access_restrictions": "Per-image licences (cc-by-sa, cc-by-nc, cc-by-nc-sa); group splits by PN_observation_id.",
+      "errors_and_limitations": [
+        "Image archive(s) detected on Zenodo (NOT downloaded): {'images.zip': 41819638938}",
+        "species_metadata.csv does not provide botanical growth form (tree/shrub/herb/flower), so species default to 'other_plants' until curated.",
+        "plantnet300K_metadata.csv does not include GPS coordinates; geographical coverage is marked 'unknown'."
+      ]
+    },
+    {
+      "dataset_name": "Caltech_Camera_Traps",
+      "provider": "LILA BC / Caltech",
+      "metadata_source": "https://lilawildlife.blob.core.windows.net/lila-wildlife/caltechcameratraps/labels/caltech_camera_traps.json.zip",
+      "discovery_status": "inspected",
+      "total_species_identified": 22,
+      "total_image_records_identified": 243100,
+      "missing_scientific_name_records": 243100,
+      "species_counts_by_category": {
+        "mammals_and_other_labels": 22
+      },
+      "image_counts_by_species_top": {
+        "empty": 125745,
+        "opossum": 16634,
+        "coyote": 16348,
+        "rabbit": 12374,
+        "deer": 12191,
+        "raccoon": 10981,
+        "bird": 9522,
+        "bobcat": 7923,
+        "cat": 5167,
+        "car": 4717,
+        "squirrel": 4433,
+        "rodent": 4271,
+        "dog": 4195,
+        "cow": 3626,
+        "fox": 2574,
+        "skunk": 1892,
+        "lizard": 309,
+        "mountain_lion": 145,
+        "badger": 42,
+        "insect": 6,
+        "bat": 3,
+        "pig": 2
+      },
+      "image_counts_by_species_total_keys": 22,
+      "licence_summary": {
+        "CDLA-Permissive-1.0": 243100
+      },
+      "geographical_coverage": {
+        "global": 243100
+      },
+      "metadata_files_retrieved": [
+        {
+          "path": "C:\\Users\\sarva_gkmekek\\Desktop\\HACKHERE_FILES\\datasets\\raw_metadata\\caltech_camera_traps\\caltech_camera_traps.json.zip",
+          "size_bytes": 9013179,
+          "url": "https://lilawildlife.blob.core.windows.net/lila-wildlife/caltechcameratraps/labels/caltech_camera_traps.json.zip",
+          "cached": true
+        }
+      ],
+      "metadata_download_bytes": 9013179,
+      "image_retrieval_mechanism": "Public cloud object storage (LILA BC Azure/GCP/AWS); relative file_name in JSON maps to bucket path",
+      "access_restrictions": "CDLA-Permissive-1.0. Mandatory grouped splitting by camera location and seq_id.",
+      "errors_and_limitations": [
+        "Labels use common/category names (including 'empty', 'car', etc.) rather than scientific binomials; 243100/243100 records include location/seq_id grouping metadata. Dataset covers Southwestern US, not India/Western Ghats."
+      ]
+    },
+    {
+      "dataset_name": "iNaturalist_2021",
+      "provider": "iNaturalist / Visipedia (FGVC8 2021)",
+      "metadata_source": "https://ml-inat-competition-datasets.s3.amazonaws.com/2021/val.json.tar.gz",
+      "discovery_status": "inspected",
+      "total_species_identified": 9658,
+      "total_image_records_identified": 100000,
+      "missing_scientific_name_records": 3420,
+      "species_counts_by_category": {
+        "other_plants": 42700,
+        "insects": 25260,
+        "birds": 14860,
+        "other_animals": 3720,
+        "reptiles": 3130,
+        "aquatic": 2750,
+        "mammals": 2460,
+        "amphibians": 1700
+      },
+      "image_counts_by_species_top": {
+        "Abaeis nicippe": 10,
+        "Abies alba": 10,
+        "Abies balsamea": 10,
+        "Abies concolor": 10,
+        "Abies grandis": 10,
+        "Abies lasiocarpa": 10,
+        "Abies sibirica": 10,
+        "Abisara echerius": 10,
+        "Abracris flavolineata": 10,
+        "Abraxas sylvata": 10,
+        "Abronia latifolia": 10,
+        "Abronia maritima": 10,
+        "Abronia umbellata": 10,
+        "Abronia villosa": 10,
+        "Abrus precatorius": 10,
+        "Abudefduf saxatilis": 10,
+        "Abudefduf sexfasciatus": 10,
+        "Abudefduf troschelii": 10,
+        "Abudefduf vaigiensis": 10,
+        "Abutilon fruticosum": 10,
+        "Abutilon theophrasti": 10,
+        "Acacia confusa": 10,
+        "Acacia cyclops": 10,
+        "Acacia dealbata": 10,
+        "Acacia longifolia": 10,
+        "Acacia mearnsii": 10,
+        "Acacia melanoxylon": 10,
+        "Acacia myrtifolia": 10,
+        "Acacia paradoxa": 10,
+        "Acacia pycnantha": 10,
+        "Acacia saligna": 10,
+        "Acaena anserinifolia": 10,
+        "Acaena novae-zelandiae": 10,
+        "Acalymma vittatum": 10,
+        "Acalypha ostryifolia": 10,
+        "Acalypha rhomboidea": 10,
+        "Acanalonia bivittata": 10,
+        "Acanalonia conica": 10,
+        "Acanthacris ruficornis": 10,
+        "Acanthis cabaret": 10,
+        "Acanthis flammea": 10,
+        "Acanthis hornemanni": 10,
+        "Acanthisitta chloris": 10,
+        "Acanthiza chrysorrhoa": 10,
+        "Acanthiza pusilla": 10,
+        "Acanthocephala alata": 10,
+        "Acanthocephala declivis": 10,
+        "Acanthocephala femorata": 10,
+        "Acanthocephala terminalis": 10,
+        "Acanthocercus atricollis": 10,
+        "Acanthocereus tetragonus": 10,
+        "Acanthodoris lutea": 10,
+        "Acanthodoris rhodoceras": 10,
+        "Acanthopagrus australis": 10,
+        "Acanthopleura granulata": 10,
+        "Acanthorhynchus tenuirostris": 10,
+        "Acanthosoma haemorrhoidale": 10,
+        "Acanthurus coeruleus": 10,
+        "Acanthurus nigrofuscus": 10,
+        "Acanthurus olivaceus": 10,
+        "Acanthurus triostegus": 10,
+        "Acanthus mollis": 10,
+        "Accipiter badius": 10,
+        "Accipiter cooperii": 10,
+        "Accipiter gentilis": 10,
+        "Accipiter nisus": 10,
+        "Accipiter striatus": 10,
+        "Accipiter trivirgatus": 10,
+        "Acer campestre": 10,
+        "Acer circinatum": 10,
+        "Acer floridanum": 10,
+        "Acer ginnala": 10,
+        "Acer glabrum": 10,
+        "Acer grandidentatum": 10,
+        "Acer macrophyllum": 10,
+        "Acer negundo": 10,
+        "Acer nigrum": 10,
+        "Acer palmatum": 10,
+        "Acer pensylvanicum": 10,
+        "Acer platanoides": 10,
+        "Acer pseudoplatanus": 10,
+        "Acer rubrum": 10,
+        "Acer saccharinum": 10,
+        "Acer saccharum": 10,
+        "Acer spicatum": 10,
+        "Acer tataricum": 10,
+        "Aceria parulmi": 10,
+        "Achaea janata": 10,
+        "Achalarus lyciades": 10,
+        "Acharia stimulea": 10,
+        "Achatia distincta": 10,
+        "Acherontia atropos": 10,
+        "Achillea millefolium": 10,
+        "Achillea ptarmica": 10,
+        "Achlyodes pallida": 10,
+        "Achlys triphylla": 10,
+        "Achnatherum hymenoides": 10,
+        "Achnatherum miliaceum": 10,
+        "Achoerodus viridis": 10,
+        "Achyra affinitalis": 10,
+        "Achyra rantalis": 10,
+        "Achyrachaena mollis": 10,
+        "Achyranthes aspera": 10,
+        "Achyronychia cooperi": 10,
+        "Acianthus caudatus": 10,
+        "Acianthus sinclairii": 10,
+        "Acinonyx jubatus": 10,
+        "Acisoma panorpoides": 10,
+        "Acleris forsskaleana": 10,
+        "Acmella repens": 10,
+        "Acmispon americanus": 10,
+        "Acmispon argophyllus": 10,
+        "Acmispon glaber": 10,
+        "Acmispon rigidus": 10,
+        "Acmispon strigosus": 10,
+        "Aconitum columbianum": 10,
+        "Aconitum delphiniifolium": 10,
+        "Aconitum lycoctonum": 10,
+        "Aconitum napellus": 10,
+        "Aconitum septentrionale": 10,
+        "Acontia lucida": 10,
+        "Acontia trabealis": 10,
+        "Acorus calamus": 10,
+        "Acourtia microcephala": 10,
+        "Acraea horta": 10,
+        "Acraea issoria": 10,
+        "Acraea serena": 10,
+        "Acraea terpsicore": 10,
+        "Acrida cinerea": 10,
+        "Acrida conica": 10,
+        "Acrida ungarica": 10,
+        "Acridotheres cristatellus": 10,
+        "Acridotheres javanicus": 10,
+        "Acridotheres tristis": 10,
+        "Acris blanchardi": 10,
+        "Acris crepitans": 10,
+        "Acris gryllus": 10,
+        "Acrocephalus arundinaceus": 10,
+        "Acrocephalus australis": 10,
+        "Acrocephalus dumetorum": 10,
+        "Acrocephalus schoenobaenus": 10,
+        "Acrocephalus scirpaceus": 10,
+        "Acrolophus arcanella": 10,
+        "Acrolophus popeanella": 10,
+        "Acrolophus texanella": 10,
+        "Acronicta aceris": 10,
+        "Acronicta americana": 10,
+        "Acronicta fallax": 10,
+        "Acronicta impleta": 10,
+        "Acronicta innotata": 10,
+        "Acronicta insita": 10,
+        "Acronicta insularis": 10,
+        "Acronicta oblinita": 10,
+        "Acronicta rubricoma": 10,
+        "Acronicta rumicis": 10,
+        "Acronicta superans": 10,
+        "Acronicta vinnula": 10,
+        "Acrostichum danaeifolium": 10,
+        "Actaea pachypoda": 10,
+        "Actaea racemosa": 10,
+        "Actaea rubra": 10,
+        "Actaea spicata": 10,
+        "Actias luna": 10,
+        "Actinemys marmorata": 10,
+        "Actinia equina": 10,
+        "Actinia tenebrosa": 10,
+        "Actitis hypoleucos": 10,
+        "Actitis macularius": 10,
+        "Actophilornis africanus": 10,
+        "Aculepeira ceropegia": 10,
+        "Aculops rhois": 10,
+        "Aculus tetanothrix": 10,
+        "Acytolepis puspa": 10,
+        "Adalia bipunctata": 10,
+        "Adalia decempunctata": 10,
+        "Adansonia digitata": 10,
+        "Adela reaumurella": 10,
+        "Adelges tsugae": 10,
+        "Adelinia grande": 10,
+        "Adelpha californica": 10,
+        "Adelpha eulalia": 10,
+        "Adelpha fessonia": 10,
+        "Adelpha iphicleola": 10,
+        "Adelphocoris lineolatus": 10,
+        "Adenocaulon bicolor": 10,
+        "Adenophyllum porophylloides": 10,
+        "Adenostoma fasciculatum": 10,
+        "Adenostoma sparsifolium": 10,
+        "Adiantum aleuticum": 10,
+        "Adiantum capillus-veneris": 10,
+        "Adiantum cunninghamii": 10,
+        "Adiantum hispidulum": 10,
+        "Adiantum jordanii": 10,
+        "Adiantum pedatum": 10,
+        "Adonis vernalis": 10,
+        "Adoxa moschatellina": 10,
+        "Adversaeschna brevistyla": 10,
+        "Aechmophorus clarkii": 10,
+        "Aechmophorus occidentalis": 10,
+        "Aedes aegypti": 10,
+        "Aedes albopictus": 10,
+        "Aedes vexans": 10,
+        "Aegithalos caudatus": 10,
+        "Aegithina tiphia": 10,
+        "Aegolius acadicus": 10,
+        "Aegonychon purpurocaeruleum": 10,
+        "Aegopodium podagraria": 10,
+        "Aegypius monachus": 10,
+        "Aelia acuminata": 10,
+        "Aenetus virescens": 10,
+        "Aeolidia loui": 10,
+        "Aepyceros melampus": 10,
+        "Aeronautes saxatalis": 10,
+        "Aesculus californica": 10,
+        "Aesculus glabra": 10,
+        "Aesculus hippocastanum": 10,
+        "Aesculus pavia": 10,
+        "Aeshna canadensis": 10,
+        "Aeshna constricta": 10,
+        "Aeshna cyanea": 10,
+        "Aeshna eremita": 10,
+        "Aeshna grandis": 10,
+        "Aeshna interrupta": 10,
+        "Aeshna juncea": 10,
+        "Aeshna mixta": 10,
+        "Aeshna palmata": 10,
+        "Aeshna tuberculifera": 10,
+        "Aeshna umbrosa": 10,
+        "Aeshna verticalis": 10,
+        "Aethopyga siparaja": 10,
+        "Aetobatus narinari": 10,
+        "Afrogecko porphyreus": 10,
+        "Agalenatea redii": 10,
+        "Agalinis heterophylla": 10,
+        "Agalinis purpurea": 10,
+        "Agalinis tenuifolia": 10,
+        "Agalychnis callidryas": 10,
+        "Agalychnis dacnicolor": 10,
+        "Agama atra": 10,
+        "Agama picticauda": 10,
+        "Agapanthia villosoviridescens": 10,
+        "Agapanthus praecox": 10,
+        "Agapornis roseicollis": 10,
+        "Agapostemon splendens": 10,
+        "Agapostemon virescens": 10,
+        "Agastache foeniculum": 10,
+        "Agastache urticifolia": 10,
+        "Agathis australis": 10,
+        "Agave americana": 10,
+        "Agave deserti": 10
+      },
+      "image_counts_by_species_total_keys": 9658,
+      "licence_summary": {
+        "http://creativecommons.org/licenses/by-nc/4.0/": 89150,
+        "http://creativecommons.org/licenses/by/4.0/": 5227,
+        "http://creativecommons.org/publicdomain/zero/1.0/": 1866,
+        "http://creativecommons.org/licenses/by-nc-nd/4.0/": 1591,
+        "http://creativecommons.org/licenses/by-nc-sa/4.0/": 1365,
+        "http://creativecommons.org/licenses/by-sa/4.0/": 700,
+        "http://creativecommons.org/licenses/by-nd/4.0/": 101
+      },
+      "geographical_coverage": {
+        "global": 99677,
+        "western_ghats": 532,
+        "india": 532,
+        "unknown": 323
+      },
+      "metadata_files_retrieved": [
+        {
+          "path": "C:\\Users\\sarva_gkmekek\\Desktop\\HACKHERE_FILES\\datasets\\raw_metadata\\inat2021\\val.json.tar.gz",
+          "size_bytes": 9797665,
+          "url": "https://ml-inat-competition-datasets.s3.amazonaws.com/2021/val.json.tar.gz",
+          "cached": true
+        }
+      ],
+      "metadata_download_bytes": 9797665,
+      "image_retrieval_mechanism": "AWS S3 Requester Pays archives (ml-inat-competition-datasets); raw public metadata/images with per-image CC licences exist on s3://inaturalist-open-data",
+      "access_restrictions": "Competition S3 bucket is Requester Pays / large archives (~2.7M train, ~500k mini). Mixed per-image Creative Commons licences.",
+      "errors_and_limitations": [
+        "val.json contains 341 Fungi species (3,410 images) outside HACKHERE's Animal/Plant scope, plus 1 non-matching taxon; these are flagged and excluded from valid Animal/Plant species counts."
+      ]
+    },
+    {
+      "dataset_name": "CUB_200_2011",
+      "provider": "Caltech Vision Lab / CaltechDATA",
+      "metadata_source": "https://data.caltech.edu/api/records/65de6-vp158",
+      "discovery_status": "partial",
+      "total_species_identified": 200,
+      "total_image_records_identified": 11788,
+      "missing_scientific_name_records": 11788,
+      "species_counts_by_category": {
+        "birds": 200
+      },
+      "image_counts_by_species_top": {},
+      "image_counts_by_species_total_keys": 0,
+      "licence_summary": {
+        "non_commercial_research_education_only": 11788
+      },
+      "geographical_coverage": {
+        "unknown": 11788
+      },
+      "metadata_files_retrieved": [
+        {
+          "path": "C:\\Users\\sarva_gkmekek\\Desktop\\HACKHERE_FILES\\datasets\\raw_metadata\\cub200\\caltechdata_record.json",
+          "size_bytes": 8098,
+          "url": "https://data.caltech.edu/api/records/65de6-vp158",
+          "cached": true
+        }
+      ],
+      "metadata_download_bytes": 8098,
+      "image_retrieval_mechanism": "Single archive download (~1.1 GB TGZ) from CaltechDATA; no per-image public URLs",
+      "access_restrictions": "Restricted to non-commercial research and educational use only. Caltech warns of overlap with ImageNet/Flickr.",
+      "errors_and_limitations": [
+        "CaltechDATA hosts archive file(s) only (NOT downloaded): {'CUB_200_2011.tgz': 1150585339}. Per-species counts require extracting the archive; CUB-200-2011 metadata uses common names only and requires audited mapping to scientific names."
+      ]
+    },
+    {
+      "dataset_name": "IP102",
+      "provider": "Wu et al. / GitHub (xpwu95/IP102)",
+      "metadata_source": "https://api.github.com/repos/xpwu95/IP102/contents",
+      "discovery_status": "partial",
+      "total_species_identified": 102,
+      "total_image_records_identified": 0,
+      "missing_scientific_name_records": 102,
+      "species_counts_by_category": {
+        "insects": 102
+      },
+      "image_counts_by_species_top": {},
+      "image_counts_by_species_total_keys": 0,
+      "licence_summary": {},
+      "geographical_coverage": {},
+      "metadata_files_retrieved": [
+        {
+          "path": "C:\\Users\\sarva_gkmekek\\Desktop\\HACKHERE_FILES\\datasets\\raw_metadata\\ip102\\github_root.json",
+          "size_bytes": 2445,
+          "url": "https://api.github.com/repos/xpwu95/IP102/contents",
+          "cached": true
+        },
+        {
+          "path": "C:\\Users\\sarva_gkmekek\\Desktop\\HACKHERE_FILES\\datasets\\raw_metadata\\ip102\\classes.txt",
+          "size_bytes": 2816,
+          "url": "https://raw.githubusercontent.com/xpwu95/IP102/master/classes.txt",
+          "cached": true
+        }
+      ],
+      "metadata_download_bytes": 5261,
+      "image_retrieval_mechanism": "Manual download from external archive links in repository README (no direct per-image URLs)",
+      "access_restrictions": "Academic research dataset; verify external mirror terms and original image copyrights.",
+      "errors_and_limitations": [
+        "classes.txt retrieved; per-species image counts require manually downloaded IP102 archive/split files."
+      ]
+    },
+    {
+      "dataset_name": "PlantVillage",
+      "provider": "Mohanty et al. / GitHub (spMohanty/PlantVillage-Dataset)",
+      "metadata_source": "https://api.github.com/repos/spMohanty/PlantVillage-Dataset/contents/raw/color",
+      "discovery_status": "partial",
+      "total_species_identified": 38,
+      "total_image_records_identified": 0,
+      "missing_scientific_name_records": 38,
+      "species_counts_by_category": {
+        "other_plants": 38
+      },
+      "image_counts_by_species_top": {},
+      "image_counts_by_species_total_keys": 0,
+      "licence_summary": {},
+      "geographical_coverage": {},
+      "metadata_files_retrieved": [
+        {
+          "path": "C:\\Users\\sarva_gkmekek\\Desktop\\HACKHERE_FILES\\datasets\\raw_metadata\\plantvillage\\github_raw_color.json",
+          "size_bytes": 38147,
+          "url": "https://api.github.com/repos/spMohanty/PlantVillage-Dataset/contents/raw/color",
+          "cached": true
+        }
+      ],
+      "metadata_download_bytes": 38147,
+      "image_retrieval_mechanism": "Git repository / Hugging Face / Mendeley Data mirrors (lab-captured leaf images)",
+      "access_restrictions": "Typically CC0 or CC BY-SA depending on mirror; strong lab-leaf domain gap vs field photos.",
+      "errors_and_limitations": [
+        "Retrieved official class-condition folder names only (zero images downloaded). Per-class counts require local repo/mirror metadata; folder names include disease labels and common crop names."
+      ]
+    },
+    {
+      "dataset_name": "FishNet",
+      "provider": "The Nature Conservancy / Fishnet.AI",
+      "metadata_source": "https://www.fishnet.ai/download",
+      "discovery_status": "partial",
+      "total_species_identified": 0,
+      "total_image_records_identified": 0,
+      "missing_scientific_name_records": 0,
+      "species_counts_by_category": {},
+      "image_counts_by_species_top": {},
+      "image_counts_by_species_total_keys": 0,
+      "licence_summary": {},
+      "geographical_coverage": {},
+      "metadata_files_retrieved": [
+        {
+          "path": "C:\\Users\\sarva_gkmekek\\Desktop\\HACKHERE_FILES\\datasets\\raw_metadata\\fishnet\\head_check.json",
+          "size_bytes": 69,
+          "url": "https://www.fishnet.ai/download",
+          "cached": true
+        }
+      ],
+      "metadata_download_bytes": 0,
+      "image_retrieval_mechanism": "Direct archive download from FishNet portal (no public unauthenticated REST species API verified)",
+      "access_restrictions": "CC BY-SA 4.0 (attribution + share-alike). Confirm variant (fisheries monitoring vs ICCV 2023 taxonomy).",
+      "errors_and_limitations": [
+        "HEAD https://www.fishnet.ai/download returned HTTP 200 (cached check). No public JSON species-count API verified; manual metadata inspection or variant selection required before download."
+      ]
+    }
+  ]
+}

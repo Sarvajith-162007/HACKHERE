@@ -1,0 +1,18 @@
+dataset_id,file_name,url,error_type,error_detail,retryable
+DS_DRYAD_WG_REPTILES,sample.data.csv,https://datadryad.org/api/v2/files/437315/download,HTTPError,HTTPError:401 Client Error: Unauthorized for url: https://datadryad.org/api/v2/files/437315/download,check
+DS_DRYAD_WG_REPTILES,sites.csv,https://datadryad.org/api/v2/files/437316/download,HTTPError,HTTPError:401 Client Error: Unauthorized for url: https://datadryad.org/api/v2/files/437316/download,check
+DS_DRYAD_WG_REPTILES,sp.data.csv,https://datadryad.org/api/v2/files/437317/download,HTTPError,HTTPError:401 Client Error: Unauthorized for url: https://datadryad.org/api/v2/files/437317/download,check
+DS_DRYAD_WG_REPTILES,Jins_et_al_Script.R,https://datadryad.org/api/v2/files/437318/download,HTTPError,HTTPError:401 Client Error: Unauthorized for url: https://datadryad.org/api/v2/files/437318/download,check
+DS_DRYAD_WG_FROGS,README.md,https://datadryad.org/api/v2/files/2853378/download,HTTPError,HTTPError:401 Client Error: Unauthorized for url: https://datadryad.org/api/v2/files/2853378/download,check
+DS_DRYAD_WG_FROGS,WG_frog_trees.zip,https://datadryad.org/api/v2/files/2853372/download,HTTPError,HTTPError:401 Client Error: Unauthorized for url: https://datadryad.org/api/v2/files/2853372/download,check
+DS_DRYAD_WG_FROGS,Data_and__Rscript.zip,https://datadryad.org/api/v2/files/2853374/download,HTTPError,HTTPError:401 Client Error: Unauthorized for url: https://datadryad.org/api/v2/files/2853374/download,check
+DS_DRYAD_WG_HORNBILLS,README_for_WG_birdsurveydata.txt,https://datadryad.org/api/v2/files/65272/download,HTTPError,HTTPError:401 Client Error: Unauthorized for url: https://datadryad.org/api/v2/files/65272/download,check
+DS_DRYAD_WG_HORNBILLS,WG_birdsurveydata.zip,https://datadryad.org/api/v2/files/65271/download,HTTPError,HTTPError:401 Client Error: Unauthorized for url: https://datadryad.org/api/v2/files/65271/download,check
+DS_DRYAD_WG_FLOWERING,README.md,https://datadryad.org/api/v2/files/4671148/download,HTTPError,HTTPError:401 Client Error: Unauthorized for url: https://datadryad.org/api/v2/files/4671148/download,check
+DS_DRYAD_WG_FLOWERING,Dataset_phenology.xlsx,https://datadryad.org/api/v2/files/4671102/download,HTTPError,HTTPError:401 Client Error: Unauthorized for url: https://datadryad.org/api/v2/files/4671102/download,check
+DS_DRYAD_WG_FLOWERING,Dataset_Network_matrices.xlsx,https://datadryad.org/api/v2/files/4671128/download,HTTPError,HTTPError:401 Client Error: Unauthorized for url: https://datadryad.org/api/v2/files/4671128/download,check
+DS_DRYAD_WG_FLOWERING,key_abbreviated_species_IDs.csv,https://datadryad.org/api/v2/files/4671112/download,HTTPError,HTTPError:401 Client Error: Unauthorized for url: https://datadryad.org/api/v2/files/4671112/download,check
+DS_DRYAD_TIGERS_INDIA_CT,ReadMeTigers.txt,https://datadryad.org/api/v2/files/1103797/download,HTTPError,HTTPError:401 Client Error: Unauthorized for url: https://datadryad.org/api/v2/files/1103797/download,check
+DS_DRYAD_TIGERS_INDIA_CT,EECam_act.csv,https://datadryad.org/api/v2/files/1103796/download,HTTPError,HTTPError:401 Client Error: Unauthorized for url: https://datadryad.org/api/v2/files/1103796/download,check
+DS_DRYAD_TIGERS_INDIA_CT,EERecords.csv,https://datadryad.org/api/v2/files/1103794/download,HTTPError,HTTPError:401 Client Error: Unauthorized for url: https://datadryad.org/api/v2/files/1103794/download,check
+DS_DRYAD_TIGERS_INDIA_CT,EEtraplocs.csv,https://datadryad.org/api/v2/files/1103795/download,HTTPError,HTTPError:401 Client Error: Unauthorized for url: https://datadryad.org/api/v2/files/1103795/download,check

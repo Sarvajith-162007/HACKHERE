@@ -1,0 +1,15 @@
+dataset_id,repository,image_count,image_format,binaries_present,sample_file_bytes,estimated_total_mb,auth_required,metadata_match,status
+CT5G_HF_WILDINTEL_CAMTRAPDP,Hugging Face,999,JPEG,yes_verified_http_200_jpeg,841069,~500–850 MB (999 JPEGs; verify per-file before selective pull),no,yes_camtrap_dp_datapackage_json_and_3_csvs,approved_candidate_selective
+CT5G_HF_WILDINTEL_IBERIAN_REV0001,Hugging Face,19616,JPEG,yes_verified_http_200_jpeg,446590,"~8,500 MB (~8.3 GB full; selective subset recommended)",no,yes_camtrap_dp_csvs_and_json,approved_candidate_selective
+CT5G_HF_WILDINTEL_ICTPR1D1,Hugging Face,999,JPEG,yes_verified_http_200_jpeg,841069,~500–850 MB,no,yes_camtrap_dp_csvs,duplicate_overlap_skip
+CT5G_HF_WILDINTEL_DONA24,Hugging Face,9742,JPEG,yes_verified_http_200_jpeg,446590,"~4,200 MB (~4.1 GB full)",no,yes_camtrap_dp_1_csv_1_json,duplicate_overlap_skip
+CT5G_HF_IMAGEOMICS_THEWILDS,Hugging Face,15081,"JPG (skip 4,917 .mp4 + 15 .avi videos!)",yes_verified_http_200_jpeg,1022014,"~15,000 MB (~14.7 GB images only; selective subset possible)",no,partial_2_csv_logs_6_txt_no_camtrap_dp_labels_verified_yet,approved_candidate_selective_verify_labels
+CT5G_ZENODO_BORNEO_6627707,Zenodo,hundreds of thousands (256x256 downsized; verify xlsx),ZIP (DN_256x256_image_files.zip) + XLSX,yes_zip_archive_4060_71mb,,"4129.58 MB (ZIP 4,060.71 MB + XLSX 68.86 MB)",no,yes_CT_image_data_info2_xlsx,approved_candidate_large_archive_requires_budget
+CT5G_FIGSHARE_TRAIT_32737458,Figshare (Monash Bridges),tracks.zip (verify image count inside),ZIP + CSV,yes_zip_27_41mb,,27.41 MB,no,yes_track_classification_csv_sha256sums,approved_candidate_small_under_50mb
+CT5G_GBIF_MICA_INBO,GBIF / Agouti,116529,JPG (Agouti external host),blocked_ssl_cert_error_on_agouti,,external URLs,no_but_ssl_verify_failed,yes_gbif_occurrence_media,blocked_ssl_verification_do_not_bypass
+CT5G_GBIF_PENEDA_GERES,GBIF / Agouti,20240,JPG (Agouti external host),blocked_ssl_cert_error_on_agouti,,external URLs,no_but_ssl_verify_failed,yes_gbif_occurrence_media,blocked_ssl_verification_do_not_bypass
+CT5G_HF_WILDINTEL_DONADATASET,Hugging Face,33914,JPG + YOLO TXT,yes_rejected_nc,,multi-GB,no,yes,rejected_non_commercial
+CT5G_HF_WILDINTEL_IBERIAN_R1,Hugging Face,unverified_rejected_nc,JPG,rejected_nc,,N/A,no,N/A,rejected_non_commercial
+CT5G_HF_IMAGEOMICS_PUUM,Hugging Face,unverified_rejected_nc,JPG,rejected_nc,,N/A,no,N/A,rejected_non_commercial
+CT5G_HF_LILA_CDLA_MIRRORS,Hugging Face,varies,JPG,held_cdla,,multi-GB,no,yes,held_cdla_permissive
+CT5G_MENDELEY_KENYA_6MHRHN7RXC,Mendeley Data,unverified_api_401,unknown,blocked_api_http_401,,unknown,api_401_unauthorized,unverified,blocked_requires_auth_or_manual_check

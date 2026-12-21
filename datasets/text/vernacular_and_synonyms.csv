@@ -1,0 +1,525 @@
+species_id,scientific_name,dataset_source,entry_type,value,language,licence_normalized,attribution,source_url
+pavo_cristatus,Pavo cristatus,GBIF_Backbone,vernacular_name,Asiatic peafowl,eng,CC-BY,Catalogue of Life,https://www.gbif.org/species/9451184
+pavo_cristatus,Pavo cristatus,GBIF_Backbone,vernacular_name,Blue Peafowl,eng,CC-BY,Catalogue of Life,https://www.gbif.org/species/9451184
+pavo_cristatus,Pavo cristatus,GBIF_Backbone,vernacular_name,Common Peafowl,eng,CC-BY,Martha's Vineyard species checklist,https://www.gbif.org/species/9451184
+pavo_cristatus,Pavo cristatus,GBIF_Backbone,vernacular_name,Indian Peacock,eng,CC-BY,Catalogue of Life,https://www.gbif.org/species/9451184
+pavo_cristatus,Pavo cristatus,GBIF_Backbone,vernacular_name,Indian Peafowl,eng,CC-BY,Martha's Vineyard species checklist,https://www.gbif.org/species/9451184
+pavo_cristatus,Pavo cristatus,GBIF_Backbone,vernacular_name,Pahon,,CC-BY,Catalogue of Life,https://www.gbif.org/species/9451184
+pavo_cristatus,Pavo cristatus,GBIF_Backbone,vernacular_name,Pavon blu,,CC-BY,Catalogue of Life,https://www.gbif.org/species/9451184
+pavo_cristatus,Pavo cristatus,GBIF_Backbone,vernacular_name,Pea Fowl,eng,CC-BY,Catalogue of Life,https://www.gbif.org/species/9451184
+pavo_cristatus,Pavo cristatus,GBIF_Backbone,vernacular_name,Peacock,eng,CC-BY,Catalogue of Life,https://www.gbif.org/species/9451184
+pavo_cristatus,Pavo cristatus,GBIF_Backbone,vernacular_name,Peahen,eng,CC-BY,Catalogue of Life,https://www.gbif.org/species/9451184
+pavo_cristatus,Pavo cristatus,GBIF_Backbone,vernacular_name,Påfugl,,CC-BY,Catalogue of Life,https://www.gbif.org/species/9451184
+pavo_cristatus,Pavo cristatus,GBIF_Backbone,vernacular_name,pavón,,CC-BY,Catalogue of Life,https://www.gbif.org/species/9451184
+pavo_cristatus,Pavo cristatus,GBIF_Backbone,vernacular_name,Дыщэджэд,,CC-BY,Catalogue of Life,https://www.gbif.org/species/9451184
+halcyon_smyrnensis,Halcyon smyrnensis,GBIF_Backbone,vernacular_name,Common Kingfisher,eng,CC-BY,Catalogue of Life,https://www.gbif.org/species/5228328
+halcyon_smyrnensis,Halcyon smyrnensis,GBIF_Backbone,vernacular_name,Smyrna Kingfisher,eng,CC-BY,Catalogue of Life,https://www.gbif.org/species/5228328
+halcyon_smyrnensis,Halcyon smyrnensis,GBIF_Backbone,vernacular_name,Smyrnaisfugl,,CC-BY,Catalogue of Life,https://www.gbif.org/species/5228328
+halcyon_smyrnensis,Halcyon smyrnensis,GBIF_Backbone,vernacular_name,WTKI,eng,CC-BY,Catalogue of Life,https://www.gbif.org/species/5228328
+halcyon_smyrnensis,Halcyon smyrnensis,GBIF_Backbone,vernacular_name,White-breasted Kingfisher,eng,CC-BY,Integrated Taxonomic Information System (ITIS),https://www.gbif.org/species/5228328
+halcyon_smyrnensis,Halcyon smyrnensis,GBIF_Backbone,vernacular_name,White-throated Kingfisher,eng,CC-BY,Colaboraciones Americanas Sobre Aves,https://www.gbif.org/species/5228328
+halcyon_smyrnensis,Halcyon smyrnensis,GBIF_Backbone,vernacular_name,ماهی خورک سینه سفید,,CC-BY,Catalogue of Life,https://www.gbif.org/species/5228328
+halcyon_smyrnensis,Halcyon smyrnensis,GBIF_Backbone,vernacular_name,چٹی تون آلا مچھی مار,,CC-BY,Catalogue of Life,https://www.gbif.org/species/5228328
+halcyon_smyrnensis,Halcyon smyrnensis,GBIF_Backbone,vernacular_name,खंड्या,mar,CC-BY,Catalogue of Life,https://www.gbif.org/species/5228328
+halcyon_smyrnensis,Halcyon smyrnensis,GBIF_Backbone,vernacular_name,श्वेतकंठ कौड़िल्ला,hin,CC-BY,Catalogue of Life,https://www.gbif.org/species/5228328
+halcyon_smyrnensis,Halcyon smyrnensis,GBIF_Backbone,vernacular_name,श्वेतकण्ठ कौड़िल्ला,hin,CC-BY,Catalogue of Life,https://www.gbif.org/species/5228328
+halcyon_smyrnensis,Halcyon smyrnensis,GBIF_Backbone,vernacular_name,सफ़ेद छाती किलकिला,hin,CC-BY,Catalogue of Life,https://www.gbif.org/species/5228328
+halcyon_smyrnensis,Halcyon smyrnensis,GBIF_Backbone,vernacular_name,வெண்தொண்டை மீன்கொத்தி,tam,CC-BY,Catalogue of Life,https://www.gbif.org/species/5228328
+halcyon_smyrnensis,Halcyon smyrnensis,GBIF_Backbone,vernacular_name,ಬಿಳಿಕಂಠದ ಮಿಂಚುಳ್ಳಿ,kan,CC-BY,Catalogue of Life,https://www.gbif.org/species/5228328
+halcyon_smyrnensis,Halcyon smyrnensis,GBIF_Backbone,vernacular_name,മീൻകൊത്തിച്ചാത്തൻ,,CC-BY,Catalogue of Life,https://www.gbif.org/species/5228328
+halcyon_smyrnensis,Halcyon smyrnensis,GBIF_Backbone,vernacular_name,นกกะเต็นอกขาว,,CC-BY,Catalogue of Life,https://www.gbif.org/species/5228328
+zosterops_palpebrosus,Zosterops palpebrosus,GBIF_Backbone,vernacular_name,Brillefugl,,CC-BY,Catalogue of Life,https://www.gbif.org/species/2489362
+zosterops_palpebrosus,Zosterops palpebrosus,GBIF_Backbone,vernacular_name,Indian White-eye,eng,CC-BY,Catalogue of Life,https://www.gbif.org/species/2489362
+zosterops_palpebrosus,Zosterops palpebrosus,GBIF_Backbone,vernacular_name,Oriental White-eye,eng,CC-BY,Colaboraciones Americanas Sobre Aves,https://www.gbif.org/species/2489362
+zosterops_palpebrosus,Zosterops palpebrosus,GBIF_Backbone,vernacular_name,سسک چشم سفید هندی,,CC-BY,Catalogue of Life,https://www.gbif.org/species/2489362
+zosterops_palpebrosus,Zosterops palpebrosus,GBIF_Backbone,vernacular_name,भारतीय चष्मेवाला,mar,CC-BY,Catalogue of Life,https://www.gbif.org/species/2489362
+zosterops_palpebrosus,Zosterops palpebrosus,GBIF_Backbone,vernacular_name,வெள்ளைக் கண்ணி,tam,CC-BY,Catalogue of Life,https://www.gbif.org/species/2489362
+zosterops_palpebrosus,Zosterops palpebrosus,GBIF_Backbone,vernacular_name,ಬೆಳ್ಗಣ್ಣ,kan,CC-BY,Catalogue of Life,https://www.gbif.org/species/2489362
+zosterops_palpebrosus,Zosterops palpebrosus,GBIF_Backbone,vernacular_name,ಮಲ್ಲಿಕಾಕ್ಷ,kan,CC-BY,Catalogue of Life,https://www.gbif.org/species/2489362
+zosterops_palpebrosus,Zosterops palpebrosus,GBIF_Backbone,vernacular_name,വെള്ളക്കണ്ണിക്കുരുവി,,CC-BY,Catalogue of Life,https://www.gbif.org/species/2489362
+zosterops_palpebrosus,Zosterops palpebrosus,GBIF_Backbone,vernacular_name,นกแว่นตาขาวสีทอง,,CC-BY,Catalogue of Life,https://www.gbif.org/species/2489362
+jamides_celeno,Jamides celeno,GBIF_Backbone,vernacular_name,Common Caerulean,eng,CC-BY,Catalogue of Life,https://www.gbif.org/species/1928915
+jamides_celeno,Jamides celeno,GBIF_Backbone,vernacular_name,Common Cerulean,eng,CC-BY,Catalogue of Life,https://www.gbif.org/species/1928915
+jamides_celeno,Jamides celeno,GBIF_Backbone,vernacular_name,निलांबरी,mar,CC-BY,Catalogue of Life,https://www.gbif.org/species/1928915
+jamides_celeno,Jamides celeno,GBIF_Backbone,vernacular_name,புங்கநீலன்,tam,CC-BY,Catalogue of Life,https://www.gbif.org/species/1928915
+jamides_celeno,Jamides celeno,GBIF_Backbone,synonym,"Lampides elpinides Fruhstorfer, 1916",la,CC-BY,GBIF Backbone Taxonomy,https://www.gbif.org/species/1928915
+jamides_celeno,Jamides celeno,GBIF_Backbone,synonym,"Lampides zethus Hübner, 1816",la,CC-BY,GBIF Backbone Taxonomy,https://www.gbif.org/species/1928915
+jamides_celeno,Jamides celeno,GBIF_Backbone,synonym,"Papilio celeno Cramer, 1775",la,CC-BY,GBIF Backbone Taxonomy,https://www.gbif.org/species/1928915
+jamides_celeno,Jamides celeno,GBIF_Backbone,synonym,"Papilio celerio Fabricius, 1777",la,CC-BY,GBIF Backbone Taxonomy,https://www.gbif.org/species/1928915
+neptis_hylas,Neptis hylas,GBIF_Backbone,vernacular_name,Common Sailer,eng,CC-BY,Catalogue of Life,https://www.gbif.org/species/5131339
+neptis_hylas,Neptis hylas,GBIF_Backbone,vernacular_name,Common Sailor,eng,CC-BY,Catalogue of Life,https://www.gbif.org/species/5131339
+neptis_hylas,Neptis hylas,GBIF_Backbone,vernacular_name,भटके तांडेल,mar,CC-BY,Catalogue of Life,https://www.gbif.org/species/5131339
+neptis_hylas,Neptis hylas,GBIF_Backbone,vernacular_name,வெண்கறுப்புச் சிறகன்,tam,CC-BY,Catalogue of Life,https://www.gbif.org/species/5131339
+neptis_hylas,Neptis hylas,GBIF_Backbone,synonym,"Neptis hainana Moore, 1878",la,CC-BY,GBIF Backbone Taxonomy,https://www.gbif.org/species/5131339
+neptis_hylas,Neptis hylas,GBIF_Backbone,synonym,"Neptis pura Grünberg, 1908",la,CC-BY,GBIF Backbone Taxonomy,https://www.gbif.org/species/5131339
+panthera_pardus,Panthera pardus,GBIF_Backbone,vernacular_name,"Bao, Jin-qian-bao",,CC-BY,Phthiraptera.myspecies.info,https://www.gbif.org/species/5219436
+panthera_pardus,Panthera pardus,GBIF_Backbone,vernacular_name,Black Leopard,eng,CC-BY,Catalogue of Life,https://www.gbif.org/species/5219436
+panthera_pardus,Panthera pardus,GBIF_Backbone,vernacular_name,Chakmool,,CC-BY,Catalogue of Life,https://www.gbif.org/species/5219436
+panthera_pardus,Panthera pardus,GBIF_Backbone,vernacular_name,Common Leopard,eng,CC-BY,Catalogue of Life,https://www.gbif.org/species/5219436
+panthera_pardus,Panthera pardus,GBIF_Backbone,vernacular_name,Cyuo,,CC-BY,Catalogue of Life,https://www.gbif.org/species/5219436
+panthera_pardus,Panthera pardus,GBIF_Backbone,vernacular_name,Ingwe,,CC-BY,Catalogue of Life,https://www.gbif.org/species/5219436
+panthera_pardus,Panthera pardus,GBIF_Backbone,vernacular_name,Kwach,,CC-BY,Catalogue of Life,https://www.gbif.org/species/5219436
+panthera_pardus,Panthera pardus,GBIF_Backbone,vernacular_name,Leopard,eng,CC-BY,Phthiraptera.myspecies.info,https://www.gbif.org/species/5219436
+panthera_pardus,Panthera pardus,GBIF_Backbone,vernacular_name,Leopardo,,CC-BY,Felidae,https://www.gbif.org/species/5219436
+panthera_pardus,Panthera pardus,GBIF_Backbone,vernacular_name,Leopoard,eng,CC-BY,Catalogue of Life,https://www.gbif.org/species/5219436
+panthera_pardus,Panthera pardus,GBIF_Backbone,vernacular_name,Leópard,,CC-BY,Catalogue of Life,https://www.gbif.org/species/5219436
+panthera_pardus,Panthera pardus,GBIF_Backbone,vernacular_name,Liupardu,,CC-BY,Catalogue of Life,https://www.gbif.org/species/5219436
+panthera_pardus,Panthera pardus,GBIF_Backbone,vernacular_name,Ngwe,,CC-BY,Catalogue of Life,https://www.gbif.org/species/5219436
+panthera_pardus,Panthera pardus,GBIF_Backbone,vernacular_name,Ongo,,CC-BY,Catalogue of Life,https://www.gbif.org/species/5219436
+panthera_pardus,Panthera pardus,GBIF_Backbone,vernacular_name,Palang,,CC-BY,Catalogue of Life,https://www.gbif.org/species/5219436
+panthera_pardus,Panthera pardus,GBIF_Backbone,vernacular_name,Panther,eng,CC-BY,Catalogue of Life,https://www.gbif.org/species/5219436
+panthera_pardus,Panthera pardus,GBIF_Backbone,vernacular_name,Pau-é,,CC-BY,Catalogue of Life,https://www.gbif.org/species/5219436
+panthera_pardus,Panthera pardus,GBIF_Backbone,vernacular_name,imbwili,,CC-BY,Catalogue of Life,https://www.gbif.org/species/5219436
+panthera_pardus,Panthera pardus,GBIF_Backbone,vernacular_name,kuknav,,CC-BY,Catalogue of Life,https://www.gbif.org/species/5219436
+panthera_pardus,Panthera pardus,GBIF_Backbone,vernacular_name,ngo,,CC-BY,Catalogue of Life,https://www.gbif.org/species/5219436
+panthera_pardus,Panthera pardus,GBIF_Backbone,vernacular_name,ue-kaccv,,CC-BY,Catalogue of Life,https://www.gbif.org/species/5219436
+panthera_pardus,Panthera pardus,GBIF_Backbone,vernacular_name,unghwe,,CC-BY,Catalogue of Life,https://www.gbif.org/species/5219436
+panthera_pardus,Panthera pardus,GBIF_Backbone,synonym,"Felis pardus Linnaeus, 1758",la,CC-BY,GBIF Backbone Taxonomy,https://www.gbif.org/species/5219436
+axis_axis,Axis axis,GBIF_Backbone,vernacular_name,Axis,,CC-BY,Cervidae,https://www.gbif.org/species/2440934
+axis_axis,Axis axis,GBIF_Backbone,vernacular_name,Axis Deer,eng,CC-BY,Cervidae,https://www.gbif.org/species/2440934
+axis_axis,Axis axis,GBIF_Backbone,vernacular_name,Axis Deer,,CC-BY,Phthiraptera.myspecies.info,https://www.gbif.org/species/2440934
+axis_axis,Axis axis,GBIF_Backbone,vernacular_name,Cheetal,eng,CC-BY,Catalogue of Life,https://www.gbif.org/species/2440934
+axis_axis,Axis axis,GBIF_Backbone,vernacular_name,Chital,eng,CC-BY,Cervidae,https://www.gbif.org/species/2440934
+axis_axis,Axis axis,GBIF_Backbone,vernacular_name,Chital,,CC-BY,Phthiraptera.myspecies.info,https://www.gbif.org/species/2440934
+axis_axis,Axis axis,GBIF_Backbone,vernacular_name,Chital Deer,eng,CC-BY,Catalogue of Life,https://www.gbif.org/species/2440934
+axis_axis,Axis axis,GBIF_Backbone,vernacular_name,Chitra,hin,CC-BY,Catalogue of Life,https://www.gbif.org/species/2440934
+axis_axis,Axis axis,GBIF_Backbone,vernacular_name,Indian Spotted Deer,eng,CC-BY,Cervidae,https://www.gbif.org/species/2440934
+axis_axis,Axis axis,GBIF_Backbone,vernacular_name,Indian spotted deer,,CC-BY,Global Invasive Species Database,https://www.gbif.org/species/2440934
+axis_axis,Axis axis,GBIF_Backbone,vernacular_name,Jhank,hin,CC-BY,Catalogue of Life,https://www.gbif.org/species/2440934
+axis_axis,Axis axis,GBIF_Backbone,vernacular_name,Pulli Maan,,CC-BY,Catalogue of Life,https://www.gbif.org/species/2440934
+axis_axis,Axis axis,GBIF_Backbone,vernacular_name,Saranga Jinke,kan,CC-BY,Catalogue of Life,https://www.gbif.org/species/2440934
+axis_axis,Axis axis,GBIF_Backbone,vernacular_name,Spotted Deer,eng,CC-BY,Catalogue of Life,https://www.gbif.org/species/2440934
+axis_axis,Axis axis,GBIF_Backbone,vernacular_name,venáu axis,,CC-BY,Catalogue of Life,https://www.gbif.org/species/2440934
+axis_axis,Axis axis,GBIF_Backbone,vernacular_name,ايل مرقط,,CC-BY,Catalogue of Life,https://www.gbif.org/species/2440934
+axis_axis,Axis axis,GBIF_Backbone,vernacular_name,چتل,,CC-BY,Catalogue of Life,https://www.gbif.org/species/2440934
+axis_axis,Axis axis,GBIF_Backbone,vernacular_name,चितळ,mar,CC-BY,Catalogue of Life,https://www.gbif.org/species/2440934
+axis_axis,Axis axis,GBIF_Backbone,vernacular_name,चीतल,hin,CC-BY,Catalogue of Life,https://www.gbif.org/species/2440934
+axis_axis,Axis axis,GBIF_Backbone,vernacular_name,புள்ளிமான்,tam,CC-BY,Catalogue of Life,https://www.gbif.org/species/2440934
+axis_axis,Axis axis,GBIF_Backbone,synonym,"Cervus axis Erxleben, 1777",la,CC-BY,GBIF Backbone Taxonomy,https://www.gbif.org/species/2440934
+macaca_radiata,Macaca radiata,GBIF_Backbone,vernacular_name,Bonnet Macaque,eng,CC-BY,Catalogue of Life,https://www.gbif.org/species/2436612
+macaca_radiata,Macaca radiata,GBIF_Backbone,vernacular_name,Bonnet Monkey,,CC-BY,Phthiraptera.myspecies.info,https://www.gbif.org/species/2436612
+macaca_radiata,Macaca radiata,GBIF_Backbone,vernacular_name,Dark-bellied Bonnet Macaque (radiata),eng,CC-BY,Catalogue of Life,https://www.gbif.org/species/2436612
+macaca_radiata,Macaca radiata,GBIF_Backbone,vernacular_name,Light-bellied,eng,CC-BY,Cercopithecidae,https://www.gbif.org/species/2436612
+macaca_radiata,Macaca radiata,GBIF_Backbone,vernacular_name,Light-bellied / Pale-bellied Bonnet Macaque (diluta),eng,CC-BY,Cercopithecidae,https://www.gbif.org/species/2436612
+macaca_radiata,Macaca radiata,GBIF_Backbone,vernacular_name,Macaco de Madras,,CC-BY,Cercopithecidae,https://www.gbif.org/species/2436612
+macaca_radiata,Macaca radiata,GBIF_Backbone,vernacular_name,Pale-bellied Bonnet Macaque,eng,CC-BY,Catalogue of Life,https://www.gbif.org/species/2436612
+macaca_radiata,Macaca radiata,GBIF_Backbone,vernacular_name,diluta,eng,CC-BY,Cercopithecidae,https://www.gbif.org/species/2436612
+macaca_radiata,Macaca radiata,GBIF_Backbone,vernacular_name,टोपी माकड,mar,CC-BY,Catalogue of Life,https://www.gbif.org/species/2436612
+macaca_radiata,Macaca radiata,GBIF_Backbone,synonym,"Cercocebus radiatus É.Geoffroy Saint-Hilaire, 1812",la,CC-BY,GBIF Backbone Taxonomy,https://www.gbif.org/species/2436612
+macaca_radiata,Macaca radiata,GBIF_Backbone,synonym,"Macaco radiata (E.Geoffroy, 1812)",la,CC-BY,GBIF Backbone Taxonomy,https://www.gbif.org/species/2436612
+macaca_radiata,Macaca radiata,GBIF_Backbone,synonym,"Macacus radiatus (Geoffroy, 1812)",la,CC-BY,GBIF Backbone Taxonomy,https://www.gbif.org/species/2436612
+oreochromis_niloticus,Oreochromis niloticus,GBIF_Backbone,vernacular_name,Nile mouthbreeder,eng,CC-BY,Catalogue of Life,https://www.gbif.org/species/4285694
+oreochromis_niloticus,Oreochromis niloticus,GBIF_Backbone,vernacular_name,Nile mouthbrooder,,CC-BY,Global Invasive Species Database,https://www.gbif.org/species/4285694
+oreochromis_niloticus,Oreochromis niloticus,GBIF_Backbone,vernacular_name,Nile tilapia,eng,CC-BY,"Checklist of non-native freshwater fishes in Flanders, Belgium",https://www.gbif.org/species/4285694
+oreochromis_niloticus,Oreochromis niloticus,GBIF_Backbone,vernacular_name,Nile tilapia,,CC-BY,Global Invasive Species Database,https://www.gbif.org/species/4285694
+oreochromis_niloticus,Oreochromis niloticus,GBIF_Backbone,vernacular_name,"Petit lapia, Tilapia",,CC-BY,TAXREF,https://www.gbif.org/species/4285694
+oreochromis_niloticus,Oreochromis niloticus,GBIF_Backbone,vernacular_name,chhnoht,,CC-BY,Global Invasive Species Database,https://www.gbif.org/species/4285694
+oreochromis_niloticus,Oreochromis niloticus,GBIF_Backbone,vernacular_name,chikadai,,CC-BY,Global Invasive Species Database,https://www.gbif.org/species/4285694
+oreochromis_niloticus,Oreochromis niloticus,GBIF_Backbone,vernacular_name,munruvare,,CC-BY,Global Invasive Species Database,https://www.gbif.org/species/4285694
+oreochromis_niloticus,Oreochromis niloticus,GBIF_Backbone,vernacular_name,pla pla,,CC-BY,Global Invasive Species Database,https://www.gbif.org/species/4285694
+oreochromis_niloticus,Oreochromis niloticus,GBIF_Backbone,vernacular_name,planil,,CC-BY,Global Invasive Species Database,https://www.gbif.org/species/4285694
+oreochromis_niloticus,Oreochromis niloticus,GBIF_Backbone,vernacular_name,telepia,,CC-BY,Global Invasive Species Database,https://www.gbif.org/species/4285694
+oreochromis_niloticus,Oreochromis niloticus,GBIF_Backbone,vernacular_name,tilapia,,CC-BY,Global Invasive Species Database,https://www.gbif.org/species/4285694
+oreochromis_niloticus,Oreochromis niloticus,GBIF_Backbone,vernacular_name,tilapie,,CC-BY,Global Invasive Species Database,https://www.gbif.org/species/4285694
+oreochromis_niloticus,Oreochromis niloticus,GBIF_Backbone,vernacular_name,trey tilapia,,CC-BY,Global Invasive Species Database,https://www.gbif.org/species/4285694
+oreochromis_niloticus,Oreochromis niloticus,GBIF_Backbone,vernacular_name,wass,,CC-BY,Global Invasive Species Database,https://www.gbif.org/species/4285694
+oreochromis_niloticus,Oreochromis niloticus,GBIF_Backbone,synonym,"Chromis guentheri Steindachner, 1864",la,CC-BY,GBIF Backbone Taxonomy,https://www.gbif.org/species/4285694
+oreochromis_niloticus,Oreochromis niloticus,GBIF_Backbone,synonym,"Chromis nilotica (Linnaeus, 1758)",la,CC-BY,GBIF Backbone Taxonomy,https://www.gbif.org/species/4285694
+oreochromis_niloticus,Oreochromis niloticus,GBIF_Backbone,synonym,Oreochromis cancellatus cancellatus,la,CC-BY,GBIF Backbone Taxonomy,https://www.gbif.org/species/4285694
+oreochromis_niloticus,Oreochromis niloticus,GBIF_Backbone,synonym,"Oreochromis cancellatus filoa Trewavas, 1983",la,CC-BY,GBIF Backbone Taxonomy,https://www.gbif.org/species/4285694
+oreochromis_niloticus,Oreochromis niloticus,GBIF_Backbone,synonym,"Oreochromis nilotica filoa Trewavas, 1983",la,CC-BY,GBIF Backbone Taxonomy,https://www.gbif.org/species/4285694
+oreochromis_niloticus,Oreochromis niloticus,GBIF_Backbone,synonym,"Oreochromis nilotics (Linnaeus, 1758)",la,CC-BY,GBIF Backbone Taxonomy,https://www.gbif.org/species/4285694
+oreochromis_niloticus,Oreochromis niloticus,GBIF_Backbone,synonym,"Oreochromis niloticus baringoensis Trewavas, 1983",la,CC-BY,GBIF Backbone Taxonomy,https://www.gbif.org/species/4285694
+oreochromis_niloticus,Oreochromis niloticus,GBIF_Backbone,synonym,"Oreochromis niloticus cancellatus (Nichols, 1923)",la,CC-BY,GBIF Backbone Taxonomy,https://www.gbif.org/species/4285694
+oreochromis_niloticus,Oreochromis niloticus,GBIF_Backbone,synonym,"Oreochromis niloticus eduardianus (Boulenger, 1912)",la,CC-BY,GBIF Backbone Taxonomy,https://www.gbif.org/species/4285694
+oreochromis_niloticus,Oreochromis niloticus,GBIF_Backbone,synonym,"Oreochromis niloticus edwardianus (Boulenger, 1912)",la,CC-BY,GBIF Backbone Taxonomy,https://www.gbif.org/species/4285694
+oreochromis_niloticus,Oreochromis niloticus,GBIF_Backbone,synonym,"Oreochromis niloticus filoa Trewavas, 1983",la,CC-BY,GBIF Backbone Taxonomy,https://www.gbif.org/species/4285694
+oreochromis_niloticus,Oreochromis niloticus,GBIF_Backbone,synonym,"Oreochromis niloticus lancellatus (Nichols, 1923)",la,CC-BY,GBIF Backbone Taxonomy,https://www.gbif.org/species/4285694
+oreochromis_niloticus,Oreochromis niloticus,GBIF_Backbone,synonym,Oreochromis niloticus niloticus,la,CC-BY,GBIF Backbone Taxonomy,https://www.gbif.org/species/4285694
+oreochromis_niloticus,Oreochromis niloticus,GBIF_Backbone,synonym,"Oreochromis niloticus sugutae Trewavas, 1983",la,CC-BY,GBIF Backbone Taxonomy,https://www.gbif.org/species/4285694
+oreochromis_niloticus,Oreochromis niloticus,GBIF_Backbone,synonym,"Oreochromis niloticus tana Seyoum & Kornfield, 1992",la,CC-BY,GBIF Backbone Taxonomy,https://www.gbif.org/species/4285694
+oreochromis_niloticus,Oreochromis niloticus,GBIF_Backbone,synonym,"Oreochromis niloticus vulcani (Trewavas, 1933)",la,CC-BY,GBIF Backbone Taxonomy,https://www.gbif.org/species/4285694
+oreochromis_niloticus,Oreochromis niloticus,GBIF_Backbone,synonym,"Oreochromis vulcani (Trewavas, 1933)",la,CC-BY,GBIF Backbone Taxonomy,https://www.gbif.org/species/4285694
+oreochromis_niloticus,Oreochromis niloticus,GBIF_Backbone,synonym,"Perca nilotica Linnaeus, 1758",la,CC-BY,GBIF Backbone Taxonomy,https://www.gbif.org/species/4285694
+oreochromis_niloticus,Oreochromis niloticus,GBIF_Backbone,synonym,"Sarotherodon niloticus (Linnaeus, 1758)",la,CC-BY,GBIF Backbone Taxonomy,https://www.gbif.org/species/4285694
+oreochromis_niloticus,Oreochromis niloticus,GBIF_Backbone,synonym,"Tilapia calciati Gianferrari, 1924",la,CC-BY,GBIF Backbone Taxonomy,https://www.gbif.org/species/4285694
+oreochromis_niloticus,Oreochromis niloticus,GBIF_Backbone,synonym,"Tilapia cancellata Nichols, 1923",la,CC-BY,GBIF Backbone Taxonomy,https://www.gbif.org/species/4285694
+oreochromis_niloticus,Oreochromis niloticus,GBIF_Backbone,synonym,"Tilapia crassispina Arambourg, 1948",la,CC-BY,GBIF Backbone Taxonomy,https://www.gbif.org/species/4285694
+oreochromis_niloticus,Oreochromis niloticus,GBIF_Backbone,synonym,"Tilapia eduardiana Boulenger, 1912",la,CC-BY,GBIF Backbone Taxonomy,https://www.gbif.org/species/4285694
+oreochromis_niloticus,Oreochromis niloticus,GBIF_Backbone,synonym,"Tilapia esduardiana Boulenger, 1912",la,CC-BY,GBIF Backbone Taxonomy,https://www.gbif.org/species/4285694
+oreochromis_niloticus,Oreochromis niloticus,GBIF_Backbone,synonym,"Tilapia inducta Trewavas, 1933",la,CC-BY,GBIF Backbone Taxonomy,https://www.gbif.org/species/4285694
+oreochromis_niloticus,Oreochromis niloticus,GBIF_Backbone,synonym,"Tilapia nilotica (Linnaeus, 1758)",la,CC-BY,GBIF Backbone Taxonomy,https://www.gbif.org/species/4285694
+oreochromis_niloticus,Oreochromis niloticus,GBIF_Backbone,synonym,"Tilapia nilotica cancellata Nichols, 1923",la,CC-BY,GBIF Backbone Taxonomy,https://www.gbif.org/species/4285694
+oreochromis_niloticus,Oreochromis niloticus,GBIF_Backbone,synonym,"Tilapia nilotica eduardiana Boulenger, 1912",la,CC-BY,GBIF Backbone Taxonomy,https://www.gbif.org/species/4285694
+oreochromis_niloticus,Oreochromis niloticus,GBIF_Backbone,synonym,Tilapia nilotica nilotica,la,CC-BY,GBIF Backbone Taxonomy,https://www.gbif.org/species/4285694
+oreochromis_niloticus,Oreochromis niloticus,GBIF_Backbone,synonym,"Tilapia nilotica regani Poll, 1932",la,CC-BY,GBIF Backbone Taxonomy,https://www.gbif.org/species/4285694
+oreochromis_niloticus,Oreochromis niloticus,GBIF_Backbone,synonym,"Tilapia nilotious (Linnaeus, 1758)",la,CC-BY,GBIF Backbone Taxonomy,https://www.gbif.org/species/4285694
+oreochromis_niloticus,Oreochromis niloticus,GBIF_Backbone,synonym,"Tilapia regani Poll, 1932",la,CC-BY,GBIF Backbone Taxonomy,https://www.gbif.org/species/4285694
+oreochromis_niloticus,Oreochromis niloticus,GBIF_Backbone,synonym,"Tilapia vulcani Trewavas, 1933",la,CC-BY,GBIF Backbone Taxonomy,https://www.gbif.org/species/4285694
+ocypode_ceratophthalmus,Ocypode ceratophthalmus,GBIF_Backbone,vernacular_name,'ohiki,,CC-BY,Integrated Taxonomic Information System (ITIS),https://www.gbif.org/species/4382444
+ocypode_ceratophthalmus,Ocypode ceratophthalmus,GBIF_Backbone,vernacular_name,Horned Ghost Crab,eng,CC-BY,TAXREF,https://www.gbif.org/species/4382444
+ocypode_ceratophthalmus,Ocypode ceratophthalmus,GBIF_Backbone,vernacular_name,Indo-Pacific ghost crab,eng,CC-BY,Catalogue of Life,https://www.gbif.org/species/4382444
+ocypode_ceratophthalmus,Ocypode ceratophthalmus,GBIF_Backbone,vernacular_name,horn-eyed ghost crab,eng,CC-BY,Catalogue of Life,https://www.gbif.org/species/4382444
+ocypode_ceratophthalmus,Ocypode ceratophthalmus,GBIF_Backbone,synonym,"Cancer arenarius Toreen, 1765",la,CC-BY,GBIF Backbone Taxonomy,https://www.gbif.org/species/4382444
+ocypode_ceratophthalmus,Ocypode ceratophthalmus,GBIF_Backbone,synonym,"Cancer caninus Herbst, 1782",la,CC-BY,GBIF Backbone Taxonomy,https://www.gbif.org/species/4382444
+ocypode_ceratophthalmus,Ocypode ceratophthalmus,GBIF_Backbone,synonym,"Cancer ceratophthalmus Pallas, 1772",la,CC-BY,GBIF Backbone Taxonomy,https://www.gbif.org/species/4382444
+ocypode_ceratophthalmus,Ocypode ceratophthalmus,GBIF_Backbone,synonym,"Cancer francisci Curtiss, 1938",la,CC-BY,GBIF Backbone Taxonomy,https://www.gbif.org/species/4382444
+ocypode_ceratophthalmus,Ocypode ceratophthalmus,GBIF_Backbone,synonym,"Ocipode spec Guérin, 1829",la,CC-BY,GBIF Backbone Taxonomy,https://www.gbif.org/species/4382444
+ocypode_ceratophthalmus,Ocypode ceratophthalmus,GBIF_Backbone,synonym,"Ocipode urvillei Guérin, 1829",la,CC-BY,GBIF Backbone Taxonomy,https://www.gbif.org/species/4382444
+ocypode_ceratophthalmus,Ocypode ceratophthalmus,GBIF_Backbone,synonym,"Ocypoda brevicornis var. longicornuta Dana, 1852",la,CC-BY,GBIF Backbone Taxonomy,https://www.gbif.org/species/4382444
+ocypode_ceratophthalmus,Ocypode ceratophthalmus,GBIF_Backbone,synonym,"Ocypoda ceratophthalma (Pallas, 1772)",la,CC-BY,GBIF Backbone Taxonomy,https://www.gbif.org/species/4382444
+ocypode_ceratophthalmus,Ocypode ceratophthalmus,GBIF_Backbone,synonym,"Ocypoda macleayana Hess, 1865",la,CC-BY,GBIF Backbone Taxonomy,https://www.gbif.org/species/4382444
+ocypode_ceratophthalmus,Ocypode ceratophthalmus,GBIF_Backbone,synonym,"Ocypoda spec Hess, 1865",la,CC-BY,GBIF Backbone Taxonomy,https://www.gbif.org/species/4382444
+ocypode_ceratophthalmus,Ocypode ceratophthalmus,GBIF_Backbone,synonym,Ocypode brevicornis longicornuta,la,CC-BY,GBIF Backbone Taxonomy,https://www.gbif.org/species/4382444
+ocypode_ceratophthalmus,Ocypode ceratophthalmus,GBIF_Backbone,synonym,"Ocypode brevicornis var. longicornuta Dana, 1852",la,CC-BY,GBIF Backbone Taxonomy,https://www.gbif.org/species/4382444
+ocypode_ceratophthalmus,Ocypode ceratophthalmus,GBIF_Backbone,synonym,"Ocypode longicornuta Dana, 1852",la,CC-BY,GBIF Backbone Taxonomy,https://www.gbif.org/species/4382444
+ocypode_ceratophthalmus,Ocypode ceratophthalmus,GBIF_Backbone,synonym,"Ocypode spec Guérin, 1829",la,CC-BY,GBIF Backbone Taxonomy,https://www.gbif.org/species/4382444
+ocypode_ceratophthalmus,Ocypode ceratophthalmus,GBIF_Backbone,synonym,"Ocypode urvillii Guérin, 1829",la,CC-BY,GBIF Backbone Taxonomy,https://www.gbif.org/species/4382444
+etroplus_suratensis,Etroplus suratensis,GBIF_Backbone,vernacular_name,Banded Pearlspot,eng,CC-BY,Catalogue of Life,https://www.gbif.org/species/2372834
+etroplus_suratensis,Etroplus suratensis,GBIF_Backbone,vernacular_name,Kalundar,eng,CC-BY,Catalogue of Life,https://www.gbif.org/species/2372834
+etroplus_suratensis,Etroplus suratensis,GBIF_Backbone,vernacular_name,Karimeen,,CC-BY,Catalogue of Life,https://www.gbif.org/species/2372834
+etroplus_suratensis,Etroplus suratensis,GBIF_Backbone,vernacular_name,Pearlspot Cichlid,eng,CC-BY,Catalogue of Life,https://www.gbif.org/species/2372834
+etroplus_suratensis,Etroplus suratensis,GBIF_Backbone,vernacular_name,Striped Chromide,eng,CC-BY,Catalogue of Life,https://www.gbif.org/species/2372834
+etroplus_suratensis,Etroplus suratensis,GBIF_Backbone,vernacular_name,green chromide,eng,CC-BY,Integrated Taxonomic Information System (ITIS),https://www.gbif.org/species/2372834
+etroplus_suratensis,Etroplus suratensis,GBIF_Backbone,vernacular_name,green chromide,,CC-BY,Integrated Taxonomic Information System (ITIS),https://www.gbif.org/species/2372834
+etroplus_suratensis,Etroplus suratensis,GBIF_Backbone,vernacular_name,thilopia,mal,CC-BY,Catalogue of Life,https://www.gbif.org/species/2372834
+etroplus_suratensis,Etroplus suratensis,GBIF_Backbone,vernacular_name,കരിമീൻ,mal,CC-BY,Catalogue of Life,https://www.gbif.org/species/2372834
+etroplus_suratensis,Etroplus suratensis,GBIF_Backbone,vernacular_name,Karimeen,mal,CC-BY,The IUCN Red List of Threatened Species,https://www.gbif.org/species/2372834
+etroplus_suratensis,Etroplus suratensis,GBIF_Backbone,synonym,"Chaetodon caris Hamilton, 1822",la,CC-BY,GBIF Backbone Taxonomy,https://www.gbif.org/species/2372834
+etroplus_suratensis,Etroplus suratensis,GBIF_Backbone,synonym,"Chaetodon suratensis Bloch, 1790",la,CC-BY,GBIF Backbone Taxonomy,https://www.gbif.org/species/2372834
+etroplus_suratensis,Etroplus suratensis,GBIF_Backbone,synonym,"Etroplus meleagris Cuvier, 1830",la,CC-BY,GBIF Backbone Taxonomy,https://www.gbif.org/species/2372834
+calotes_versicolor,Calotes versicolor,GBIF_Backbone,vernacular_name,Bloodsucker,eng,CC-BY,Catalogue of Life,https://www.gbif.org/species/9125207
+calotes_versicolor,Calotes versicolor,GBIF_Backbone,vernacular_name,Changeable lizard,eng,CC-BY,Catalogue of Life,https://www.gbif.org/species/9125207
+calotes_versicolor,Calotes versicolor,GBIF_Backbone,vernacular_name,Common Garden Lizard,eng,CC-BY,Catalogue of Life,https://www.gbif.org/species/9125207
+calotes_versicolor,Calotes versicolor,GBIF_Backbone,vernacular_name,Eastern Garden Lizard,eng,CC-BY,Integrated Taxonomic Information System (ITIS),https://www.gbif.org/species/9125207
+calotes_versicolor,Calotes versicolor,GBIF_Backbone,vernacular_name,"Eastern garden lizard, Changeable lizard, Oriental garden lizard, Garden lizard, Indian Garden Lizard, Bloodsucker",eng,CC-BY,TAXREF,https://www.gbif.org/species/9125207
+calotes_versicolor,Calotes versicolor,GBIF_Backbone,vernacular_name,Indian Garden Lizard,eng,CC-BY,Catalogue of Life,https://www.gbif.org/species/9125207
+calotes_versicolor,Calotes versicolor,GBIF_Backbone,vernacular_name,Oriental Garden Lizard,eng,CC-BY,Catalogue of Life,https://www.gbif.org/species/9125207
+calotes_versicolor,Calotes versicolor,GBIF_Backbone,vernacular_name,Variable agama,eng,CC-BY,The Paleobiology Database,https://www.gbif.org/species/9125207
+calotes_versicolor,Calotes versicolor,GBIF_Backbone,synonym,"Agama indica Gray, 1827",la,CC-BY,GBIF Backbone Taxonomy,https://www.gbif.org/species/9125207
+calotes_versicolor,Calotes versicolor,GBIF_Backbone,synonym,"Agama tiedemanni Kuhl, 1820",la,CC-BY,GBIF Backbone Taxonomy,https://www.gbif.org/species/9125207
+calotes_versicolor,Calotes versicolor,GBIF_Backbone,synonym,"Agama versicolor Daudin, 1802",la,CC-BY,GBIF Backbone Taxonomy,https://www.gbif.org/species/9125207
+calotes_versicolor,Calotes versicolor,GBIF_Backbone,synonym,"Agama vultuosa Harlan, 1825",la,CC-BY,GBIF Backbone Taxonomy,https://www.gbif.org/species/9125207
+calotes_versicolor,Calotes versicolor,GBIF_Backbone,synonym,"Calotes cristatus Jaquemont, 1844",la,CC-BY,GBIF Backbone Taxonomy,https://www.gbif.org/species/9125207
+calotes_versicolor,Calotes versicolor,GBIF_Backbone,synonym,Calotes gigas Blyth,la,CC-BY,GBIF Backbone Taxonomy,https://www.gbif.org/species/9125207
+calotes_versicolor,Calotes versicolor,GBIF_Backbone,synonym,"Calotes versicolor major Annandale, 1921",la,CC-BY,GBIF Backbone Taxonomy,https://www.gbif.org/species/9125207
+calotes_versicolor,Calotes versicolor,GBIF_Backbone,synonym,"Calotes viridis Gray, 1846",la,CC-BY,GBIF Backbone Taxonomy,https://www.gbif.org/species/9125207
+calotes_calotes,Calotes calotes,GBIF_Backbone,vernacular_name,Common Green Forest Lizard,eng,CC-BY,Integrated Taxonomic Information System (ITIS),https://www.gbif.org/species/2465877
+calotes_calotes,Calotes calotes,GBIF_Backbone,vernacular_name,Green Forest Calotes,eng,CC-BY,Catalogue of Life,https://www.gbif.org/species/2465877
+calotes_calotes,Calotes calotes,GBIF_Backbone,vernacular_name,Green Forest Lizard,eng,CC-BY,Catalogue of Life,https://www.gbif.org/species/2465877
+calotes_calotes,Calotes calotes,GBIF_Backbone,vernacular_name,Green Garden Lizard,eng,CC-BY,Catalogue of Life,https://www.gbif.org/species/2465877
+calotes_calotes,Calotes calotes,GBIF_Backbone,synonym,Agama ophiomachus Merrem,la,CC-BY,GBIF Backbone Taxonomy,https://www.gbif.org/species/2465877
+calotes_calotes,Calotes calotes,GBIF_Backbone,synonym,"Lacerta calotes Linnaeus, 1758",la,CC-BY,GBIF Backbone Taxonomy,https://www.gbif.org/species/2465877
+varanus_bengalensis,Varanus bengalensis,GBIF_Backbone,vernacular_name,Bengal Monitor,eng,CC-BY,Integrated Taxonomic Information System (ITIS),https://www.gbif.org/species/2470669
+varanus_bengalensis,Varanus bengalensis,GBIF_Backbone,vernacular_name,Bengal Monitor Lizard,eng,CC-BY,Catalogue of Life,https://www.gbif.org/species/2470669
+varanus_bengalensis,Varanus bengalensis,GBIF_Backbone,vernacular_name,Clouded Monitor,eng,CC-BY,Catalogue of Life,https://www.gbif.org/species/2470669
+varanus_bengalensis,Varanus bengalensis,GBIF_Backbone,vernacular_name,Common Indian Monitor,eng,CC-BY,Catalogue of Life,https://www.gbif.org/species/2470669
+varanus_bengalensis,Varanus bengalensis,GBIF_Backbone,vernacular_name,Grey Monitor Lizard,eng,CC-BY,"Saidabad Water Treatment Plant Project, Phase III",https://www.gbif.org/species/2470669
+varanus_bengalensis,Varanus bengalensis,GBIF_Backbone,vernacular_name,Gui shap,eng,CC-BY,"ENVIRONMENTAL IMPACT ASSESSMENT (EIA) OF WORLD BANK FINANCED SIDDHIRGANJ 450 MW COMBINED CYCLE POWER PLANT (CCPP) PROJECT SIDDHIRGANJ, NARAYANGAJ",https://www.gbif.org/species/2470669
+varanus_bengalensis,Varanus bengalensis,GBIF_Backbone,vernacular_name,Indian Monitor,eng,CC-BY,Catalogue of Life,https://www.gbif.org/species/2470669
+varanus_bengalensis,Varanus bengalensis,GBIF_Backbone,vernacular_name,Indian Monitor Lizard,eng,CC-BY,Catalogue of Life,https://www.gbif.org/species/2470669
+varanus_bengalensis,Varanus bengalensis,GBIF_Backbone,vernacular_name,Udumbu -ഉടുമ്പ്,mal,CC-BY,Catalogue of Life,https://www.gbif.org/species/2470669
+varanus_bengalensis,Varanus bengalensis,GBIF_Backbone,vernacular_name,घोरपड,mar,CC-BY,Catalogue of Life,https://www.gbif.org/species/2470669
+varanus_bengalensis,Varanus bengalensis,GBIF_Backbone,vernacular_name,இந்திய உடும்பு,tam,CC-BY,Catalogue of Life,https://www.gbif.org/species/2470669
+varanus_bengalensis,Varanus bengalensis,GBIF_Backbone,vernacular_name,உடும்பு,tam,CC-BY,Catalogue of Life,https://www.gbif.org/species/2470669
+varanus_bengalensis,Varanus bengalensis,GBIF_Backbone,vernacular_name,ಉಡ,kan,CC-BY,Catalogue of Life,https://www.gbif.org/species/2470669
+varanus_bengalensis,Varanus bengalensis,GBIF_Backbone,synonym,"Lacerta argus Daudin, 1802",la,CC-BY,GBIF Backbone Taxonomy,https://www.gbif.org/species/2470669
+varanus_bengalensis,Varanus bengalensis,GBIF_Backbone,synonym,Lacerta monitor Linnaeus,la,CC-BY,GBIF Backbone Taxonomy,https://www.gbif.org/species/2470669
+varanus_bengalensis,Varanus bengalensis,GBIF_Backbone,synonym,"Lacerta tigrina Linnaeus, 1754",la,CC-BY,GBIF Backbone Taxonomy,https://www.gbif.org/species/2470669
+varanus_bengalensis,Varanus bengalensis,GBIF_Backbone,synonym,"Monitor gemmatus Guérin-Méneville, 1829",la,CC-BY,GBIF Backbone Taxonomy,https://www.gbif.org/species/2470669
+varanus_bengalensis,Varanus bengalensis,GBIF_Backbone,synonym,Monitor heraldicus Gray In Griffith,la,CC-BY,GBIF Backbone Taxonomy,https://www.gbif.org/species/2470669
+varanus_bengalensis,Varanus bengalensis,GBIF_Backbone,synonym,"Monitor inornatus Schlegel, 1839",la,CC-BY,GBIF Backbone Taxonomy,https://www.gbif.org/species/2470669
+varanus_bengalensis,Varanus bengalensis,GBIF_Backbone,synonym,"Tupinambis bengalensis Daudin, 1802",la,CC-BY,GBIF Backbone Taxonomy,https://www.gbif.org/species/2470669
+varanus_bengalensis,Varanus bengalensis,GBIF_Backbone,synonym,Tupinambis cepedianus Daudin,la,CC-BY,GBIF Backbone Taxonomy,https://www.gbif.org/species/2470669
+varanus_bengalensis,Varanus bengalensis,GBIF_Backbone,synonym,"Uaranus lunatus Gray, 1845",la,CC-BY,GBIF Backbone Taxonomy,https://www.gbif.org/species/2470669
+varanus_bengalensis,Varanus bengalensis,GBIF_Backbone,synonym,"Varanus bibronii Blyth, 1842",la,CC-BY,GBIF Backbone Taxonomy,https://www.gbif.org/species/2470669
+varanus_bengalensis,Varanus bengalensis,GBIF_Backbone,synonym,"Varanus irrawadicus Yang & Li, 1987",la,CC-BY,GBIF Backbone Taxonomy,https://www.gbif.org/species/2470669
+varanus_bengalensis,Varanus bengalensis,GBIF_Backbone,synonym,Varanus monitor (Linn.),la,CC-BY,GBIF Backbone Taxonomy,https://www.gbif.org/species/2470669
+varanus_bengalensis,Varanus bengalensis,GBIF_Backbone,synonym,"Varanus punctatus Merrem, 1820",la,CC-BY,GBIF Backbone Taxonomy,https://www.gbif.org/species/2470669
+varanus_bengalensis,Varanus bengalensis,GBIF_Backbone,synonym,"Varanus taraguira Merrem, 1820",la,CC-BY,GBIF Backbone Taxonomy,https://www.gbif.org/species/2470669
+duttaphrynus_melanostictus,Duttaphrynus melanostictus,GBIF_Backbone,vernacular_name,Asian Toad,eng,CC-BY,Catalogue of Life,https://www.gbif.org/species/2422538
+duttaphrynus_melanostictus,Duttaphrynus melanostictus,GBIF_Backbone,vernacular_name,Asian black-spined toad,eng,CC-BY,Catalogue of Life,https://www.gbif.org/species/2422538
+duttaphrynus_melanostictus,Duttaphrynus melanostictus,GBIF_Backbone,vernacular_name,Asian common toad,eng,CC-BY,Catalogue of Life,https://www.gbif.org/species/2422538
+duttaphrynus_melanostictus,Duttaphrynus melanostictus,GBIF_Backbone,vernacular_name,Black-spectacled Toad,eng,CC-BY,Catalogue of Life,https://www.gbif.org/species/2422538
+duttaphrynus_melanostictus,Duttaphrynus melanostictus,GBIF_Backbone,vernacular_name,Black-spined Toad,eng,CC-BY,Catalogue of Life,https://www.gbif.org/species/2422538
+duttaphrynus_melanostictus,Duttaphrynus melanostictus,GBIF_Backbone,vernacular_name,Common Indian Toad,eng,CC-BY,Catalogue of Life,https://www.gbif.org/species/2422538
+duttaphrynus_melanostictus,Duttaphrynus melanostictus,GBIF_Backbone,vernacular_name,Common Sunda Toad,eng,CC-BY,Amphibia Malaysia Datasets,https://www.gbif.org/species/2422538
+duttaphrynus_melanostictus,Duttaphrynus melanostictus,GBIF_Backbone,vernacular_name,Dongkang,,CC-BY,Catalogue of Life,https://www.gbif.org/species/2422538
+duttaphrynus_melanostictus,Duttaphrynus melanostictus,GBIF_Backbone,vernacular_name,Hazara Toad,eng,CC-BY,Catalogue of Life,https://www.gbif.org/species/2422538
+duttaphrynus_melanostictus,Duttaphrynus melanostictus,GBIF_Backbone,vernacular_name,Javanese Toad,eng,CC-BY,Catalogue of Life,https://www.gbif.org/species/2422538
+duttaphrynus_melanostictus,Duttaphrynus melanostictus,GBIF_Backbone,vernacular_name,Keel-nosed Toad,eng,CC-BY,Catalogue of Life,https://www.gbif.org/species/2422538
+duttaphrynus_melanostictus,Duttaphrynus melanostictus,GBIF_Backbone,vernacular_name,South Asian Garden Toad,eng,CC-BY,Catalogue of Life,https://www.gbif.org/species/2422538
+duttaphrynus_melanostictus,Duttaphrynus melanostictus,GBIF_Backbone,vernacular_name,Southeast Asian Toad,eng,CC-BY,Catalogue of Life,https://www.gbif.org/species/2422538
+duttaphrynus_melanostictus,Duttaphrynus melanostictus,GBIF_Backbone,vernacular_name,Spectacled Toad,eng,CC-BY,Catalogue of Life,https://www.gbif.org/species/2422538
+duttaphrynus_melanostictus,Duttaphrynus melanostictus,GBIF_Backbone,vernacular_name,चीकना मेढक,hin,CC-BY,Catalogue of Life,https://www.gbif.org/species/2422538
+duttaphrynus_melanostictus,Duttaphrynus melanostictus,GBIF_Backbone,vernacular_name,ஆசியத் தேரை,tam,CC-BY,Catalogue of Life,https://www.gbif.org/species/2422538
+duttaphrynus_melanostictus,Duttaphrynus melanostictus,GBIF_Backbone,synonym,"Ansonia kamblei Ravichandran & Pillai, 1990",la,CC-BY,GBIF Backbone Taxonomy,https://www.gbif.org/species/2422538
+duttaphrynus_melanostictus,Duttaphrynus melanostictus,GBIF_Backbone,synonym,"Bufo bengalensis Daudin, 1802",la,CC-BY,GBIF Backbone Taxonomy,https://www.gbif.org/species/2422538
+duttaphrynus_melanostictus,Duttaphrynus melanostictus,GBIF_Backbone,synonym,"Bufo camortensis Mansukhani & Sarkar, 1980",la,CC-BY,GBIF Backbone Taxonomy,https://www.gbif.org/species/2422538
+duttaphrynus_melanostictus,Duttaphrynus melanostictus,GBIF_Backbone,synonym,"Bufo carinatus Gray, 1830",la,CC-BY,GBIF Backbone Taxonomy,https://www.gbif.org/species/2422538
+duttaphrynus_melanostictus,Duttaphrynus melanostictus,GBIF_Backbone,synonym,"Bufo chlorogaster Daudin, 1802",la,CC-BY,GBIF Backbone Taxonomy,https://www.gbif.org/species/2422538
+duttaphrynus_melanostictus,Duttaphrynus melanostictus,GBIF_Backbone,synonym,"Bufo dubius (Shaw, 1802)",la,CC-BY,GBIF Backbone Taxonomy,https://www.gbif.org/species/2422538
+duttaphrynus_melanostictus,Duttaphrynus melanostictus,GBIF_Backbone,synonym,"Bufo flaviventris Daudin, 1802",la,CC-BY,GBIF Backbone Taxonomy,https://www.gbif.org/species/2422538
+duttaphrynus_melanostictus,Duttaphrynus melanostictus,GBIF_Backbone,synonym,"Bufo gymnauchen Bleeker, 1858",la,CC-BY,GBIF Backbone Taxonomy,https://www.gbif.org/species/2422538
+duttaphrynus_melanostictus,Duttaphrynus melanostictus,GBIF_Backbone,synonym,"Bufo isos Lesson, 1834",la,CC-BY,GBIF Backbone Taxonomy,https://www.gbif.org/species/2422538
+duttaphrynus_melanostictus,Duttaphrynus melanostictus,GBIF_Backbone,synonym,"Bufo longecristatus Werner, 1903",la,CC-BY,GBIF Backbone Taxonomy,https://www.gbif.org/species/2422538
+duttaphrynus_melanostictus,Duttaphrynus melanostictus,GBIF_Backbone,synonym,"Bufo melanostictus Schneider, 1799",la,CC-BY,GBIF Backbone Taxonomy,https://www.gbif.org/species/2422538
+duttaphrynus_melanostictus,Duttaphrynus melanostictus,GBIF_Backbone,synonym,"Bufo melanostictus hazarensis Khan, 2001",la,CC-BY,GBIF Backbone Taxonomy,https://www.gbif.org/species/2422538
+duttaphrynus_melanostictus,Duttaphrynus melanostictus,GBIF_Backbone,synonym,Bufo melanostictus melanostictus,la,CC-BY,GBIF Backbone Taxonomy,https://www.gbif.org/species/2422538
+duttaphrynus_melanostictus,Duttaphrynus melanostictus,GBIF_Backbone,synonym,"Bufo tienhoensis Bourret, 1937",la,CC-BY,GBIF Backbone Taxonomy,https://www.gbif.org/species/2422538
+duttaphrynus_melanostictus,Duttaphrynus melanostictus,GBIF_Backbone,synonym,"Docidophryne isos (Lesson, 1834)",la,CC-BY,GBIF Backbone Taxonomy,https://www.gbif.org/species/2422538
+duttaphrynus_melanostictus,Duttaphrynus melanostictus,GBIF_Backbone,synonym,"Docidophryne melanostictus (Schneider, 1799)",la,CC-BY,GBIF Backbone Taxonomy,https://www.gbif.org/species/2422538
+duttaphrynus_melanostictus,Duttaphrynus melanostictus,GBIF_Backbone,synonym,"Docidophryne spinipes Fitzinger, 1861",la,CC-BY,GBIF Backbone Taxonomy,https://www.gbif.org/species/2422538
+duttaphrynus_melanostictus,Duttaphrynus melanostictus,GBIF_Backbone,synonym,"Phrynoidis melanostictus (Schneider, 1799)",la,CC-BY,GBIF Backbone Taxonomy,https://www.gbif.org/species/2422538
+duttaphrynus_melanostictus,Duttaphrynus melanostictus,GBIF_Backbone,synonym,"Rana dubia Shaw, 1802",la,CC-BY,GBIF Backbone Taxonomy,https://www.gbif.org/species/2422538
+duttaphrynus_melanostictus,Duttaphrynus melanostictus,GBIF_Backbone,synonym,"Rana melanosticta (Schneider, 1799)",la,CC-BY,GBIF Backbone Taxonomy,https://www.gbif.org/species/2422538
+hoplobatrachus_tigerinus,Hoplobatrachus tigerinus,GBIF_Backbone,vernacular_name,Bull Frog,eng,CC-BY,Catalogue of Life,https://www.gbif.org/species/2430380
+hoplobatrachus_tigerinus,Hoplobatrachus tigerinus,GBIF_Backbone,vernacular_name,Golden Frog,eng,CC-BY,Catalogue of Life,https://www.gbif.org/species/2430380
+hoplobatrachus_tigerinus,Hoplobatrachus tigerinus,GBIF_Backbone,vernacular_name,Indian Bullfrog,eng,CC-BY,Amphibia Malaysia Datasets,https://www.gbif.org/species/2430380
+hoplobatrachus_tigerinus,Hoplobatrachus tigerinus,GBIF_Backbone,vernacular_name,Indus Valley bullfrog,eng,CC-BY,Catalogue of Life,https://www.gbif.org/species/2430380
+hoplobatrachus_tigerinus,Hoplobatrachus tigerinus,GBIF_Backbone,vernacular_name,Sapo-touro,eng,CC-BY,Catálogo Taxonômico da Fauna do Brasil,https://www.gbif.org/species/2430380
+hoplobatrachus_tigerinus,Hoplobatrachus tigerinus,GBIF_Backbone,vernacular_name,Tiger Frog,eng,CC-BY,Catalogue of Life,https://www.gbif.org/species/2430380
+hoplobatrachus_tigerinus,Hoplobatrachus tigerinus,GBIF_Backbone,vernacular_name,Tiger Peters Frog,eng,CC-BY,Catalogue of Life,https://www.gbif.org/species/2430380
+hoplobatrachus_tigerinus,Hoplobatrachus tigerinus,GBIF_Backbone,vernacular_name,पुंगवाभ मंडूक,hin,CC-BY,Catalogue of Life,https://www.gbif.org/species/2430380
+hoplobatrachus_tigerinus,Hoplobatrachus tigerinus,GBIF_Backbone,vernacular_name,ಗೊಂಪೆ,,CC-BY,Catalogue of Life,https://www.gbif.org/species/2430380
+hoplobatrachus_tigerinus,Hoplobatrachus tigerinus,GBIF_Backbone,vernacular_name,ಗೋಂಕರು,,CC-BY,Catalogue of Life,https://www.gbif.org/species/2430380
+hoplobatrachus_tigerinus,Hoplobatrachus tigerinus,GBIF_Backbone,vernacular_name,ಗೋಂಕರು ಕಪ್ಪೆ,kan,CC-BY,Catalogue of Life,https://www.gbif.org/species/2430380
+hoplobatrachus_tigerinus,Hoplobatrachus tigerinus,GBIF_Backbone,synonym,"Dicroglossus tigrinus (Daudin, 1802)",la,CC-BY,GBIF Backbone Taxonomy,https://www.gbif.org/species/2430380
+hoplobatrachus_tigerinus,Hoplobatrachus tigerinus,GBIF_Backbone,synonym,"Euphlyctis tigerina (Daudin, 1802)",la,CC-BY,GBIF Backbone Taxonomy,https://www.gbif.org/species/2430380
+hoplobatrachus_tigerinus,Hoplobatrachus tigerinus,GBIF_Backbone,synonym,"Limnonectes tigerinus (Daudin, 1802)",la,CC-BY,GBIF Backbone Taxonomy,https://www.gbif.org/species/2430380
+hoplobatrachus_tigerinus,Hoplobatrachus tigerinus,GBIF_Backbone,synonym,"Rana picta Gravenhorst, 1829",la,CC-BY,GBIF Backbone Taxonomy,https://www.gbif.org/species/2430380
+hoplobatrachus_tigerinus,Hoplobatrachus tigerinus,GBIF_Backbone,synonym,"Rana tigerina Daudin, 1802",la,CC-BY,GBIF Backbone Taxonomy,https://www.gbif.org/species/2430380
+hoplobatrachus_tigerinus,Hoplobatrachus tigerinus,GBIF_Backbone,synonym,Rana tigerina tigerina,la,CC-BY,GBIF Backbone Taxonomy,https://www.gbif.org/species/2430380
+hoplobatrachus_tigerinus,Hoplobatrachus tigerinus,GBIF_Backbone,synonym,"Rana tigrina Daudin, 1802",la,CC-BY,GBIF Backbone Taxonomy,https://www.gbif.org/species/2430380
+hoplobatrachus_tigerinus,Hoplobatrachus tigerinus,GBIF_Backbone,synonym,"Rana tigrina Merrem, 1820",la,CC-BY,GBIF Backbone Taxonomy,https://www.gbif.org/species/2430380
+hoplobatrachus_tigerinus,Hoplobatrachus tigerinus,GBIF_Backbone,synonym,"Tigrina tigrina (Daudin, 1802)",la,CC-BY,GBIF Backbone Taxonomy,https://www.gbif.org/species/2430380
+euphlyctis_cyanophlyctis,Euphlyctis cyanophlyctis,GBIF_Backbone,vernacular_name,Common skittering frog,eng,CC-BY,Catalogue of Life,https://www.gbif.org/species/2430513
+euphlyctis_cyanophlyctis,Euphlyctis cyanophlyctis,GBIF_Backbone,vernacular_name,Cyan Five-fingered Frog,eng,CC-BY,Catalogue of Life,https://www.gbif.org/species/2430513
+euphlyctis_cyanophlyctis,Euphlyctis cyanophlyctis,GBIF_Backbone,vernacular_name,Green Stream Frog,eng,CC-BY,Catalogue of Life,https://www.gbif.org/species/2430513
+euphlyctis_cyanophlyctis,Euphlyctis cyanophlyctis,GBIF_Backbone,vernacular_name,Green Wart Frog,eng,CC-BY,Catalogue of Life,https://www.gbif.org/species/2430513
+euphlyctis_cyanophlyctis,Euphlyctis cyanophlyctis,GBIF_Backbone,vernacular_name,Indian Skipper Frog,eng,CC-BY,Catalogue of Life,https://www.gbif.org/species/2430513
+euphlyctis_cyanophlyctis,Euphlyctis cyanophlyctis,GBIF_Backbone,vernacular_name,Indian Skipping Frog,eng,CC-BY,Catalogue of Life,https://www.gbif.org/species/2430513
+euphlyctis_cyanophlyctis,Euphlyctis cyanophlyctis,GBIF_Backbone,vernacular_name,Mudigere Skipper Frog,eng,CC-BY,Catalogue of Life,https://www.gbif.org/species/2430513
+euphlyctis_cyanophlyctis,Euphlyctis cyanophlyctis,GBIF_Backbone,vernacular_name,Seistan Skittering Frog,eng,CC-BY,Catalogue of Life,https://www.gbif.org/species/2430513
+euphlyctis_cyanophlyctis,Euphlyctis cyanophlyctis,GBIF_Backbone,vernacular_name,Skettering Frog,eng,CC-BY,Catalogue of Life,https://www.gbif.org/species/2430513
+euphlyctis_cyanophlyctis,Euphlyctis cyanophlyctis,GBIF_Backbone,vernacular_name,Skipper Frog,eng,CC-BY,Catalogue of Life,https://www.gbif.org/species/2430513
+euphlyctis_cyanophlyctis,Euphlyctis cyanophlyctis,GBIF_Backbone,vernacular_name,Skipping Frog,eng,CC-BY,Catalogue of Life,https://www.gbif.org/species/2430513
+euphlyctis_cyanophlyctis,Euphlyctis cyanophlyctis,GBIF_Backbone,vernacular_name,Skittering Frog,eng,CC-BY,Catalogue of Life,https://www.gbif.org/species/2430513
+euphlyctis_cyanophlyctis,Euphlyctis cyanophlyctis,GBIF_Backbone,vernacular_name,Small Spotted Frog,eng,CC-BY,Catalogue of Life,https://www.gbif.org/species/2430513
+euphlyctis_cyanophlyctis,Euphlyctis cyanophlyctis,GBIF_Backbone,vernacular_name,Spiny Skittering Frog,eng,CC-BY,Catalogue of Life,https://www.gbif.org/species/2430513
+euphlyctis_cyanophlyctis,Euphlyctis cyanophlyctis,GBIF_Backbone,vernacular_name,Studded Frog,eng,CC-BY,Catalogue of Life,https://www.gbif.org/species/2430513
+euphlyctis_cyanophlyctis,Euphlyctis cyanophlyctis,GBIF_Backbone,vernacular_name,Water Skipper,eng,CC-BY,Catalogue of Life,https://www.gbif.org/species/2430513
+euphlyctis_cyanophlyctis,Euphlyctis cyanophlyctis,GBIF_Backbone,vernacular_name,Water Skipping Frog,eng,CC-BY,Catalogue of Life,https://www.gbif.org/species/2430513
+euphlyctis_cyanophlyctis,Euphlyctis cyanophlyctis,GBIF_Backbone,synonym,"Bufo cyanophlyctis (Schneider, 1799)",la,CC-BY,GBIF Backbone Taxonomy,https://www.gbif.org/species/2430513
+euphlyctis_cyanophlyctis,Euphlyctis cyanophlyctis,GBIF_Backbone,synonym,"Bufo cyanophlyetis (Schneider, 1799)",la,CC-BY,GBIF Backbone Taxonomy,https://www.gbif.org/species/2430513
+euphlyctis_cyanophlyctis,Euphlyctis cyanophlyctis,GBIF_Backbone,synonym,"Bufo cyanoplyetis (Schneider, 1799)",la,CC-BY,GBIF Backbone Taxonomy,https://www.gbif.org/species/2430513
+euphlyctis_cyanophlyctis,Euphlyctis cyanophlyctis,GBIF_Backbone,synonym,"Dicroglossus adolfi Günther, 1860",la,CC-BY,GBIF Backbone Taxonomy,https://www.gbif.org/species/2430513
+euphlyctis_cyanophlyctis,Euphlyctis cyanophlyctis,GBIF_Backbone,synonym,"Dicroglossus cyanophlyctis (Schneider, 1799)",la,CC-BY,GBIF Backbone Taxonomy,https://www.gbif.org/species/2430513
+euphlyctis_cyanophlyctis,Euphlyctis cyanophlyctis,GBIF_Backbone,synonym,Euphlyctis cyanophlyctis cyanophlyctis,la,CC-BY,GBIF Backbone Taxonomy,https://www.gbif.org/species/2430513
+euphlyctis_cyanophlyctis,Euphlyctis cyanophlyctis,GBIF_Backbone,synonym,"Euphlyctis cyanophlyctis microspinulata Khan, 1997",la,CC-BY,GBIF Backbone Taxonomy,https://www.gbif.org/species/2430513
+euphlyctis_cyanophlyctis,Euphlyctis cyanophlyctis,GBIF_Backbone,synonym,"Euphlyctis cyanophlyctis seistanica (Nikolskii, 1899)",la,CC-BY,GBIF Backbone Taxonomy,https://www.gbif.org/species/2430513
+euphlyctis_cyanophlyctis,Euphlyctis cyanophlyctis,GBIF_Backbone,synonym,"Euphlyctis leschenaultii (Duméril & Bibron, 1841)",la,CC-BY,GBIF Backbone Taxonomy,https://www.gbif.org/species/2430513
+euphlyctis_cyanophlyctis,Euphlyctis cyanophlyctis,GBIF_Backbone,synonym,"Occidozyga cyanophlyctis (Schneider, 1799)",la,CC-BY,GBIF Backbone Taxonomy,https://www.gbif.org/species/2430513
+euphlyctis_cyanophlyctis,Euphlyctis cyanophlyctis,GBIF_Backbone,synonym,"Rana bengalensis Gray, 1830",la,CC-BY,GBIF Backbone Taxonomy,https://www.gbif.org/species/2430513
+euphlyctis_cyanophlyctis,Euphlyctis cyanophlyctis,GBIF_Backbone,synonym,"Rana benghalensis Gray, 1830",la,CC-BY,GBIF Backbone Taxonomy,https://www.gbif.org/species/2430513
+euphlyctis_cyanophlyctis,Euphlyctis cyanophlyctis,GBIF_Backbone,synonym,"Rana cyanophlyctis Schneider, 1799",la,CC-BY,GBIF Backbone Taxonomy,https://www.gbif.org/species/2430513
+euphlyctis_cyanophlyctis,Euphlyctis cyanophlyctis,GBIF_Backbone,synonym,Rana cyanophlyctis cyanophlyctis,la,CC-BY,GBIF Backbone Taxonomy,https://www.gbif.org/species/2430513
+euphlyctis_cyanophlyctis,Euphlyctis cyanophlyctis,GBIF_Backbone,synonym,"Rana cyanophlyctis seistanica Nikolskii, 1899",la,CC-BY,GBIF Backbone Taxonomy,https://www.gbif.org/species/2430513
+euphlyctis_cyanophlyctis,Euphlyctis cyanophlyctis,GBIF_Backbone,synonym,"Rana cyanophlyetis Schneider, 1799",la,CC-BY,GBIF Backbone Taxonomy,https://www.gbif.org/species/2430513
+euphlyctis_cyanophlyctis,Euphlyctis cyanophlyctis,GBIF_Backbone,synonym,"Rana leschenaultii Duméril & Bibron, 1841",la,CC-BY,GBIF Backbone Taxonomy,https://www.gbif.org/species/2430513
+mallotus_philippensis,Mallotus philippensis,GBIF_Backbone,vernacular_name,Kamala tree,eng,CC-BY,"Global Register of Introduced and Invasive Species - Hawaii, United States (ver.2.0, 2022)",https://www.gbif.org/species/5378605
+mallotus_philippensis,Mallotus philippensis,GBIF_Backbone,vernacular_name,kamala,hin,CC-BY,Catalogue of Life,https://www.gbif.org/species/5378605
+mallotus_philippensis,Mallotus philippensis,GBIF_Backbone,vernacular_name,kamala,,CC-BY,Germplasm Resources Information Network (GRIN) Taxonomy,https://www.gbif.org/species/5378605
+mallotus_philippensis,Mallotus philippensis,GBIF_Backbone,vernacular_name,kamala-tree,eng,CC-BY,Germplasm Resources Information Network (GRIN) Taxonomy,https://www.gbif.org/species/5378605
+mallotus_philippensis,Mallotus philippensis,GBIF_Backbone,vernacular_name,kamala-tree,,CC-BY,NCBI Taxonomy,https://www.gbif.org/species/5378605
+mallotus_philippensis,Mallotus philippensis,GBIF_Backbone,vernacular_name,orange kamala,eng,CC-BY,Germplasm Resources Information Network (GRIN) Taxonomy,https://www.gbif.org/species/5378605
+mallotus_philippensis,Mallotus philippensis,GBIF_Backbone,vernacular_name,red kamala,eng,CC-BY,Germplasm Resources Information Network (GRIN) Taxonomy,https://www.gbif.org/species/5378605
+mallotus_philippensis,Mallotus philippensis,GBIF_Backbone,vernacular_name,कपिला,mar,CC-BY,Catalogue of Life,https://www.gbif.org/species/5378605
+mallotus_philippensis,Mallotus philippensis,GBIF_Backbone,vernacular_name,रोहिणी,hin,CC-BY,Catalogue of Life,https://www.gbif.org/species/5378605
+mallotus_philippensis,Mallotus philippensis,GBIF_Backbone,vernacular_name,കുങ്കുമപ്പൂമരം,mal,CC-BY,Catalogue of Life,https://www.gbif.org/species/5378605
+mallotus_philippensis,Mallotus philippensis,GBIF_Backbone,synonym,Aconceveibum trinerve Miq.,la,CC-BY,GBIF Backbone Taxonomy,https://www.gbif.org/species/5378605
+mallotus_philippensis,Mallotus philippensis,GBIF_Backbone,synonym,Copianthus indicus Hill,la,CC-BY,GBIF Backbone Taxonomy,https://www.gbif.org/species/5378605
+mallotus_philippensis,Mallotus philippensis,GBIF_Backbone,synonym,Croton coccineus Vahl,la,CC-BY,GBIF Backbone Taxonomy,https://www.gbif.org/species/5378605
+mallotus_philippensis,Mallotus philippensis,GBIF_Backbone,synonym,Croton distans Benth.,la,CC-BY,GBIF Backbone Taxonomy,https://www.gbif.org/species/5378605
+mallotus_philippensis,Mallotus philippensis,GBIF_Backbone,synonym,Croton distans Wall.,la,CC-BY,GBIF Backbone Taxonomy,https://www.gbif.org/species/5378605
+mallotus_philippensis,Mallotus philippensis,GBIF_Backbone,synonym,Croton montanus Willd.,la,CC-BY,GBIF Backbone Taxonomy,https://www.gbif.org/species/5378605
+mallotus_philippensis,Mallotus philippensis,GBIF_Backbone,synonym,Croton philippensis Lam.,la,CC-BY,GBIF Backbone Taxonomy,https://www.gbif.org/species/5378605
+mallotus_philippensis,Mallotus philippensis,GBIF_Backbone,synonym,Croton punctatus Retz.,la,CC-BY,GBIF Backbone Taxonomy,https://www.gbif.org/species/5378605
+mallotus_philippensis,Mallotus philippensis,GBIF_Backbone,synonym,Echinus philippensis (Lam.) Baill.,la,CC-BY,GBIF Backbone Taxonomy,https://www.gbif.org/species/5378605
+mallotus_philippensis,Mallotus philippensis,GBIF_Backbone,synonym,Echinus philippinensis Baill.,la,CC-BY,GBIF Backbone Taxonomy,https://www.gbif.org/species/5378605
+mallotus_philippensis,Mallotus philippensis,GBIF_Backbone,synonym,Euonymus hypoglaucus H.Lév.,la,CC-BY,GBIF Backbone Taxonomy,https://www.gbif.org/species/5378605
+mallotus_philippensis,Mallotus philippensis,GBIF_Backbone,synonym,Euonymus hypoleucus H.Lév.,la,CC-BY,GBIF Backbone Taxonomy,https://www.gbif.org/species/5378605
+mallotus_philippensis,Mallotus philippensis,GBIF_Backbone,synonym,Macaranga stricta (Rchb.f. & Zoll.) Müll.Arg.,la,CC-BY,GBIF Backbone Taxonomy,https://www.gbif.org/species/5378605
+mallotus_philippensis,Mallotus philippensis,GBIF_Backbone,synonym,Mallotus bicarpellatus T.Kuros.,la,CC-BY,GBIF Backbone Taxonomy,https://www.gbif.org/species/5378605
+mallotus_philippensis,Mallotus philippensis,GBIF_Backbone,synonym,Mallotus philippensis subsp. reticulatus (Dunn) F.P.Metcalf,la,CC-BY,GBIF Backbone Taxonomy,https://www.gbif.org/species/5378605
+mallotus_philippensis,Mallotus philippensis,GBIF_Backbone,synonym,Mallotus philippensis subsp. tomentosus Gamble,la,CC-BY,GBIF Backbone Taxonomy,https://www.gbif.org/species/5378605
+mallotus_philippensis,Mallotus philippensis,GBIF_Backbone,synonym,Mallotus philippensis var. microphyllus Müll.Arg.,la,CC-BY,GBIF Backbone Taxonomy,https://www.gbif.org/species/5378605
+mallotus_philippensis,Mallotus philippensis,GBIF_Backbone,synonym,Mallotus philippensis var. philippensis,la,CC-BY,GBIF Backbone Taxonomy,https://www.gbif.org/species/5378605
+mallotus_philippensis,Mallotus philippensis,GBIF_Backbone,synonym,Mallotus philippensis var. reticulatus (Dunn) F.P.Metcalf,la,CC-BY,GBIF Backbone Taxonomy,https://www.gbif.org/species/5378605
+mallotus_philippensis,Mallotus philippensis,GBIF_Backbone,synonym,Mallotus philippensis var. tomentosus Gamble,la,CC-BY,GBIF Backbone Taxonomy,https://www.gbif.org/species/5378605
+mallotus_philippensis,Mallotus philippensis,GBIF_Backbone,synonym,Mallotus philippinensis var. reticulatus (Dunn) F.P.Metcalf,la,CC-BY,GBIF Backbone Taxonomy,https://www.gbif.org/species/5378605
+mallotus_philippensis,Mallotus philippensis,GBIF_Backbone,synonym,Mallotus reticulatus Dunn,la,CC-BY,GBIF Backbone Taxonomy,https://www.gbif.org/species/5378605
+mallotus_philippensis,Mallotus philippensis,GBIF_Backbone,synonym,Mappa stricta Rchb.f. & Zoll.,la,CC-BY,GBIF Backbone Taxonomy,https://www.gbif.org/species/5378605
+mallotus_philippensis,Mallotus philippensis,GBIF_Backbone,synonym,Rottlera affinis Hassk.,la,CC-BY,GBIF Backbone Taxonomy,https://www.gbif.org/species/5378605
+mallotus_philippensis,Mallotus philippensis,GBIF_Backbone,synonym,Rottlera aurantiaca Hook. & Arn.,la,CC-BY,GBIF Backbone Taxonomy,https://www.gbif.org/species/5378605
+mallotus_philippensis,Mallotus philippensis,GBIF_Backbone,synonym,Rottlera philippensis (Lam.) Scheff.,la,CC-BY,GBIF Backbone Taxonomy,https://www.gbif.org/species/5378605
+mallotus_philippensis,Mallotus philippensis,GBIF_Backbone,synonym,Rottlera tinctoria Roxb.,la,CC-BY,GBIF Backbone Taxonomy,https://www.gbif.org/species/5378605
+mallotus_philippensis,Mallotus philippensis,GBIF_Backbone,synonym,Rottlera tinctoria subsp. monstruosa Ham.,la,CC-BY,GBIF Backbone Taxonomy,https://www.gbif.org/species/5378605
+mallotus_philippensis,Mallotus philippensis,GBIF_Backbone,synonym,Rottlera tinctoria subsp. monstruosa Ham. ex Dillwyn,la,CC-BY,GBIF Backbone Taxonomy,https://www.gbif.org/species/5378605
+mallotus_philippensis,Mallotus philippensis,GBIF_Backbone,synonym,Rottlera tinctoria var. monstruosa Ham.,la,CC-BY,GBIF Backbone Taxonomy,https://www.gbif.org/species/5378605
+mallotus_philippensis,Mallotus philippensis,GBIF_Backbone,synonym,Rottlera tinctoria var. monstruosa Ham. ex Dillwyn,la,CC-BY,GBIF Backbone Taxonomy,https://www.gbif.org/species/5378605
+mallotus_philippensis,Mallotus philippensis,GBIF_Backbone,synonym,Tanarius strictus (Rchb.f. & Zoll.) Kuntze,la,CC-BY,GBIF Backbone Taxonomy,https://www.gbif.org/species/5378605
+calotropis_gigantea,Calotropis gigantea,GBIF_Backbone,vernacular_name,Crown Milkweed,eng,CC-BY,Catalogue of Life,https://www.gbif.org/species/3579089
+calotropis_gigantea,Calotropis gigantea,GBIF_Backbone,vernacular_name,Crown flower,eng,CC-BY,"Global Register of Introduced and Invasive Species - Hawaii, United States (ver.2.0, 2022)",https://www.gbif.org/species/3579089
+calotropis_gigantea,Calotropis gigantea,GBIF_Backbone,vernacular_name,Giant Milk Weed,eng,CC-BY,Catalogue of Life,https://www.gbif.org/species/3579089
+calotropis_gigantea,Calotropis gigantea,GBIF_Backbone,vernacular_name,Giant Milkweed,eng,CC-BY,TAXREF,https://www.gbif.org/species/3579089
+calotropis_gigantea,Calotropis gigantea,GBIF_Backbone,vernacular_name,bowstring hemp,,CC-BY,NCBI Taxonomy,https://www.gbif.org/species/3579089
+calotropis_gigantea,Calotropis gigantea,GBIF_Backbone,vernacular_name,bowstring-hemp,eng,CC-BY,Catalogue of Life,https://www.gbif.org/species/3579089
+calotropis_gigantea,Calotropis gigantea,GBIF_Backbone,vernacular_name,crownflower,eng,CC-BY,Germplasm Resources Information Network (GRIN) Taxonomy,https://www.gbif.org/species/3579089
+calotropis_gigantea,Calotropis gigantea,GBIF_Backbone,vernacular_name,crownplant,eng,CC-BY,Catalogue of Life,https://www.gbif.org/species/3579089
+calotropis_gigantea,Calotropis gigantea,GBIF_Backbone,vernacular_name,giant milkwood,eng,CC-BY,Germplasm Resources Information Network (GRIN) Taxonomy,https://www.gbif.org/species/3579089
+calotropis_gigantea,Calotropis gigantea,GBIF_Backbone,vernacular_name,giant-milkweed,eng,CC-BY,Catalogue of Life,https://www.gbif.org/species/3579089
+calotropis_gigantea,Calotropis gigantea,GBIF_Backbone,vernacular_name,madar,,CC-BY,NCBI Taxonomy,https://www.gbif.org/species/3579089
+calotropis_gigantea,Calotropis gigantea,GBIF_Backbone,vernacular_name,madar,hin,CC-BY,Catalogue of Life,https://www.gbif.org/species/3579089
+calotropis_gigantea,Calotropis gigantea,GBIF_Backbone,vernacular_name,mudar,,CC-BY,NCBI Taxonomy,https://www.gbif.org/species/3579089
+calotropis_gigantea,Calotropis gigantea,GBIF_Backbone,vernacular_name,अर्क,hin,CC-BY,Catalogue of Life,https://www.gbif.org/species/3579089
+calotropis_gigantea,Calotropis gigantea,GBIF_Backbone,vernacular_name,मंदार,mar,CC-BY,Catalogue of Life,https://www.gbif.org/species/3579089
+calotropis_gigantea,Calotropis gigantea,GBIF_Backbone,vernacular_name,मदार,hin,CC-BY,Catalogue of Life,https://www.gbif.org/species/3579089
+calotropis_gigantea,Calotropis gigantea,GBIF_Backbone,vernacular_name,सफ़ेद आंक,hin,CC-BY,Catalogue of Life,https://www.gbif.org/species/3579089
+calotropis_gigantea,Calotropis gigantea,GBIF_Backbone,vernacular_name,ஏருக்கு,tam,CC-BY,Catalogue of Life,https://www.gbif.org/species/3579089
+calotropis_gigantea,Calotropis gigantea,GBIF_Backbone,vernacular_name,ಎಕ,kan,CC-BY,Catalogue of Life,https://www.gbif.org/species/3579089
+calotropis_gigantea,Calotropis gigantea,GBIF_Backbone,vernacular_name,എരുക്ക്,mal,CC-BY,Catalogue of Life,https://www.gbif.org/species/3579089
+calotropis_gigantea,Calotropis gigantea,GBIF_Backbone,vernacular_name,ᱟᱠᱟᱣᱱᱟ,,CC-BY,Catalogue of Life,https://www.gbif.org/species/3579089
+calotropis_gigantea,Calotropis gigantea,GBIF_Backbone,synonym,Asclepias argentata Noronha,la,CC-BY,GBIF Backbone Taxonomy,https://www.gbif.org/species/3579089
+calotropis_gigantea,Calotropis gigantea,GBIF_Backbone,synonym,Asclepias gigantea L.,la,CC-BY,GBIF Backbone Taxonomy,https://www.gbif.org/species/3579089
+calotropis_gigantea,Calotropis gigantea,GBIF_Backbone,synonym,Calotropis gigantea (L.) Dryand.,la,CC-BY,GBIF Backbone Taxonomy,https://www.gbif.org/species/3579089
+calotropis_gigantea,Calotropis gigantea,GBIF_Backbone,synonym,Calotropis gigantea (L.) R.Br.,la,CC-BY,GBIF Backbone Taxonomy,https://www.gbif.org/species/3579089
+calotropis_gigantea,Calotropis gigantea,GBIF_Backbone,synonym,Calotropis gigantea (L.) R.Br. ex Schult.,la,CC-BY,GBIF Backbone Taxonomy,https://www.gbif.org/species/3579089
+calotropis_gigantea,Calotropis gigantea,GBIF_Backbone,synonym,Madorius giganteus (L.) Kuntze,la,CC-BY,GBIF Backbone Taxonomy,https://www.gbif.org/species/3579089
+calotropis_gigantea,Calotropis gigantea,GBIF_Backbone,synonym,Periploca chinensis Decne.,la,CC-BY,GBIF Backbone Taxonomy,https://www.gbif.org/species/3579089
+calotropis_gigantea,Calotropis gigantea,GBIF_Backbone,synonym,Periploca cochinchinensis Lour.,la,CC-BY,GBIF Backbone Taxonomy,https://www.gbif.org/species/3579089
+calotropis_gigantea,Calotropis gigantea,GBIF_Backbone,synonym,Streptocaulon cochinchinense (Lour.) G.Don,la,CC-BY,GBIF Backbone Taxonomy,https://www.gbif.org/species/3579089
+hibiscus_rosa_sinensis,Hibiscus rosa-sinensis,GBIF_Backbone,vernacular_name,Bunga Pucuk,,CC-BY,Catalogue of Life,https://www.gbif.org/species/3152559
+hibiscus_rosa_sinensis,Hibiscus rosa-sinensis,GBIF_Backbone,vernacular_name,Bungo rayo,,CC-BY,Catalogue of Life,https://www.gbif.org/species/3152559
+hibiscus_rosa_sinensis,Hibiscus rosa-sinensis,GBIF_Backbone,vernacular_name,China-rose,eng,CC-BY,Catalogue of Life,https://www.gbif.org/species/3152559
+hibiscus_rosa_sinensis,Hibiscus rosa-sinensis,GBIF_Backbone,vernacular_name,Chinese Hibiscus,eng,CC-BY,TAXREF,https://www.gbif.org/species/3152559
+hibiscus_rosa_sinensis,Hibiscus rosa-sinensis,GBIF_Backbone,vernacular_name,Chinese hibiscus,,CC-BY,NCBI Taxonomy,https://www.gbif.org/species/3152559
+hibiscus_rosa_sinensis,Hibiscus rosa-sinensis,GBIF_Backbone,vernacular_name,Chinska róžowa popla,,CC-BY,Catalogue of Life,https://www.gbif.org/species/3152559
+hibiscus_rosa_sinensis,Hibiscus rosa-sinensis,GBIF_Backbone,vernacular_name,Foulaniouma,,CC-BY,TAXREF,https://www.gbif.org/species/3152559
+hibiscus_rosa_sinensis,Hibiscus rosa-sinensis,GBIF_Backbone,vernacular_name,Hawaiian hibiscus,eng,CC-BY,Germplasm Resources Information Network (GRIN) Taxonomy,https://www.gbif.org/species/3152559
+hibiscus_rosa_sinensis,Hibiscus rosa-sinensis,GBIF_Backbone,vernacular_name,Hibiscus,eng,CC-BY,Catalogue of Life,https://www.gbif.org/species/3152559
+hibiscus_rosa_sinensis,Hibiscus rosa-sinensis,GBIF_Backbone,vernacular_name,Rojo,,CC-BY,Especies forestales que ofrecen productos no maderables en la jurisdicción de CORPOCHIVOR (Boyacá-Colombia),https://www.gbif.org/species/3152559
+hibiscus_rosa_sinensis,Hibiscus rosa-sinensis,GBIF_Backbone,vernacular_name,Sari kafé mafeiki,,CC-BY,TAXREF,https://www.gbif.org/species/3152559
+hibiscus_rosa_sinensis,Hibiscus rosa-sinensis,GBIF_Backbone,vernacular_name,Shoeblackplant,eng,CC-BY,"Global Register of Introduced and Invasive Species - United States (Contiguous) (ver.2.0, 2022)",https://www.gbif.org/species/3152559
+hibiscus_rosa_sinensis,Hibiscus rosa-sinensis,GBIF_Backbone,vernacular_name,Shoeblackplant (EN); Cucarda,,CC-BY,Catalogue of Life,https://www.gbif.org/species/3152559
+hibiscus_rosa_sinensis,Hibiscus rosa-sinensis,GBIF_Backbone,vernacular_name,koute,,CC-BY,TAXREF,https://www.gbif.org/species/3152559
+hibiscus_rosa_sinensis,Hibiscus rosa-sinensis,GBIF_Backbone,vernacular_name,"koute, koute ènana",,CC-BY,TAXREF,https://www.gbif.org/species/3152559
+hibiscus_rosa_sinensis,Hibiscus rosa-sinensis,GBIF_Backbone,vernacular_name,pedro segundo (ES),,CC-BY,Catalogue of Life,https://www.gbif.org/species/3152559
+hibiscus_rosa_sinensis,Hibiscus rosa-sinensis,GBIF_Backbone,vernacular_name,rose-of-China,eng,CC-BY,Germplasm Resources Information Network (GRIN) Taxonomy,https://www.gbif.org/species/3152559
+hibiscus_rosa_sinensis,Hibiscus rosa-sinensis,GBIF_Backbone,vernacular_name,rose-of-China,,CC-BY,NCBI Taxonomy,https://www.gbif.org/species/3152559
+hibiscus_rosa_sinensis,Hibiscus rosa-sinensis,GBIF_Backbone,vernacular_name,shoe-black plant,eng,CC-BY,Integrated Taxonomic Information System (ITIS),https://www.gbif.org/species/3152559
+hibiscus_rosa_sinensis,Hibiscus rosa-sinensis,GBIF_Backbone,vernacular_name,shoebackplant,,CC-BY,NCBI Taxonomy,https://www.gbif.org/species/3152559
+hibiscus_rosa_sinensis,Hibiscus rosa-sinensis,GBIF_Backbone,vernacular_name,"òute, koute, òute ènata",,CC-BY,TAXREF,https://www.gbif.org/species/3152559
+hibiscus_rosa_sinensis,Hibiscus rosa-sinensis,GBIF_Backbone,vernacular_name,गुड़हल,hin,CC-BY,Catalogue of Life,https://www.gbif.org/species/3152559
+hibiscus_rosa_sinensis,Hibiscus rosa-sinensis,GBIF_Backbone,vernacular_name,जास्वंद,mar,CC-BY,Catalogue of Life,https://www.gbif.org/species/3152559
+hibiscus_rosa_sinensis,Hibiscus rosa-sinensis,GBIF_Backbone,vernacular_name,செம்பருத்தி,tam,CC-BY,Catalogue of Life,https://www.gbif.org/species/3152559
+hibiscus_rosa_sinensis,Hibiscus rosa-sinensis,GBIF_Backbone,vernacular_name,ದಾಸವಾಳೆ,kan,CC-BY,Catalogue of Life,https://www.gbif.org/species/3152559
+hibiscus_rosa_sinensis,Hibiscus rosa-sinensis,GBIF_Backbone,vernacular_name,ചെമ്പരത്തി,mal,CC-BY,Catalogue of Life,https://www.gbif.org/species/3152559
+hibiscus_rosa_sinensis,Hibiscus rosa-sinensis,GBIF_Backbone,vernacular_name,’aute,,CC-BY,TAXREF,https://www.gbif.org/species/3152559
+hibiscus_rosa_sinensis,Hibiscus rosa-sinensis,GBIF_Backbone,vernacular_name,"’aute, pareava, pareava ’umu’umu, ’aute ra’au",,CC-BY,TAXREF,https://www.gbif.org/species/3152559
+hibiscus_rosa_sinensis,Hibiscus rosa-sinensis,GBIF_Backbone,synonym,"Hibiscus androphoro-petaloides Pancher ex Fosberg, 1997",la,CC-BY,GBIF Backbone Taxonomy,https://www.gbif.org/species/3152559
+hibiscus_rosa_sinensis,Hibiscus rosa-sinensis,GBIF_Backbone,synonym,Hibiscus androphoropetaloides Pancher,la,CC-BY,GBIF Backbone Taxonomy,https://www.gbif.org/species/3152559
+hibiscus_rosa_sinensis,Hibiscus rosa-sinensis,GBIF_Backbone,synonym,Hibiscus arnottii Griff.,la,CC-BY,GBIF Backbone Taxonomy,https://www.gbif.org/species/3152559
+hibiscus_rosa_sinensis,Hibiscus rosa-sinensis,GBIF_Backbone,synonym,Hibiscus arnottii Griff. ex Mast,la,CC-BY,GBIF Backbone Taxonomy,https://www.gbif.org/species/3152559
+hibiscus_rosa_sinensis,Hibiscus rosa-sinensis,GBIF_Backbone,synonym,Hibiscus carminata-perfecta W.Bull,la,CC-BY,GBIF Backbone Taxonomy,https://www.gbif.org/species/3152559
+hibiscus_rosa_sinensis,Hibiscus rosa-sinensis,GBIF_Backbone,synonym,Hibiscus colleri Anon.,la,CC-BY,GBIF Backbone Taxonomy,https://www.gbif.org/species/3152559
+hibiscus_rosa_sinensis,Hibiscus rosa-sinensis,GBIF_Backbone,synonym,Hibiscus denisonii Burb.,la,CC-BY,GBIF Backbone Taxonomy,https://www.gbif.org/species/3152559
+hibiscus_rosa_sinensis,Hibiscus rosa-sinensis,GBIF_Backbone,synonym,Hibiscus festalis Salisb.,la,CC-BY,GBIF Backbone Taxonomy,https://www.gbif.org/species/3152559
+hibiscus_rosa_sinensis,Hibiscus rosa-sinensis,GBIF_Backbone,synonym,Hibiscus festivalis Salisb.,la,CC-BY,GBIF Backbone Taxonomy,https://www.gbif.org/species/3152559
+hibiscus_rosa_sinensis,Hibiscus rosa-sinensis,GBIF_Backbone,synonym,Hibiscus fulgens W.Baxter,la,CC-BY,GBIF Backbone Taxonomy,https://www.gbif.org/species/3152559
+hibiscus_rosa_sinensis,Hibiscus rosa-sinensis,GBIF_Backbone,synonym,Hibiscus fulgidus W.Bull,la,CC-BY,GBIF Backbone Taxonomy,https://www.gbif.org/species/3152559
+hibiscus_rosa_sinensis,Hibiscus rosa-sinensis,GBIF_Backbone,synonym,Hibiscus javanicus Mill.,la,CC-BY,GBIF Backbone Taxonomy,https://www.gbif.org/species/3152559
+hibiscus_rosa_sinensis,Hibiscus rosa-sinensis,GBIF_Backbone,synonym,Hibiscus liliiflorus Griff.,la,CC-BY,GBIF Backbone Taxonomy,https://www.gbif.org/species/3152559
+hibiscus_rosa_sinensis,Hibiscus rosa-sinensis,GBIF_Backbone,synonym,Hibiscus liliiflorus Griff. ex Mast.,la,CC-BY,GBIF Backbone Taxonomy,https://www.gbif.org/species/3152559
+hibiscus_rosa_sinensis,Hibiscus rosa-sinensis,GBIF_Backbone,synonym,Hibiscus metallicus B.S.Williams,la,CC-BY,GBIF Backbone Taxonomy,https://www.gbif.org/species/3152559
+hibiscus_rosa_sinensis,Hibiscus rosa-sinensis,GBIF_Backbone,synonym,Hibiscus miniatus-semiplenus W.Bull,la,CC-BY,GBIF Backbone Taxonomy,https://www.gbif.org/species/3152559
+hibiscus_rosa_sinensis,Hibiscus rosa-sinensis,GBIF_Backbone,synonym,Hibiscus rosa-sinensis subsp. albo-pleno J.Harrison,la,CC-BY,GBIF Backbone Taxonomy,https://www.gbif.org/species/3152559
+hibiscus_rosa_sinensis,Hibiscus rosa-sinensis,GBIF_Backbone,synonym,Hibiscus rosa-sinensis subsp. albovariegatus Meehan,la,CC-BY,GBIF Backbone Taxonomy,https://www.gbif.org/species/3152559
+hibiscus_rosa_sinensis,Hibiscus rosa-sinensis,GBIF_Backbone,synonym,Hibiscus rosa-sinensis subsp. aurantia-pleno J.Harrison,la,CC-BY,GBIF Backbone Taxonomy,https://www.gbif.org/species/3152559
+hibiscus_rosa_sinensis,Hibiscus rosa-sinensis,GBIF_Backbone,synonym,Hibiscus rosa-sinensis subsp. carminata-perfecta Meehan,la,CC-BY,GBIF Backbone Taxonomy,https://www.gbif.org/species/3152559
+hibiscus_rosa_sinensis,Hibiscus rosa-sinensis,GBIF_Backbone,synonym,Hibiscus rosa-sinensis subsp. colleri Van Houtte,la,CC-BY,GBIF Backbone Taxonomy,https://www.gbif.org/species/3152559
+hibiscus_rosa_sinensis,Hibiscus rosa-sinensis,GBIF_Backbone,synonym,Hibiscus rosa-sinensis subsp. flavus G.Lodd.,la,CC-BY,GBIF Backbone Taxonomy,https://www.gbif.org/species/3152559
+hibiscus_rosa_sinensis,Hibiscus rosa-sinensis,GBIF_Backbone,synonym,Hibiscus rosa-sinensis subsp. miniata-semiplenus Meehan,la,CC-BY,GBIF Backbone Taxonomy,https://www.gbif.org/species/3152559
+hibiscus_rosa_sinensis,Hibiscus rosa-sinensis,GBIF_Backbone,synonym,Hibiscus rosa-sinensis var. carnea-plenus Sweet,la,CC-BY,GBIF Backbone Taxonomy,https://www.gbif.org/species/3152559
+hibiscus_rosa_sinensis,Hibiscus rosa-sinensis,GBIF_Backbone,synonym,Hibiscus rosa-sinensis var. carneoplenus Sweet,la,CC-BY,GBIF Backbone Taxonomy,https://www.gbif.org/species/3152559
+hibiscus_rosa_sinensis,Hibiscus rosa-sinensis,GBIF_Backbone,synonym,Hibiscus rosa-sinensis var. flavoplenus Sweet,la,CC-BY,GBIF Backbone Taxonomy,https://www.gbif.org/species/3152559
+hibiscus_rosa_sinensis,Hibiscus rosa-sinensis,GBIF_Backbone,synonym,Hibiscus rosa-sinensis var. flore-pleno Seem.,la,CC-BY,GBIF Backbone Taxonomy,https://www.gbif.org/species/3152559
+hibiscus_rosa_sinensis,Hibiscus rosa-sinensis,GBIF_Backbone,synonym,Hibiscus rosa-sinensis var. floreplena Seem.,la,CC-BY,GBIF Backbone Taxonomy,https://www.gbif.org/species/3152559
+hibiscus_rosa_sinensis,Hibiscus rosa-sinensis,GBIF_Backbone,synonym,Hibiscus rosa-sinensis var. fulgidus W.Bull,la,CC-BY,GBIF Backbone Taxonomy,https://www.gbif.org/species/3152559
+hibiscus_rosa_sinensis,Hibiscus rosa-sinensis,GBIF_Backbone,synonym,Hibiscus rosa-sinensis var. genuinus Hochr.,la,CC-BY,GBIF Backbone Taxonomy,https://www.gbif.org/species/3152559
+hibiscus_rosa_sinensis,Hibiscus rosa-sinensis,GBIF_Backbone,synonym,Hibiscus rosa-sinensis var. kermesinus W.Bull,la,CC-BY,GBIF Backbone Taxonomy,https://www.gbif.org/species/3152559
+hibiscus_rosa_sinensis,Hibiscus rosa-sinensis,GBIF_Backbone,synonym,Hibiscus rosa-sinensis var. lucien-lindenii N.E.Br.,la,CC-BY,GBIF Backbone Taxonomy,https://www.gbif.org/species/3152559
+hibiscus_rosa_sinensis,Hibiscus rosa-sinensis,GBIF_Backbone,synonym,Hibiscus rosa-sinensis var. luteoplenus Sweet,la,CC-BY,GBIF Backbone Taxonomy,https://www.gbif.org/species/3152559
+hibiscus_rosa_sinensis,Hibiscus rosa-sinensis,GBIF_Backbone,synonym,Hibiscus rosa-sinensis var. magnificus Van Geert,la,CC-BY,GBIF Backbone Taxonomy,https://www.gbif.org/species/3152559
+hibiscus_rosa_sinensis,Hibiscus rosa-sinensis,GBIF_Backbone,synonym,Hibiscus rosa-sinensis var. rosa-sinensis,la,CC-BY,GBIF Backbone Taxonomy,https://www.gbif.org/species/3152559
+hibiscus_rosa_sinensis,Hibiscus rosa-sinensis,GBIF_Backbone,synonym,Hibiscus rosa-sinensis var. rubroplenus Sweet,la,CC-BY,GBIF Backbone Taxonomy,https://www.gbif.org/species/3152559
+hibiscus_rosa_sinensis,Hibiscus rosa-sinensis,GBIF_Backbone,synonym,Hibiscus rosa-sinensis var. variegatus Sweet,la,CC-BY,GBIF Backbone Taxonomy,https://www.gbif.org/species/3152559
+hibiscus_rosa_sinensis,Hibiscus rosa-sinensis,GBIF_Backbone,synonym,Hibiscus rosa-sinensis var. vivicans W.Bull,la,CC-BY,GBIF Backbone Taxonomy,https://www.gbif.org/species/3152559
+hibiscus_rosa_sinensis,Hibiscus rosa-sinensis,GBIF_Backbone,synonym,Hibiscus rosa-sinensis var. zebrinus Van Geert,la,CC-BY,GBIF Backbone Taxonomy,https://www.gbif.org/species/3152559
+hibiscus_rosa_sinensis,Hibiscus rosa-sinensis,GBIF_Backbone,synonym,Hibiscus rosiflorus Stokes,la,CC-BY,GBIF Backbone Taxonomy,https://www.gbif.org/species/3152559
+hibiscus_rosa_sinensis,Hibiscus rosa-sinensis,GBIF_Backbone,synonym,Hibiscus rosiflorus var. plenus Stokes,la,CC-BY,GBIF Backbone Taxonomy,https://www.gbif.org/species/3152559
+hibiscus_rosa_sinensis,Hibiscus rosa-sinensis,GBIF_Backbone,synonym,Hibiscus rosiflorus var. simplex Stokes,la,CC-BY,GBIF Backbone Taxonomy,https://www.gbif.org/species/3152559
+hibiscus_rosa_sinensis,Hibiscus rosa-sinensis,GBIF_Backbone,synonym,Hibiscus sinensis subsp. grandiflorus Hovey,la,CC-BY,GBIF Backbone Taxonomy,https://www.gbif.org/species/3152559
+hibiscus_rosa_sinensis,Hibiscus rosa-sinensis,GBIF_Backbone,synonym,Hibiscus storckii Seem.,la,CC-BY,GBIF Backbone Taxonomy,https://www.gbif.org/species/3152559
+hibiscus_rosa_sinensis,Hibiscus rosa-sinensis,GBIF_Backbone,synonym,Hibiscus tricolor Denham,la,CC-BY,GBIF Backbone Taxonomy,https://www.gbif.org/species/3152559
+asystasia_gangetica,Asystasia gangetica,GBIF_Backbone,vernacular_name,Asian Coromandel,eng,CC-BY,Catalogue of Life,https://www.gbif.org/species/3173254
+asystasia_gangetica,Asystasia gangetica,GBIF_Backbone,vernacular_name,Asystasia,eng,CC-BY,Catalogue of Life,https://www.gbif.org/species/3173254
+asystasia_gangetica,Asystasia gangetica,GBIF_Backbone,vernacular_name,Chinese violet,eng,CC-BY,Integrated Taxonomic Information System (ITIS),https://www.gbif.org/species/3173254
+asystasia_gangetica,Asystasia gangetica,GBIF_Backbone,vernacular_name,Chinese violet,,CC-BY,Catalogue of Life,https://www.gbif.org/species/3173254
+asystasia_gangetica,Asystasia gangetica,GBIF_Backbone,vernacular_name,"Chinese violet, Coromandel, Creeping foxglove, Ganges primrose, Asystasia",eng,CC-BY,TAXREF,https://www.gbif.org/species/3173254
+asystasia_gangetica,Asystasia gangetica,GBIF_Backbone,vernacular_name,Coromandel,,CC-BY,Catalogue of Life,https://www.gbif.org/species/3173254
+asystasia_gangetica,Asystasia gangetica,GBIF_Backbone,vernacular_name,Creeping Foxglove,eng,CC-BY,Catalogue of Life,https://www.gbif.org/species/3173254
+asystasia_gangetica,Asystasia gangetica,GBIF_Backbone,vernacular_name,Ganges primrose,eng,CC-BY,Integrated Taxonomic Information System (ITIS),https://www.gbif.org/species/3173254
+asystasia_gangetica,Asystasia gangetica,GBIF_Backbone,vernacular_name,Ganges primrose,,CC-BY,Global Invasive Species Database,https://www.gbif.org/species/3173254
+asystasia_gangetica,Asystasia gangetica,GBIF_Backbone,vernacular_name,"Nanatsi, Nanatsi malandi, Nanatsi vahi",,CC-BY,TAXREF,https://www.gbif.org/species/3173254
+asystasia_gangetica,Asystasia gangetica,GBIF_Backbone,vernacular_name,Philippine violet,,CC-BY,Global Invasive Species Database,https://www.gbif.org/species/3173254
+asystasia_gangetica,Asystasia gangetica,GBIF_Backbone,vernacular_name,Philippine violet,eng,CC-BY,Integrated Taxonomic Information System (ITIS),https://www.gbif.org/species/3173254
+asystasia_gangetica,Asystasia gangetica,GBIF_Backbone,vernacular_name,Primrose,eng,CC-BY,Catalogue of Life,https://www.gbif.org/species/3173254
+asystasia_gangetica,Asystasia gangetica,GBIF_Backbone,vernacular_name,herbe le rail,,CC-BY,Global Invasive Species Database,https://www.gbif.org/species/3173254
+asystasia_gangetica,Asystasia gangetica,GBIF_Backbone,vernacular_name,மெட்டிக்கீரை,tam,CC-BY,Catalogue of Life,https://www.gbif.org/species/3173254
+asystasia_gangetica,Asystasia gangetica,GBIF_Backbone,vernacular_name,ល.រងលរ,,CC-BY,"Checklist of extant species recorded in Keo Seima Wildlife Sanctuary, Cambodia",https://www.gbif.org/species/3173254
+asystasia_gangetica,Asystasia gangetica,GBIF_Backbone,synonym,Asyneuma coromandeliana (Nees),la,CC-BY,GBIF Backbone Taxonomy,https://www.gbif.org/species/3173254
+asystasia_gangetica,Asystasia gangetica,GBIF_Backbone,synonym,Asystasia comorensis var. humilis Nees,la,CC-BY,GBIF Backbone Taxonomy,https://www.gbif.org/species/3173254
+asystasia_gangetica,Asystasia gangetica,GBIF_Backbone,synonym,Asystasia coromandeliana Burkill & C.B.Clarke,la,CC-BY,GBIF Backbone Taxonomy,https://www.gbif.org/species/3173254
+asystasia_gangetica,Asystasia gangetica,GBIF_Backbone,synonym,Asystasia coromandeliana Nees,la,CC-BY,GBIF Backbone Taxonomy,https://www.gbif.org/species/3173254
+asystasia_gangetica,Asystasia gangetica,GBIF_Backbone,synonym,Asystasia gangetica subsp. gangetica,la,CC-BY,GBIF Backbone Taxonomy,https://www.gbif.org/species/3173254
+asystasia_gangetica,Asystasia gangetica,GBIF_Backbone,synonym,Asystasia gangetica var. mendeliana S.R.Kundu & Mahua Pal,la,CC-BY,GBIF Backbone Taxonomy,https://www.gbif.org/species/3173254
+asystasia_gangetica,Asystasia gangetica,GBIF_Backbone,synonym,Asystasia ledermannii Lindau,la,CC-BY,GBIF Backbone Taxonomy,https://www.gbif.org/species/3173254
+asystasia_gangetica,Asystasia gangetica,GBIF_Backbone,synonym,Asystasia plumbaginea Nees,la,CC-BY,GBIF Backbone Taxonomy,https://www.gbif.org/species/3173254
+asystasia_gangetica,Asystasia gangetica,GBIF_Backbone,synonym,Asystasia quarterna Nees,la,CC-BY,GBIF Backbone Taxonomy,https://www.gbif.org/species/3173254
+asystasia_gangetica,Asystasia gangetica,GBIF_Backbone,synonym,Asystasia quaterna Nees,la,CC-BY,GBIF Backbone Taxonomy,https://www.gbif.org/species/3173254
+asystasia_gangetica,Asystasia gangetica,GBIF_Backbone,synonym,Asystasia violacea Dalzell,la,CC-BY,GBIF Backbone Taxonomy,https://www.gbif.org/species/3173254
+asystasia_gangetica,Asystasia gangetica,GBIF_Backbone,synonym,Intrusaria bicolor Raf.,la,CC-BY,GBIF Backbone Taxonomy,https://www.gbif.org/species/3173254
+asystasia_gangetica,Asystasia gangetica,GBIF_Backbone,synonym,Justicia gangetica L.,la,CC-BY,GBIF Backbone Taxonomy,https://www.gbif.org/species/3173254
+asystasia_gangetica,Asystasia gangetica,GBIF_Backbone,synonym,Justicia plumbaginea Wall.,la,CC-BY,GBIF Backbone Taxonomy,https://www.gbif.org/species/3173254
+asystasia_gangetica,Asystasia gangetica,GBIF_Backbone,synonym,Ruellia coromandeliana Nees,la,CC-BY,GBIF Backbone Taxonomy,https://www.gbif.org/species/3173254
+asystasia_gangetica,Asystasia gangetica,GBIF_Backbone,synonym,Ruellia digitalis Burm.,la,CC-BY,GBIF Backbone Taxonomy,https://www.gbif.org/species/3173254
+asystasia_gangetica,Asystasia gangetica,GBIF_Backbone,synonym,Ruellia digitalis K.D.Koenig,la,CC-BY,GBIF Backbone Taxonomy,https://www.gbif.org/species/3173254
+asystasia_gangetica,Asystasia gangetica,GBIF_Backbone,synonym,Ruellia digitalis K.D.Koenig ex Spreng.,la,CC-BY,GBIF Backbone Taxonomy,https://www.gbif.org/species/3173254
+asystasia_gangetica,Asystasia gangetica,GBIF_Backbone,synonym,Ruellia filiformis B.Heyne,la,CC-BY,GBIF Backbone Taxonomy,https://www.gbif.org/species/3173254
+asystasia_gangetica,Asystasia gangetica,GBIF_Backbone,synonym,Ruellia filiformis B.Heyne ex Steud.,la,CC-BY,GBIF Backbone Taxonomy,https://www.gbif.org/species/3173254
+asystasia_gangetica,Asystasia gangetica,GBIF_Backbone,synonym,Ruellia filiformis Klein,la,CC-BY,GBIF Backbone Taxonomy,https://www.gbif.org/species/3173254
+asystasia_gangetica,Asystasia gangetica,GBIF_Backbone,synonym,Ruellia filiformis Klein ex Nees,la,CC-BY,GBIF Backbone Taxonomy,https://www.gbif.org/species/3173254
+asystasia_gangetica,Asystasia gangetica,GBIF_Backbone,synonym,Ruellia gangetica (L.) R.Br.,la,CC-BY,GBIF Backbone Taxonomy,https://www.gbif.org/species/3173254
+asystasia_gangetica,Asystasia gangetica,GBIF_Backbone,synonym,Ruellia nemoralis Vahl,la,CC-BY,GBIF Backbone Taxonomy,https://www.gbif.org/species/3173254
+asystasia_gangetica,Asystasia gangetica,GBIF_Backbone,synonym,Ruellia nemoralis Vahl ex Nees,la,CC-BY,GBIF Backbone Taxonomy,https://www.gbif.org/species/3173254
+asystasia_gangetica,Asystasia gangetica,GBIF_Backbone,synonym,Ruellia nemorum Russell,la,CC-BY,GBIF Backbone Taxonomy,https://www.gbif.org/species/3173254
+asystasia_gangetica,Asystasia gangetica,GBIF_Backbone,synonym,Ruellia nemorum Russell ex Wall.,la,CC-BY,GBIF Backbone Taxonomy,https://www.gbif.org/species/3173254
+asystasia_gangetica,Asystasia gangetica,GBIF_Backbone,synonym,Ruellia obliqua Wight,la,CC-BY,GBIF Backbone Taxonomy,https://www.gbif.org/species/3173254
+asystasia_gangetica,Asystasia gangetica,GBIF_Backbone,synonym,Ruellia obliqua Wight ex Wall.,la,CC-BY,GBIF Backbone Taxonomy,https://www.gbif.org/species/3173254
+asystasia_gangetica,Asystasia gangetica,GBIF_Backbone,synonym,Ruellia secunda Vahl,la,CC-BY,GBIF Backbone Taxonomy,https://www.gbif.org/species/3173254
+asystasia_gangetica,Asystasia gangetica,GBIF_Backbone,synonym,Ruellia umbrosa Wall.,la,CC-BY,GBIF Backbone Taxonomy,https://www.gbif.org/species/3173254
+asystasia_gangetica,Asystasia gangetica,GBIF_Backbone,synonym,Ruellia variabilis Macrae,la,CC-BY,GBIF Backbone Taxonomy,https://www.gbif.org/species/3173254
+asystasia_gangetica,Asystasia gangetica,GBIF_Backbone,synonym,Ruellia variabilis Macrae ex Nees,la,CC-BY,GBIF Backbone Taxonomy,https://www.gbif.org/species/3173254
+asystasia_gangetica,Asystasia gangetica,GBIF_Backbone,synonym,Ruellia zeylanica K.D.Koenig,la,CC-BY,GBIF Backbone Taxonomy,https://www.gbif.org/species/3173254
+asystasia_gangetica,Asystasia gangetica,GBIF_Backbone,synonym,Ruellia zeylanica K.D.Koenig ex Roxb.,la,CC-BY,GBIF Backbone Taxonomy,https://www.gbif.org/species/3173254

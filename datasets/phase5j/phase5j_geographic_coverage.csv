@@ -1,0 +1,10 @@
+collection,region_or_country,record_count,coverage_detail,domain_separation_note
+Phase 3 General Images,India / Western Ghats priority (mixed global),4245,"top=[('western_ghats;india;global', 3452), ('global', 558), ('india;global', 235)]; missing_latlon=0",Primary India/WG image collection
+Phase 5H WildINTEL Camera-Trap,Spain (Doñana National Park),100,"37.00915, -6.47822 (single deployment r0001-dona_0006, 2020-10-24..2020-11-15)",Strictly isolated from India/WG
+Phase 5F Poomale Camera-Trap Metadata,"India (Kodagu / Coorg, Western Ghats)",1650,"~12.2N, 75.6E (14/19 deployments & 1460/1650 rows fuzzed)",Metadata-only; sensitive coords masked
+Phase 5B Copernicus DEM GLO-90,India (Western Ghats: Nilgiris + Anamalai tiles),2,"N10E076 & N11E076 (76–77E, 10–12N)",Spatial context layer
+Phase 5B Hansen GFC lossyear/gain,India (Western Ghats tile 20N_070E),2,"70–80E, 10–20N (2000–2023)",Spatial context layer
+Phase 5B SoilGrids + NASA POWER,India (Nilgiris AOI + 16 WG stations),5,"Soil 76.2–77.0E, 11.0–11.6N; Climate 2020–2024 monthly",Environmental context
+Phase 5D JRC Global Surface Water,India (Western Ghats tile 70E_20N),1,"70–80E, 10–20N (1984–2021 occurrence)",Aquatic context
+Phase 5E ESA WorldCover + Hansen treecover2000,India (Nilgiris & Anamalai/Valparai analytical polygons),4,AOI_NILGIRIS_CORE & AOI_ANAMALAI_VALPARAI_CORE,Analytical polygons (NOT legal WDPA)
+Phase 3–3C Animal Audio,India + global museum recordings,106,"missing_geo=0/106, missing_date=6/106",Mixed geographic origin; filter by metadata before regional claims

@@ -1,0 +1,185 @@
+{
+  "schema_version": "5h.wildintel_ct.1",
+  "phase": "5H_controlled_wildintel_camera_trap_acquisition",
+  "generated_at_utc": "2026-12-21T07:26:57+00:00",
+  "dataset_id": "CT5G_HF_WILDINTEL_CAMTRAPDP",
+  "repo_id": "wildintelproject/wildintelcamtrapdp",
+  "pinned_commit_sha": "00444b77babb17c6255e4d3d3fa3b8df08d5524a",
+  "project_id": "34",
+  "project_title": "DONA_24",
+  "licence_verification": {
+    "verified": true,
+    "scopes": {
+      "data": {
+        "raw_name": "CC-BY-4.0",
+        "path": "https://creativecommons.org/licenses/by/4.0/",
+        "decision": "accepted",
+        "normalized": "CC-BY"
+      },
+      "media": {
+        "raw_name": "CC-BY-4.0",
+        "path": "https://creativecommons.org/licenses/by/4.0/",
+        "decision": "accepted",
+        "normalized": "CC-BY"
+      }
+    },
+    "project_id": "34",
+    "project_title": "DONA_24"
+  },
+  "metadata_checksums": {
+    "README.md": "verified_match",
+    "LICENSE": "verified_match",
+    "CITATION.cff": "verified_match",
+    "datapackage.json": "verified_match",
+    "metadata.json": "verified_match",
+    "deployments.csv": "verified_match",
+    "media.csv": "verified_match",
+    "observations.csv": "verified_match",
+    "checksums-sha256.txt": "not_listed_in_checksums"
+  },
+  "sampling_policy": {
+    "seed": 20261221,
+    "max_images": 100,
+    "strategy": "deterministic_stratified_round_robin_across_events_preferring_multi_individual_and_lighting_diversity",
+    "stratum_quotas": [
+      {
+        "observationType": "animal",
+        "scientificName": "Herpestes ichneumon",
+        "target": 1
+      },
+      {
+        "observationType": "animal",
+        "scientificName": "Dama dama",
+        "target": 2
+      },
+      {
+        "observationType": "animal",
+        "scientificName": "Lepus granatensis",
+        "target": 3
+      },
+      {
+        "observationType": "animal",
+        "scientificName": "",
+        "target": 5
+      },
+      {
+        "observationType": "animal",
+        "scientificName": "Cervus elaphus",
+        "target": 12
+      },
+      {
+        "observationType": "animal",
+        "scientificName": "Sus scrofa",
+        "target": 14
+      },
+      {
+        "observationType": "animal",
+        "scientificName": "Oryctolagus cuniculus",
+        "target": 15
+      },
+      {
+        "observationType": "animal",
+        "scientificName": "Cervidae",
+        "target": 12
+      },
+      {
+        "observationType": "animal",
+        "scientificName": "Leporidae",
+        "target": 16
+      },
+      {
+        "observationType": "blank",
+        "scientificName": "",
+        "target": 10
+      },
+      {
+        "observationType": "unknown",
+        "scientificName": "",
+        "target": 10
+      }
+    ]
+  },
+  "counts": {
+    "repo_total_public_jpegs": 999,
+    "selected": 100,
+    "downloaded_new": 100,
+    "skipped_existing_verified": 0,
+    "failed": 0,
+    "valid_jpegs": 100,
+    "invalid_jpegs": 0,
+    "upstream_sha256_verified": 100,
+    "exact_duplicates_within_batch": 0,
+    "cross_phase3_duplicates": 0,
+    "near_duplicate_pairs_dhash_le_6": 1638,
+    "near_duplicate_images_flagged": 87,
+    "distinct_events_sampled": 70,
+    "distinct_deployments": 1,
+    "species_level_taxa": 6,
+    "family_level_taxa": 2,
+    "videos_downloaded": 0,
+    "resizing_or_reencoding_performed": false
+  },
+  "storage": {
+    "images_bytes": 47408772,
+    "images_mb": 45.2125,
+    "metadata_bytes": 601954,
+    "metadata_mb": 0.5741,
+    "total_mb": 45.7866
+  },
+  "diversity": {
+    "utc_lighting_estimates": {
+      "daytime_estimate_utc": 20,
+      "twilight_estimate_utc": 11,
+      "night_estimate_utc": 69
+    },
+    "pixel_mode_estimates": {
+      "color_rgb": 28,
+      "likely_ir_monochrome": 72
+    },
+    "resolutions": {
+      "2400x1350": 100
+    },
+    "sample_date_range": [
+      "2020-10-24",
+      "2020-11-15"
+    ]
+  },
+  "metadata_completeness_of_selected": {
+    "mediaID": 100,
+    "observationID": 100,
+    "deploymentID": 100,
+    "locationID": 100,
+    "locationName": 100,
+    "latitude": 100,
+    "longitude": 100,
+    "eventID": 100,
+    "timestamp_utc": 100,
+    "observationType": 100,
+    "scientificName": 75,
+    "taxonID": 75,
+    "count": 90,
+    "classificationMethod": 100,
+    "classifiedBy": 100,
+    "classificationProbability": 90,
+    "cameraID": 0,
+    "cameraModel": 0,
+    "habitat": 0
+  },
+  "geographic_separation": {
+    "country": "Spain",
+    "location": "Doñana National Park",
+    "storage_root": "datasets/phase5h/camera_trap/wildintel_camtrapdp",
+    "mixed_with_india_wg": false,
+    "mixed_with_poomale": false
+  },
+  "homo_sapiens_note": "datapackage.json lists Homo sapiens at project taxonomic level, but 0 Homo sapiens rows appear in public observations.csv because non-public human records were redacted upstream (filePublic=true).",
+  "outputs": [
+    "datasets/phase5h/camera_trap/wildintel_camtrapdp/manifests/phase5h_acquisition_manifest.csv",
+    "datasets/phase5h/camera_trap/wildintel_camtrapdp/manifests/phase5h_image_validation.csv",
+    "datasets/phase5h/camera_trap/wildintel_camtrapdp/manifests/phase5h_licence_audit.csv",
+    "datasets/phase5h/camera_trap/wildintel_camtrapdp/manifests/phase5h_species_coverage.csv",
+    "datasets/phase5h/camera_trap/wildintel_camtrapdp/manifests/phase5h_geographic_coverage.csv",
+    "datasets/phase5h/camera_trap/wildintel_camtrapdp/reports/phase5h_acquisition_report.json",
+    "datasets/phase5h/camera_trap/wildintel_camtrapdp/reports/phase5h_acquisition_report.md"
+  ]
+}

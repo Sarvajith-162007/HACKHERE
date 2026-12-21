@@ -1,0 +1,19 @@
+animal_category,species_folder_name,scientific_name,common_name,existing_mp3,new_3d2_mp3,total_valid_mp3,total_original_recordings,has_mp3_coverage,total_mp3_mb,total_duration_minutes,coverage_note
+birds,Pavo_cristatus,Pavo cristatus,Indian Peafowl,18,0,18,18,yes,2.76,2.98,covered
+birds,Halcyon_smyrnensis,Halcyon smyrnensis,White-throated Kingfisher,42,0,42,42,yes,11.01,11.29,covered
+birds,Zosterops_palpebrosus,Zosterops palpebrosus,Indian White-eye,3,0,3,3,yes,0.51,0.54,covered
+insects,Jamides_celeno,Jamides celeno,Common Caerulean,0,0,0,0,no,0.00,0.00,No biological audio in iNat/GBIF/audioBlast/Wikimedia/Zenodo/Dryad (non-vocal Lepidoptera butterfly).
+insects,Leptosia_nina,Leptosia nina,Psyche,0,0,0,0,no,0.00,0.00,No biological audio in iNat/GBIF/audioBlast/Wikimedia/Zenodo/Dryad (non-vocal Lepidoptera butterfly).
+insects,Neptis_hylas,Neptis hylas,Common Sailor,0,0,0,0,no,0.00,0.00,No biological audio in iNat/GBIF/audioBlast/Wikimedia/Zenodo/Dryad (non-vocal Lepidoptera butterfly).
+mammals,Panthera_pardus,Panthera pardus,Leopard,16,0,16,16,yes,9.62,10.51,covered
+mammals,Axis_axis,Axis axis,Chital,2,0,2,2,yes,1.62,1.77,covered
+mammals,Macaca_radiata,Macaca radiata,Bonnet Macaque,2,0,2,2,yes,0.75,0.82,covered
+aquatic,Oreochromis_niloticus,Oreochromis niloticus,Nile Tilapia,0,0,0,0,no,0.00,0.00,"Only 1 iNat/GBIF sound exists (obs 229667253), excluded as CC-BY-NC 4.0."
+aquatic,Ocypode_ceratophthalmus,Ocypode ceratophthalmus,Horned Ghost Crab,0,0,0,0,no,0.00,0.00,No open-licence biological audio found across checked repos & verified synonyms.
+aquatic,Etroplus_suratensis,Etroplus suratensis,Pearlspot,0,0,0,0,no,0.00,0.00,No open-licence biological audio found across checked repos & verified synonyms.
+reptiles,Calotes_versicolor,Calotes versicolor,Oriental Garden Lizard,0,0,0,0,no,0.00,0.00,"Only Wikimedia hit was French spoken pronunciation (File:Fr-Calotes versicolor.ogg), rejected."
+reptiles,Calotes_calotes,Calotes calotes,Common Green Forest Lizard,0,0,0,0,no,0.00,0.00,No open-licence biological audio found across checked repos & verified synonyms.
+reptiles,Varanus_bengalensis,Varanus bengalensis,Bengal Monitor,0,0,0,0,no,0.00,0.00,No open-licence biological audio found across checked repos & verified synonyms.
+amphibians,Duttaphrynus_melanostictus,Duttaphrynus melanostictus,Common Indian Toad,21,0,21,21,yes,9.50,10.12,covered
+amphibians,Hoplobatrachus_tigerinus,Hoplobatrachus tigerinus,Indian Bullfrog,1,0,1,1,yes,0.15,0.16,covered
+amphibians,Euphlyctis_cyanophlyctis,Euphlyctis cyanophlyctis,Indian Skipper Frog,1,0,1,1,yes,0.17,0.08,covered

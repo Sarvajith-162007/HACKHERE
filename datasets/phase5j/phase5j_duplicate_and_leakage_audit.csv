@@ -1,0 +1,13 @@
+collection,check_type,flagged_count,severity,detail
+Phase 3 General Images,exact_sha256_within_collection,0,LOW,4245/4245 unique SHA-256 hashes (0 dup candidates skipped earlier)
+Phase 3 General Images,near_duplicate_dhash_same_species,9,MEDIUM,Pairs with dHash Hamming <= 4 inside same species (manifest near-dup flag=10); group before splitting!
+Phase 3 General Images,near_duplicate_dhash_cross_species,3,HIGH,"Cross-species dHash <= 4 pairs: ['Halcyon smyrnensis vs Oreochromis niloticus (d=4)', 'Oreochromis niloticus vs Hoplobatrachus tigerinus (d=4)', 'Panthera pardus vs Oreochromis niloticus (d=1)']"
+Phase 3 General Images,same_observation_id_multi_image,262,MEDIUM,84 observation IDs contain >1 image — must keep in same split
+Phase 3 General Images,author_concentration_ge_40pct,4,MEDIUM,"Species where top-5 authors contribute >=40%: [('Etroplus suratensis', 65.2), ('Mallotus philippensis', 44.8), ('Halcyon smyrnensis', 44.0), ('Calotes calotes', 40.4)]"
+Phase 5H WildINTEL Camera-Trap,exact_sha256_within_and_cross_p3,0,LOW,100/100 unique SHA-256; 0 cross-Phase 3 duplicates
+Phase 5H WildINTEL Camera-Trap,same_camera_deployment_leakage,100,HIGH,All 100 images come from 1 single deployment (r0001-dona_0006) — naive random split leaks camera background!
+Phase 5H WildINTEL Camera-Trap,same_event_burst_leakage,30,MEDIUM,100 images span 70 unique eventIDs — must group by eventID
+Phase 5H WildINTEL Camera-Trap,near_duplicate_dhash_le_6,87,MEDIUM,1638 coarse pairs due to static camera background across IR night frames
+Phase 3–3D Animal Audio,derived_mp3_double_count_risk,106,HIGH,106 MP3s are 1:1 derivatives of 106 originals — NEVER place original in train and MP3 in val/test!
+Phase 3–3D Animal Audio,author_concentration_top5,42,MEDIUM,Top 5 recordists supply 42/106 recordings
+Phase 5F Poomale Metadata,no_image_binaries_attached,1650,BLOCKED,Metadata-only export; cannot leak pixel splits because 0 JPEGs exist

@@ -1,0 +1,4 @@
+dataset_id,category_group,mb,licence,status,notes
+HAB_JRC_GSW_OCCURRENCE_70E_20N,water,46.8666,EU Open Data / CC-BY 4.0 equiv.,acquired_complete,40000x40000 (GeoTIFF_classic)
+HAB_ESA_WC10_N09E075,habitat,0.0,CC-BY 4.0,held_requires_gis_clipping_or_full_tile_approval,"Reported full size 72.09 MB. Full tile 72.09 MB > 50 MB cap; COG accepts HTTP range requests, but rasterio/GDAL NOT installed for native AOI clipping."
+HAB_HANSEN_TREECOVER2000_20N_070E,habitat,0.0,CC-BY 4.0,held_requires_gis_clipping_or_full_tile_approval,Reported full size 139.92 MB. Full tile 139.92 MB > 50 MB cap; rasterio/GDAL NOT installed for native AOI clipping.

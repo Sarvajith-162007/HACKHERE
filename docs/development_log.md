@@ -281,3 +281,16 @@
 ### Deferred (Awaiting Explicit Approval)
 - Next controlled camera-trap acquisition (`CT5G_FIGSHARE_TRAIT_32737458` `27.41 MB`, `CT5G_ZENODO_BORNEO_6627707` metadata XLSX `68.86 MB`, or additional WildINTEL batches).
 - Preprocessing, dataset splitting, model training, or UI development.
+
+## Phase 5J – Comprehensive Baseline Dataset Readiness Audit (2026-12-21)
+
+### Completed
+- Strictly **read-only** audit (`0` existing datasets modified, `0` downloads, `0` preprocessing/splitting/training, `0` AI model recommendations). **Phase 5I** checked and confirmed **NOT PRESENT / NOT EXECUTED** in workspace.
+- Implemented [phase5j_readiness_audit.py](../src/dataset/phase5j_readiness_audit.py) and offline tests [test_phase5j_readiness_audit.py](../tests/test_phase5j_readiness_audit.py) (**`79 passed, 1 deselected`** in `5.09s`).
+- Byte-level read-only inspection completed across: `4,245` Phase 3 images (exact reconciliation excluding `9` `skipped_duplicate` manifest rows), `100` WildINTEL Spain camera-trap JPEGs, `1,650` Poomale metadata rows (`0` binaries), `66/66` original WAVs (sample rate, channels, bit depth, clipping), `106` derived MP3s (verified NOT double-counted as independent), `3` environmental OGGs, `13/13` GeoTIFF rasters via `rasterio`, and `1,040` NASA POWER climate rows (`0` missing/sentinel cells).
+- Generated all **11 required deliverables** under `datasets/phase5j/`: `phase5j_master_dataset_inventory.csv`, `phase5j_modality_coverage.csv`, `phase5j_species_coverage.csv`, `phase5j_geographic_coverage.csv`, `phase5j_licence_and_attribution_audit.csv`, `phase5j_duplicate_and_leakage_audit.csv`, `phase5j_data_quality_report.json`, `phase5j_readiness_matrix.csv`, `phase5j_critical_gaps.md`, `phase5j_recommendations.md`, `phase5j_final_report.md`.
+- Key verdict: **`PARTIAL_READY_FOR_BASELINE_PREP_WITH_CRITICAL_CAMERA_TRAP_AND_AUDIO_GAPS`** — `READY WITH LIMITATIONS` for general 22-species images (watch *Etroplus suratensis* `112` imgs / `65.2%` top-5 authors, *Calotes calotes* `178` imgs, *Hibiscus rosa-sinensis* 100% GBIF, `9` same-species & `3` cross-species dHash ≤ 4 pairs, `6` images `<256 px`, `84` multi-image obs groups), text/taxonomy/GloBI, and geospatial context; `BLOCKED` for India/WG raw camera-trap images (`0` binaries); `GAP` for `9/18` audio species, environmental audio (`3` OGGs), and IUCN conservation status (`0/22` usable).
+- Confirmed all protected assets untouched on disk (`4,245` images, `106` orig animal audio, `3` env audio, `106` MP3s, `0` field audio, `14` Phase 5A files, `10` Phase 5B files, `1` Phase 5D file, `4` Phase 5E GeoTIFFs, `7` Poomale metadata files, `100` WildINTEL JPEGs; `43.83 GB` free disk).
+
+### Stopped After Audit
+- Awaiting explicit user direction before any further acquisition or Stage 1 split/preparation work.

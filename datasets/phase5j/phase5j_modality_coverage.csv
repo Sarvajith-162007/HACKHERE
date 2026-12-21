@@ -1,0 +1,14 @@
+modality,species_covered,independent_units,derived_units,geographic_scope,readiness,limiting_factor
+General Biodiversity Images (Phase 3),22/22,4245,0,India/WG priority + global,READY WITH LIMITATIONS,Ordinary photos (not camera-trap); uneven author/source distribution; some <200/sp
+Camera-Trap Images — India/WG,0/22,0,0,Western Ghats / India,BLOCKED,Poomale ZIP is metadata-only (0 binaries); WI API HTTP 401; LILA CDLA held; WII Rajaji NC
+Camera-Trap Metadata — India/WG (Poomale),"2/22 overlap (Panthera pardus, Macaca radiata)",1650,0,"Kodagu, WG (fuzzed)",READY WITH LIMITATIONS,Tabular/temporal metadata usable; 0 raw JPEGs attached
+Camera-Trap Images — Spain (WildINTEL),0/22 WG (6 European spp + 2 families + blank/unknown),100,0,"Doñana NP, Spain",READY WITH LIMITATIONS,Single camera deployment (100% camera-group leakage if split naively); non-Indian fauna
+Animal Audio — Original Recordings,9/18 animal spp,106,0,India + museum/global,GAP,9/18 animal spp have 0 recordings; 4 species have <5 recordings
+Animal Audio — MP3 Derived (Phase 3D-1),9/18 animal spp,0,106,Same as originals,GAP,1:1 derivative of originals (not independent); inherits 9/18 species gap
+Environmental Background Audio,N/A (background),3,0,Non-WG habitats,GAP,Only 3 OGG files
+Field Recordings Intake (Phase 3E),0/18,0,0,Western Ghats,GAP,Intake ready; 0 submitted recordings
+Species Text Profiles & Taxonomy,22/22,25,0,Global / India,READY WITH LIMITATIONS,2 order conflicts (CoL vs GBIF); 0/22 IUCN commercial-usable status rows
+Ecological Interactions & Tabular Traits (5A),22/22 (GloBI),14,0,WG / India / Asia,READY WITH LIMITATIONS,5 Dryad CC0 datasets blocked by HTTP 401
+"Terrain, Forest, Soil & Climate Layers (5B/5E)",AOI context,14,0,Nilgiris / Anamalai / WG,READY WITH LIMITATIONS,Coarse DEM (~90m); climate is 16-station modelled NASA POWER; partial WG WorldCover
+Surface Water Occurrence (5D),AOI context,1,0,WG tile 70E_20N,READY WITH LIMITATIONS,Occurrence layer only; water quality/pH/DO/turbidity absent
+Video Data,0/22,0,0,None,GAP,Explicitly deferred to Stage 2

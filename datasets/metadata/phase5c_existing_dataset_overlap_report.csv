@@ -1,0 +1,6 @@
+candidate_id,existing_asset,overlap_type,action
+CT_PHASE5A_CAMTRAPASIA,datasets/phase5a/tabular/DS_CAMTRAPASIA_TABULAR/,already_acquired,"Skip — already acquired in Phase 5A (CC-BY 4.0, 5,167 rows)"
+CT_PHASE5A_VALPARAI_NCF,datasets/phase5a/tabular/DS_GBIF_VALPARAI_SEED_PRED/,already_acquired,"Skip — already acquired in Phase 5A (CC-BY 4.0, 779 rows)"
+CT_LILA_CALTECH_CT,datasets/raw_metadata/ (Phase 2 CCT JSON),metadata_already_cached,Reuse cached JSON if CDLA-Permissive-1.0 approved
+HAB_HANSEN_TREECOVER2000_20N_070E,datasets/phase5b/forest_habitat/ (lossyear + gain),complementary_same_product,Adds 2000 baseline canopy % (needed to interpret lossyear properly)
+HAB_CGLS_LC100_2019,HAB_ESA_WC10_* (10m),redundant_lower_resolution,Skip CGLS 1.6 GB — use sharper 10m ESA WorldCover tiles

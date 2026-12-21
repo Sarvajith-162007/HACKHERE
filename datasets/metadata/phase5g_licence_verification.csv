@@ -1,0 +1,15 @@
+dataset_id,dataset_name,dataset_licence,readme_nc_conflict,metadata_image_licence_notes,attribution,status
+CT5G_HF_WILDINTEL_CAMTRAPDP,WildINTEL CamtrapDP (v1.0),CC-BY 4.0,false,Card & README badge both CC-BY 4.0; inspect datapackage.json + CSVs upon small sample download,"WildINTEL project (https://wildintel.eu/), CC-BY 4.0",approved_candidate_selective
+CT5G_HF_WILDINTEL_IBERIAN_REV0001,WildINTEL Iberian CamTrap Revision 0001,CC-BY 4.0,false,Card & README badge CC-BY 4.0 (no NC/CDLA text found),"WildINTEL project (https://wildintel.eu/), CC-BY 4.0",approved_candidate_selective
+CT5G_HF_WILDINTEL_ICTPR1D1,WildINTEL ictpr1d1,CC-BY 4.0,false,Card & README duplicate wildintelcamtrapdp,"WildINTEL project, CC-BY 4.0",duplicate_overlap_skip
+CT5G_HF_WILDINTEL_DONA24,WildINTEL DONA_24,CC-BY 4.0,false,Card & README CC-BY 4.0,"WildINTEL project, CC-BY 4.0",duplicate_overlap_skip
+CT5G_HF_IMAGEOMICS_THEWILDS,The Wilds Camera Trap Data (Imageomics),CC0 1.0,false,HF card declares cc0-1.0; no NC/CDLA text found,Imageomics / The Wilds (CC0 1.0 courtesy citation),approved_candidate_selective_verify_labels
+CT5G_ZENODO_BORNEO_6627707,Downsized camera trap images for automated classification (Borneo),CC-BY 4.0,false,Zenodo API cc-by-4.0; open access; verify xlsx columns before full download,"Norman, Wearne, Chapman, Heon & Ewers (2022), Zenodo 10.5281/zenodo.6627707",approved_candidate_large_archive_requires_budget
+CT5G_FIGSHARE_TRAIT_32737458,TRAIT: Annotated Insect & Non-Insect Trajectories from Camera Traps,CC-BY 4.0,false,Figshare API value=1 CC BY 4.0,"Monash Figshare 10.26180/32737458.v1, CC-BY 4.0",approved_candidate_small_under_50mb
+CT5G_GBIF_MICA_INBO,MICA — Muskrat & Coypu Camera Trap Observations (INBO),CONFLICT: Dataset CC0 1.0 vs sample media CC-BY 4.0,false,Must credit per-media CC-BY 4.0 rather than assuming CC0,INBO / Agouti (CC-BY 4.0 media),blocked_ssl_verification_do_not_bypass
+CT5G_GBIF_PENEDA_GERES,Long-term Mammal Communities — Peneda-Gerês NP,CC-BY 4.0,false,Dataset & sample media both CC-BY 4.0,"Biodiversity Data Journal / Agouti, CC-BY 4.0",blocked_ssl_verification_do_not_bypass
+CT5G_HF_WILDINTEL_DONADATASET,WildINTEL Doñana National Park Dataset (donadataset & donanetdataset),CC-BY-NC 4.0,true,Non-commercial — REJECTED under strict policy,WildINTEL,rejected_non_commercial
+CT5G_HF_WILDINTEL_IBERIAN_R1,WildINTEL iberiancamtrapr1,CC-BY-NC 4.0,true,Non-commercial — REJECTED,WildINTEL,rejected_non_commercial
+CT5G_HF_IMAGEOMICS_PUUM,Imageomics PUUM Koa Restoration Camera Trap Dataset,CC-BY-NC 4.0,true,Non-commercial — REJECTED,Imageomics,rejected_non_commercial
+CT5G_HF_LILA_CDLA_MIRRORS,"Hugging Face LILA-BC Mirrors (Missouri, Channel Islands, GhostTrap)",CDLA-Permissive-1.0,false,CDLA-Permissive-1.0 — HELD pending explicit policy change,LILA BC,held_cdla_permissive
+CT5G_MENDELEY_KENYA_6MHRHN7RXC,Camera-Trap-Dataset (Kenya Conservancy),CC-BY 4.0 (search listing; unverified via API),false,Mendeley API returned HTTP 401 — verify manually in browser before any fetch,Mendeley Data DOI 10.17632/6mhrhn7rxc.1,blocked_requires_auth_or_manual_check

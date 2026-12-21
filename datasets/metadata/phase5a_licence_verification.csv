@@ -1,0 +1,21 @@
+dataset_id,raw_licence_verified,normalized_licence,licence_scope,commercial_reuse,conflict_detected,phase5a_decision,notes
+DS_ZENODO_TREEGHATSDATA,cc-by-4.0,CC-BY,dataset_level,yes,no,approved_and_acquired,"Raevel, Ayyappan, Balachandran, Aravajy, Barathan, Ramesh & Munoz (2018), Zenodo 10.5281/zenodo.1193620"
+DS_ZENODO_WG_FLORA,cc-by-4.0,CC-BY,dataset_level,yes,no,approved_and_acquired,"Madhavi Sreenath (2023), Zenodo 10.5281/zenodo.8400056"
+DS_DRYAD_WG_REPTILES,CC0-1.0,CC0,dataset_level,yes,no,approved_and_acquired,"Jins V. J. (2020), Dryad 10.5061/dryad.vx0k6djq3 (CC0 courtesy citation)"
+DS_DRYAD_WG_FROGS,CC0-1.0,CC0,dataset_level,yes,no,approved_and_acquired,"Cyriac et al. (2024), Dryad 10.5061/dryad.8kprr4xv4 (CC0 courtesy citation)"
+DS_DRYAD_WG_HORNBILLS,CC0-1.0,CC0,dataset_level,yes,no,approved_and_acquired,"Mudappa & Shankar Raman (2020), Dryad 10.5061/dryad.63s7r (CC0 courtesy citation)"
+DS_DRYAD_WG_FLOWERING,CC0-1.0,CC0,dataset_level,yes,no,approved_and_acquired,"Shrotri, Kaur, Dhargalkar, Najla & Gowda (2026), Dryad 10.5061/dryad.h9w0vt4w0 (CC0 courtesy citation)"
+DS_DRYAD_TIGERS_INDIA_CT,CC0-1.0,CC0,dataset_level,yes,no,approved_and_acquired,"Gardner, Sollmann, Kumar, Jathanna & Karanth (2021), Dryad 10.5061/dryad.bcc2fqzd2 (CC0 courtesy citation)"
+DS_GBIF_BISLE_FROG,http://creativecommons.org/licenses/by/4.0/legalcode,CC-BY,dataset_level,yes,no,approved_and_acquired,"Gururaja K V et al. / Gubbi Labs, GBIF DOI 10.15468/e9wesz (CC-BY 4.0)"
+DS_GBIF_MANAR_NILGIRIS,http://creativecommons.org/licenses/by/4.0/legalcode,CC-BY,dataset_level,yes,no,approved_and_acquired,"Nature Conservation Foundation, GBIF DOI 10.15468/4d6jj2 (CC-BY 4.0)"
+DS_GRIIS_INDIA,http://creativecommons.org/licenses/by/4.0/legalcode,CC-BY,dataset_level,yes,no,approved_and_acquired,"IUCN ISSG / GRIIS India, GBIF DOI 10.15468/uvnf8m (CC-BY 4.0)"
+DS_GBIF_VALPARAI_SEED_PRED,http://creativecommons.org/licenses/by/4.0/legalcode,CC-BY,dataset_level,yes,no,approved_and_acquired,"Nature Conservation Foundation / NCBS, GBIF DOI 10.15468/utzvkm (CC-BY 4.0)"
+DS_CAMTRAPASIA_TABULAR,cc-by-4.0,CC-BY,dataset_level,yes,no,approved_and_acquired,"Mendes et al. (2024), CamTrapAsia, Zenodo 10.5281/zenodo.10780971 (CC-BY 4.0)"
+DS_ZENODO_WG_BUTTERFLIES,cc-by-4.0 (Phase 4 API; retry timed out in Phase 5A),CC-BY,dataset_level,yes,no,approved_and_acquired,Check List 10.15560/8.6.1197
+DS_GLOBI_INTERACTIONS,CC-BY 4.0 (integrated graph; source citations preserved),CC-BY,per_record_mixed,yes_with_attribution,no,approved_and_acquired,Retain study_title citation per row
+DS_WIKIPEDIA_EN_TEXT,CC-BY-SA 4.0,CC-BY-SA,dataset_level,yes_with_share_alike,no,approved_and_acquired,Wikipedia contributors (2 missing plant summaries)
+DS_LILA_CALTECH_CT,CDLA-Permissive-1.0,NON_CC_PERMISSIVE,dataset_level,yes_with_attribution,policy_not_in_cc0_ccby_ccbysa,held_awaiting_user_approval,"Open & permissive, but outside literal CC0/CC-BY/CC-BY-SA list; Southwestern US fauna"
+DS_LILA_WCS_CT,CDLA-Permissive-1.0,NON_CC_PERMISSIVE,dataset_level,yes_with_attribution,policy_not_in_cc0_ccby_ccbysa,held_awaiting_user_approval,Open & permissive; inspect COCO JSON for tropical Asia species after sign-off
+DS_LILA_DESERT_LION,CDLA-Permissive-1.0,NON_CC_PERMISSIVE,dataset_level,yes_with_attribution,policy_not_in_cc0_ccby_ccbysa,held_awaiting_user_approval,Videos excluded in Phase 5A (Stage 2 scope); Namibian arid fauna
+DS_GBIF_WII_RAJAJI_TIGER_CT,http://creativecommons.org/licenses/by-nc/4.0/legalcode,DISALLOWED_CC_BY_NC,dataset_level,no,no,excluded_licence,GBIF e61455a4-352d-4c55-83ea-dbca254e3b29 — non-commercial excluded
+DS_GBIF_WG_MACHINE_OBS_SPECTROGRAMS,164/168 occ CC-BY-NC; 22 media CC-BY-SA/CC0 are Xeno-canto audio spectrograms,DISALLOWED_OR_WRONG_MODALITY,per_record_mixed,no_parent_nc_and_not_camera_trap,occ_vs_media_and_spectrogram_not_photo,excluded_wrong_modality_and_licence,Rejected so audio spectrograms never enter camera-trap image set

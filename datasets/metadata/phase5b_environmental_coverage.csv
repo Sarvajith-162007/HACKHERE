@@ -1,0 +1,6 @@
+dataset_id,source,variables,station_or_aoi,temporal_coverage,spatial_resolution,record_count_or_dims,licence
+DS_SOILGRIDS_PHH2O_NILGIRIS,ISRIC SoilGrids v2.0,soil_pH_H2O_x10,"Nilgiris AOI (76.2–77.0E, 11.0–11.6N)",Static modelled baseline (~2020 profiles),~250 m (0.0022 deg approx),354x251 (GeoTIFF_classic),CC-BY 4.0
+DS_SOILGRIDS_SOC_NILGIRIS,ISRIC SoilGrids v2.0,soil_organic_carbon_dg_kg,"Nilgiris AOI (76.2–77.0E, 11.0–11.6N)",Static modelled baseline (~2020 profiles),~250 m (0.0022 deg approx),354x251 (GeoTIFF_classic),CC-BY 4.0
+DS_SOILGRIDS_CLAY_NILGIRIS,ISRIC SoilGrids v2.0,soil_clay_g_kg,"Nilgiris AOI (76.2–77.0E, 11.0–11.6N)",Static modelled baseline (~2020 profiles),~250 m (0.0022 deg approx),354x251 (GeoTIFF_classic),CC-BY 4.0
+DS_SOILGRIDS_SAND_NILGIRIS,ISRIC SoilGrids v2.0,soil_sand_g_kg,"Nilgiris AOI (76.2–77.0E, 11.0–11.6N)",Static modelled baseline (~2020 profiles),~250 m (0.0022 deg approx),354x251 (GeoTIFF_classic),CC-BY 4.0
+DS_NASA_POWER_WG_CLIMATE,NASA POWER (MERRA-2 / SYN1DEG),"T2M,RH2M,PRECTOTCORR,WS2M,ALLSKY_SFC_SW_DWN,GWETTOP,GWETROOT",16 Western Ghats & Nilgiris stations,2020-01 to 2024-12 (monthly + annual),0.5° × 0.625° / 1°,1040 station-month rows,U.S. Government Public Domain

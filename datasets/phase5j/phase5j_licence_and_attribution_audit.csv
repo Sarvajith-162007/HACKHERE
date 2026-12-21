@@ -1,0 +1,17 @@
+collection,raw_licence,record_count,policy_status,policy_note,missing_required_attribution,source_attribution_note
+COL_P3_GENERAL_IMAGES (CC-BY),CC-BY,3187,APPROVED_CC,CC-BY,0,Individual URLs in phase3_download_manifest.csv
+COL_P3_GENERAL_IMAGES (CC-BY-SA),CC-BY-SA,648,APPROVED_CC,CC-BY-SA,0,Individual URLs in phase3_download_manifest.csv
+COL_P3_GENERAL_IMAGES (CC0),CC0,410,APPROVED_CC,CC0,0,CC0 exempt from required attribution
+COL_P3_P3C_ANIMAL_AUDIO_ORIG (CC-BY),CC-BY,69,APPROVED_CC,CC-BY,0,Individual URLs in phase3d_mp3_conversion_manifest.csv
+COL_P3_P3C_ANIMAL_AUDIO_ORIG (CC-BY-SA),CC-BY-SA,25,APPROVED_CC,CC-BY-SA,0,Individual URLs in phase3d_mp3_conversion_manifest.csv
+COL_P3_P3C_ANIMAL_AUDIO_ORIG (CC0),CC0,12,APPROVED_CC,CC0,0,CC0 exempt
+COL_P3B_ENV_BACKGROUND_AUDIO,CC-BY-SA,3,APPROVED_CC,CC-BY-SA,0,Wikimedia Commons URLs in phase3b_audio_manifest.csv
+COL_P3_TEXT_CONSERVATION_IUCN,IUCN API token required; non-commercial,22,FAIL_DISALLOWED,Disallowed licence term in 'IUCN API token required; non-commercial',0,Excluded — not fetched
+COL_P5A_ECOLOGY_AND_TABULAR,CC-BY 4.0,14,APPROVED_CC,CC-BY,0,Verified in phase5a_licence_verification.csv
+COL_P5B_COPERNICUS_DEM,Copernicus Open Access (CC-BY 4.0 equiv.),2,APPROVED_GOV_OPEN_EQUIV,EU Open Data / Copernicus open access (CC-BY 4.0 equivalent),0,phase5b_licence_audit.csv
+COL_P5B_HANSEN_SOILGRIDS,CC-BY 4.0,6,APPROVED_CC,CC-BY,0,phase5b_licence_audit.csv
+COL_P5B_NASA_POWER,U.S. Gov Public Domain,2,APPROVED_PUBLIC_DOMAIN,U.S. Government Public Domain (documented legal basis),0,phase5b_licence_audit.csv
+COL_P5D_JRC_GSW,EU Open Data (CC-BY 4.0 equiv.),1,APPROVED_GOV_OPEN_EQUIV,EU Open Data / Copernicus open access (CC-BY 4.0 equivalent),0,phase5d_licence_audit.csv
+COL_P5E_WORLDCOVER_AND_HANSEN_CLIPS,CC-BY 4.0,4,APPROVED_CC,CC-BY,0,phase5e_licence_audit.csv
+COL_P5F_POOMALE_METADATA,CC0,1650,APPROVED_CC,CC0,0,1650/1650 rows CC0; data & image metadata
+COL_P5H_WILDINTEL_CT_IMAGES,CC-BY 4.0,100,APPROVED_CC,CC-BY,0,Both data & media scopes CC-BY-4.0 in datapackage.json

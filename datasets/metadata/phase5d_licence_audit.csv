@@ -1,0 +1,7 @@
+dataset_id,licence,commercial_reuse,phase5d_decision,notes
+HAB_JRC_GSW_OCCURRENCE_70E_20N,Copernicus / EU Open Data (CC-BY 4.0 equiv.),yes_with_attribution,approved_and_acquired,1984–2021 surface water occurrence (46.87 MB)
+CT_GBIF_SNAPSHOT_JAPAN_2023,CC-BY 4.0,yes_with_attribution,approved_failed,Japan Camtrap DP (keep separate from India)
+CT_WILDLIFE_INSIGHTS_PUBLIC,Mixed per project (CC0 / CC-BY / CC-BY-NC),mixed_per_project,blocked_requires_login,HTTP 401 on public API; requires free Explore login
+CT_LILA_ALL_7_SETS,CDLA-Permissive-1.0,yes_with_attribution_cdla,held_cdla_not_approved,Strictly on hold per Phase 5D policy
+HAB_ESA_WC10_N09E075,CC-BY 4.0,yes_with_attribution,held_exceeds_50mb_no_cog_clipper,72.09 MB full tile; rasterio/GDAL absent
+HAB_HANSEN_TREECOVER2000_20N_070E,CC-BY 4.0,yes_with_attribution,held_exceeds_50mb_no_cog_clipper,139.92 MB full tile; rasterio/GDAL absent

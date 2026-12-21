@@ -1,0 +1,4 @@
+dataset_id,geographic_label,licence,raw_images_downloaded,metadata_files_downloaded,bytes,status,notes
+CT_WILDLIFE_INSIGHTS_PUBLIC,India / Global (per project),Mixed per project (CC0 / CC-BY / CC-BY-NC),0,0,0,blocked_requires_user_login,HTTP 401 Unauthorized — account login required via https://app.wildlifeinsights.org/
+CT_GBIF_SNAPSHOT_JAPAN_2023,Japan (NOT India),CC-BY 4.0,0,0,0,failed,403 Client Error: Forbidden for url: https://gbif.jp/ipt/archive.do?r=snapshot_japan_2023
+CT_LILA_ALL_7_SETS,International (US/Africa/NZ/Global),CDLA-Permissive-1.0 (ON HOLD),0,0,0,held_cdla_not_approved,All 7 LILA camera-trap datasets remain strictly on hold; policy limited to CC0/CC-BY/CC-BY-SA

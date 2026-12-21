@@ -1,0 +1,9 @@
+dataset_id,category_group,file_format,crs,spatial_resolution,bbox_wgs84,dimensions,temporal_coverage,variables
+DS_COP_DEM_GLO90_N11E076,terrain,tif,EPSG:4326 (horizontal); EGM2008 (vertical),3 arc-sec (~90 m),"76.0,11.0,77.0,12.0",1200x1200 (GeoTIFF_classic),2011–2015 TanDEM-X baseline,elevation_m (DEM/DSM)
+DS_COP_DEM_GLO90_N10E076,terrain,tif,EPSG:4326 (horizontal); EGM2008 (vertical),3 arc-sec (~90 m),"76.0,10.0,77.0,11.0",1200x1200 (GeoTIFF_classic),2011–2015 TanDEM-X baseline,elevation_m (DEM/DSM)
+DS_HANSEN_GFC_LOSSYEAR_20N070E,forest_habitat,tif,EPSG:4326,1 arc-sec (~30 m),"70.0,10.0,80.0,20.0",40000x40000 (GeoTIFF_classic),2001–2023 (annual loss year 1–23),"lossyear (0=no loss, 1–23=2001–2023)"
+DS_HANSEN_GFC_GAIN_20N070E,forest_habitat,tif,EPSG:4326,1 arc-sec (~30 m),"70.0,10.0,80.0,20.0",40000x40000 (GeoTIFF_classic),2000–2012,forest_gain (0/1)
+DS_SOILGRIDS_PHH2O_NILGIRIS,environmental,tif,EPSG:4326,~250 m (0.0022 deg approx),"76.2,11.0,77.0,11.6",354x251 (GeoTIFF_classic),Static modelled baseline (~2020 profiles),soil_pH_H2O_x10
+DS_SOILGRIDS_SOC_NILGIRIS,environmental,tif,EPSG:4326,~250 m (0.0022 deg approx),"76.2,11.0,77.0,11.6",354x251 (GeoTIFF_classic),Static modelled baseline (~2020 profiles),soil_organic_carbon_dg_kg
+DS_SOILGRIDS_CLAY_NILGIRIS,environmental,tif,EPSG:4326,~250 m (0.0022 deg approx),"76.2,11.0,77.0,11.6",354x251 (GeoTIFF_classic),Static modelled baseline (~2020 profiles),soil_clay_g_kg
+DS_SOILGRIDS_SAND_NILGIRIS,environmental,tif,EPSG:4326,~250 m (0.0022 deg approx),"76.2,11.0,77.0,11.6",354x251 (GeoTIFF_classic),Static modelled baseline (~2020 profiles),soil_sand_g_kg

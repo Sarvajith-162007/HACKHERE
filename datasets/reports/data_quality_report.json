@@ -1,0 +1,15 @@
+{
+  "schema_version": "1.0",
+  "phase": 1,
+  "status": "initialized_no_images_validated",
+  "total_checked": 0,
+  "valid_count": 0,
+  "corrupt_count": 0,
+  "invalid_format_count": 0,
+  "too_small_count": 0,
+  "exact_duplicate_groups": 0,
+  "near_duplicate_pairs": 0,
+  "missing_label_count": 0,
+  "invalid_taxonomy_count": 0,
+  "insufficient_species_for_split": []
+}

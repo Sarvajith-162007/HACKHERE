@@ -1,0 +1,402 @@
+{
+  "schema_version": "5j.readiness_audit.1",
+  "generated_at_utc": "2026-12-21T08:54:46+00:00",
+  "read_only_audit": true,
+  "models_selected_or_recommended": false,
+  "phase5i_present": false,
+  "approved_licences": [
+    "CC-BY",
+    "CC-BY-SA",
+    "CC0"
+  ],
+  "unique_independent_counts": {
+    "general_biodiversity_images": 4245,
+    "camera_trap_images_india_wg": 0,
+    "camera_trap_images_spain_wildintel": 100,
+    "camera_trap_metadata_rows_poomale": 1650,
+    "animal_audio_originals": 106,
+    "animal_audio_mp3_derived_DO_NOT_DOUBLE_COUNT": 106,
+    "environmental_audio_background": 3,
+    "field_recordings_submitted": 0,
+    "text_species_profiles": 25,
+    "phase5a_files": 14,
+    "geotiff_rasters_total": 13,
+    "nasa_power_monthly_rows": 1040,
+    "videos": 0
+  },
+  "general_images_quality": {
+    "disk_count": 4245,
+    "manifest_valid_count": 4245,
+    "missing_on_disk": 0,
+    "formats": {
+      "JPEG": 4215,
+      "PNG": 30
+    },
+    "sources": {
+      "GBIF": 717,
+      "iNaturalist_API": 3528
+    },
+    "licences": {
+      "CC-BY": 3187,
+      "CC0": 410,
+      "CC-BY-SA": 648
+    },
+    "width_min_median_max": [
+      112,
+      1024,
+      5184
+    ],
+    "height_min_median_max": [
+      161,
+      776,
+      3456
+    ],
+    "min_side_lt_256": 6,
+    "missing_latlon": 0,
+    "missing_date": 0,
+    "missing_required_attribution": 0,
+    "exact_sha256_unique": 4245,
+    "exact_duplicates_skipped_in_manifest": 9,
+    "near_dup_same_species_dhash_le_4": 9,
+    "near_dup_cross_species_dhash_le_4": 3,
+    "near_dup_cross_species_examples": [
+      "Halcyon smyrnensis vs Oreochromis niloticus (d=4)",
+      "Oreochromis niloticus vs Hoplobatrachus tigerinus (d=4)",
+      "Panthera pardus vs Oreochromis niloticus (d=1)"
+    ],
+    "multi_image_obs_groups": 84,
+    "species_top5_author_ge_40pct": [
+      [
+        "Etroplus suratensis",
+        65.2
+      ],
+      [
+        "Mallotus philippensis",
+        44.8
+      ],
+      [
+        "Halcyon smyrnensis",
+        44.0
+      ],
+      [
+        "Calotes calotes",
+        40.4
+      ]
+    ]
+  },
+  "audio_quality": {
+    "original_disk_count": 106,
+    "mp3_disk_count": 106,
+    "orig_missing_on_disk": 0,
+    "mp3_missing_on_disk": 0,
+    "formats": {
+      "M4A": 23,
+      "WAV": 66,
+      "AAC": 1,
+      "MP3": 16
+    },
+    "sources": {
+      "iNaturalist_Sound": 86,
+      "GBIF_Sound": 4,
+      "audioBlast:TSA": 16
+    },
+    "licences": {
+      "CC-BY": 69,
+      "CC-BY-SA": 25,
+      "CC0": 12
+    },
+    "decode_failures": 0,
+    "duration_mismatch_flags": 0,
+    "duration_min_median_max_s": [
+      1.49,
+      12.21,
+      143.65
+    ],
+    "short_lt_2s": 1,
+    "short_lt_5s": 13,
+    "missing_duration": 0,
+    "missing_geo": 0,
+    "missing_date": 6,
+    "missing_required_attribution": 0,
+    "wav_byte_inspected_count": 66,
+    "wav_sample_rates_hz": {
+      "44100": 35,
+      "48000": 19,
+      "16000": 1,
+      "32000": 1,
+      "96000": 10
+    },
+    "wav_channels": {
+      "1": 52,
+      "2": 14
+    },
+    "wav_bit_depths": {
+      "16": 34,
+      "24": 14,
+      "32": 18
+    },
+    "wav_high_clipping_ge_1pct": 0,
+    "uncovered_animal_species": [
+      "Jamides celeno",
+      "Leptosia nina",
+      "Neptis hylas",
+      "Oreochromis niloticus",
+      "Ocypode ceratophthalmus",
+      "Etroplus suratensis",
+      "Calotes versicolor",
+      "Calotes calotes",
+      "Varanus bengalensis"
+    ]
+  },
+  "camera_trap_quality": {
+    "poomale_metadata_rows": 1650,
+    "poomale_buckets": {
+      "accepted_blank": 25,
+      "accepted_metadata_only": 1615,
+      "excluded": 8,
+      "unlabelled": 2
+    },
+    "poomale_binaries_on_disk": 0,
+    "poomale_fuzzed_rows": 1460,
+    "wildintel_spain_images": 100,
+    "wildintel_deployments": 1,
+    "wildintel_events": 70,
+    "wildintel_lighting_utc": {
+      "daytime_estimate_utc": 20,
+      "twilight_estimate_utc": 11,
+      "night_estimate_utc": 69
+    },
+    "wildintel_pixel_mode": {
+      "color_rgb": 28,
+      "likely_ir_monochrome": 72
+    },
+    "wildintel_missing_camera_id": 100
+  },
+  "text_ecology_quality": {
+    "species_profiles": 25,
+    "taxonomy_rows": 64,
+    "taxonomy_order_conflicts": 6,
+    "taxonomy_conflict_species": [
+      "Etroplus suratensis",
+      "Oreochromis niloticus"
+    ],
+    "conservation_rows_total": 22,
+    "conservation_usable_under_policy": 0,
+    "habitats_distribution_rows": 449,
+    "vernacular_synonym_rows": 524,
+    "phase5a_dryad_failures": 17,
+    "nasa_power_rows": 1040,
+    "nasa_power_missing_or_sentinel_cells": 0
+  },
+  "geotiff_technical_audit": [
+    {
+      "phase": "Phase 5B",
+      "dataset_id": "DS_COP_DEM_GLO90_N11E076",
+      "relative_path": "datasets/phase5b/terrain/Copernicus_DSM_COG_30_N11_00_E076_00_DEM.tif",
+      "size_mb": 5.1137,
+      "width": 1200,
+      "height": 1200,
+      "bands": 1,
+      "dtype": "float32",
+      "crs": "EPSG:4326",
+      "res_x": 0.00083333,
+      "res_y": 0.00083333,
+      "bounds_wgs84_or_native": "75.99958,11.00042,76.99958,12.00042",
+      "nodata": "None",
+      "sampled_nodata_pct": 0.0
+    },
+    {
+      "phase": "Phase 5B",
+      "dataset_id": "DS_COP_DEM_GLO90_N10E076",
+      "relative_path": "datasets/phase5b/terrain/Copernicus_DSM_COG_30_N10_00_E076_00_DEM.tif",
+      "size_mb": 5.1748,
+      "width": 1200,
+      "height": 1200,
+      "bands": 1,
+      "dtype": "float32",
+      "crs": "EPSG:4326",
+      "res_x": 0.00083333,
+      "res_y": 0.00083333,
+      "bounds_wgs84_or_native": "75.99958,10.00042,76.99958,11.00042",
+      "nodata": "None",
+      "sampled_nodata_pct": 0.0
+    },
+    {
+      "phase": "Phase 5B",
+      "dataset_id": "DS_HANSEN_GFC_LOSSYEAR_20N070E",
+      "relative_path": "datasets/phase5b/forest_habitat/Hansen_GFC-2023-v1.11_lossyear_20N_070E.tif",
+      "size_mb": 17.8615,
+      "width": 40000,
+      "height": 40000,
+      "bands": 1,
+      "dtype": "uint8",
+      "crs": "EPSG:4326",
+      "res_x": 0.00025,
+      "res_y": 0.00025,
+      "bounds_wgs84_or_native": "70.00000,10.00000,80.00000,20.00000",
+      "nodata": "None",
+      "sampled_nodata_pct": 0.0
+    },
+    {
+      "phase": "Phase 5B",
+      "dataset_id": "DS_HANSEN_GFC_GAIN_20N070E",
+      "relative_path": "datasets/phase5b/forest_habitat/Hansen_GFC-2023-v1.11_gain_20N_070E.tif",
+      "size_mb": 13.0299,
+      "width": 40000,
+      "height": 40000,
+      "bands": 1,
+      "dtype": "uint8",
+      "crs": "EPSG:4326",
+      "res_x": 0.00025,
+      "res_y": 0.00025,
+      "bounds_wgs84_or_native": "70.00000,10.00000,80.00000,20.00000",
+      "nodata": "None",
+      "sampled_nodata_pct": 0.0
+    },
+    {
+      "phase": "Phase 5B",
+      "dataset_id": "DS_SOILGRIDS_PHH2O_NILGIRIS",
+      "relative_path": "datasets/phase5b/environmental/soilgrids_nilgiris_phh2o_0-5cm_mean.tif",
+      "size_mb": 0.0363,
+      "width": 354,
+      "height": 251,
+      "bands": 1,
+      "dtype": "int16",
+      "crs": "EPSG:4326",
+      "res_x": 0.00225989,
+      "res_y": 0.00239044,
+      "bounds_wgs84_or_native": "76.20000,11.00000,77.00000,11.60000",
+      "nodata": "None",
+      "sampled_nodata_pct": 0.0
+    },
+    {
+      "phase": "Phase 5B",
+      "dataset_id": "DS_SOILGRIDS_SOC_NILGIRIS",
+      "relative_path": "datasets/phase5b/environmental/soilgrids_nilgiris_soc_0-5cm_mean.tif",
+      "size_mb": 0.1057,
+      "width": 354,
+      "height": 251,
+      "bands": 1,
+      "dtype": "int16",
+      "crs": "EPSG:4326",
+      "res_x": 0.00225989,
+      "res_y": 0.00239044,
+      "bounds_wgs84_or_native": "76.20000,11.00000,77.00000,11.60000",
+      "nodata": "None",
+      "sampled_nodata_pct": 0.0
+    },
+    {
+      "phase": "Phase 5B",
+      "dataset_id": "DS_SOILGRIDS_CLAY_NILGIRIS",
+      "relative_path": "datasets/phase5b/environmental/soilgrids_nilgiris_clay_0-5cm_mean.tif",
+      "size_mb": 0.0794,
+      "width": 354,
+      "height": 251,
+      "bands": 1,
+      "dtype": "int16",
+      "crs": "EPSG:4326",
+      "res_x": 0.00225989,
+      "res_y": 0.00239044,
+      "bounds_wgs84_or_native": "76.20000,11.00000,77.00000,11.60000",
+      "nodata": "None",
+      "sampled_nodata_pct": 0.0
+    },
+    {
+      "phase": "Phase 5B",
+      "dataset_id": "DS_SOILGRIDS_SAND_NILGIRIS",
+      "relative_path": "datasets/phase5b/environmental/soilgrids_nilgiris_sand_0-5cm_mean.tif",
+      "size_mb": 0.077,
+      "width": 354,
+      "height": 251,
+      "bands": 1,
+      "dtype": "int16",
+      "crs": "EPSG:4326",
+      "res_x": 0.00225989,
+      "res_y": 0.00239044,
+      "bounds_wgs84_or_native": "76.20000,11.00000,77.00000,11.60000",
+      "nodata": "None",
+      "sampled_nodata_pct": 0.0
+    },
+    {
+      "phase": "Phase 5D",
+      "dataset_id": "HAB_JRC_GSW_OCCURRENCE_70E_20N",
+      "relative_path": "datasets/phase5d/water/occurrence_70E_20Nv1_4_2021.tif",
+      "size_mb": 46.8666,
+      "width": 40000,
+      "height": 40000,
+      "bands": 1,
+      "dtype": "uint8",
+      "crs": "EPSG:4326",
+      "res_x": 0.00025,
+      "res_y": 0.00025,
+      "bounds_wgs84_or_native": "70.00000,10.00000,80.00000,20.00000",
+      "nodata": "None",
+      "sampled_nodata_pct": 0.0
+    },
+    {
+      "phase": "Phase 5E",
+      "dataset_id": "HAB_ESA_WC10_N09E075",
+      "relative_path": "datasets/phase5e/habitat/esa_worldcover/esa_worldcover_10m_2021_aoi_nilgiris_core.tif",
+      "size_mb": 2.6468,
+      "width": 8400,
+      "height": 7800,
+      "bands": 1,
+      "dtype": "uint8",
+      "crs": "EPSG:4326",
+      "res_x": 8.333e-05,
+      "res_y": 8.333e-05,
+      "bounds_wgs84_or_native": "76.25000,11.10000,76.95000,11.75000",
+      "nodata": "0.0",
+      "sampled_nodata_pct": 0.0
+    },
+    {
+      "phase": "Phase 5E",
+      "dataset_id": "HAB_ESA_WC10_N09E075",
+      "relative_path": "datasets/phase5e/habitat/esa_worldcover/esa_worldcover_10m_2021_aoi_anamalai_valparai_core.tif",
+      "size_mb": 0.6951,
+      "width": 5400,
+      "height": 4200,
+      "bands": 1,
+      "dtype": "uint8",
+      "crs": "EPSG:4326",
+      "res_x": 8.333e-05,
+      "res_y": 8.333e-05,
+      "bounds_wgs84_or_native": "76.70000,10.20000,77.15000,10.55000",
+      "nodata": "0.0",
+      "sampled_nodata_pct": 0.0
+    },
+    {
+      "phase": "Phase 5E",
+      "dataset_id": "HAB_HANSEN_TREECOVER2000_20N_070E",
+      "relative_path": "datasets/phase5e/habitat/hansen_treecover/hansen_gfc_2023_treecover2000_aoi_nilgiris_core.tif",
+      "size_mb": 3.1066,
+      "width": 2800,
+      "height": 2600,
+      "bands": 1,
+      "dtype": "uint8",
+      "crs": "EPSG:4326",
+      "res_x": 0.00025,
+      "res_y": 0.00025,
+      "bounds_wgs84_or_native": "76.25000,11.10000,76.95000,11.75000",
+      "nodata": "None",
+      "sampled_nodata_pct": 0.0
+    },
+    {
+      "phase": "Phase 5E",
+      "dataset_id": "HAB_HANSEN_TREECOVER2000_20N_070E",
+      "relative_path": "datasets/phase5e/habitat/hansen_treecover/hansen_gfc_2023_treecover2000_aoi_anamalai_valparai_core.tif",
+      "size_mb": 1.1969,
+      "width": 1800,
+      "height": 1400,
+      "bands": 1,
+      "dtype": "uint8",
+      "crs": "EPSG:4326",
+      "res_x": 0.00025,
+      "res_y": 0.00025,
+      "bounds_wgs84_or_native": "76.70000,10.20000,77.15000,10.55000",
+      "nodata": "None",
+      "sampled_nodata_pct": 0.0
+    }
+  ],
+  "overall_stage1_verdict": "PARTIAL_READY_FOR_BASELINE_PREP_WITH_CRITICAL_CAMERA_TRAP_AND_AUDIO_GAPS"
+}

@@ -1,0 +1,15 @@
+dataset_id,geographic_tier,geography,image_count,day_night_ir_empty_info,species_complementarity,overlap_note,status
+CT5G_HF_WILDINTEL_CAMTRAPDP,Global_Europe,"Doñana National Park, Spain (Camtrap DP)",999,verify_via_deployments_and_observations_csv,"European mammals/birds (adds genuine Camtrap DP images, night/IR & empty-frame workflow validation)",Overlaps wildintelproject/ictpr1d1 (identical sample filename R0001-DONA_0006__20201024_421.JPEG),approved_candidate_selective
+CT5G_HF_WILDINTEL_IBERIAN_REV0001,Global_Europe,"Doñana National Park, Spain",19616,verify_via_csv_metadata,Iberian mammals (high diversity of wild camera-trap poses/lighting; no Indian species overlap),Overlaps wildintelproject/dona_24 (identical sample filename R0001-DONA_0006__20201026_646.JPEG),approved_candidate_selective
+CT5G_HF_WILDINTEL_ICTPR1D1,Global_Europe,"Doñana National Park, Spain",999,verify_via_csv_metadata,Duplicate of CT5G_HF_WILDINTEL_CAMTRAPDP,Substantially overlaps CT5G_HF_WILDINTEL_CAMTRAPDP — do NOT ingest both,duplicate_overlap_skip
+CT5G_HF_WILDINTEL_DONA24,Global_Europe,"Doñana National Park, Spain",9742,verify_via_csv_metadata,Overlaps iberiancamtraprevision0001,Substantially overlaps CT5G_HF_WILDINTEL_IBERIAN_REV0001 — choose one,duplicate_overlap_skip
+CT5G_HF_IMAGEOMICS_THEWILDS,Global_NorthAmerica_Managed,"The Wilds safari park, Ohio, USA (Summer 2025)",15081,unverified_inspect_log_csvs_first,Managed safari-park wildlife (keep labeled separate from wild Western Ghats),None with Phase 1–5F,approved_candidate_selective_verify_labels
+CT5G_ZENODO_BORNEO_6627707,Global_TropicalAsia,"Tropical rainforest, Southeast Asia (SAFE Project / Borneo)",hundreds of thousands (256x256 downsized; verify xlsx),verify_via_xlsx_before_zip,Tropical rainforest Southeast Asian mammals/birds (closest biome match outside India/SL!),None with Phase 1–5F,approved_candidate_large_archive_requires_budget
+CT5G_FIGSHARE_TRAIT_32737458,Global,Unspecified/global insect monitoring,tracks.zip (verify image count inside),verify_via_readme,Small insect camera-trap trajectory complement (27.41 MB),None with Phase 1–5F,approved_candidate_small_under_50mb
+CT5G_GBIF_MICA_INBO,Global_Europe,"Belgium, Netherlands, Germany",116529,verify_in_camtrap_dp,Wetland mammals/birds (low tropical relevance),None,blocked_ssl_verification_do_not_bypass
+CT5G_GBIF_PENEDA_GERES,Global_Europe,"Peneda-Gerês National Park, Portugal",20240,verify_in_camtrap_dp,"European mammals (Canis lupus, Capreolus, Vulpes)",None,blocked_ssl_verification_do_not_bypass
+CT5G_HF_WILDINTEL_DONADATASET,Global_Europe,"Doñana National Park, Spain",33914,N/A (excluded),N/A (excluded),N/A,rejected_non_commercial
+CT5G_HF_WILDINTEL_IBERIAN_R1,Global_Europe,Spain,unverified_rejected_nc,N/A,N/A,N/A,rejected_non_commercial
+CT5G_HF_IMAGEOMICS_PUUM,Global,"Hawaii, USA",unverified_rejected_nc,N/A,N/A,N/A,rejected_non_commercial
+CT5G_HF_LILA_CDLA_MIRRORS,Global,North America / Global,varies,yes_lila,Held,Mirrors LILA datasets from Phase 5C,held_cdla_permissive
+CT5G_MENDELEY_KENYA_6MHRHN7RXC,Global_Africa,Kenya,unverified_api_401,unknown,African savanna,None,blocked_requires_auth_or_manual_check

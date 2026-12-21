@@ -1,0 +1,41 @@
+{
+  "schema_version": "5a.acquisition.1",
+  "phase": "5A_priority_dataset_acquisition",
+  "generated_at_utc": "2026-12-21T05:42:15+00:00",
+  "batch_budget_cap_mb": 50.0,
+  "total_downloaded_or_verified_bytes": 12230153,
+  "total_downloaded_or_verified_mb": 11.664,
+  "within_50mb_budget": true,
+  "new_raw_images_downloaded": 0,
+  "new_camera_trap_images_downloaded": 0,
+  "new_audio_downloaded": 0,
+  "new_videos_downloaded": 0,
+  "datasets_attempted": 15,
+  "dataset_status_counts": {
+    "acquired_complete": 10,
+    "failed": 5
+  },
+  "total_files_valid": 14,
+  "total_failures_logged": 17,
+  "duplicate_audit_counts": {
+    "unique": 14
+  },
+  "globi_total_interactions": 3872,
+  "globi_species_with_interactions": 22,
+  "wikipedia_missing_plants_recovered": [
+    "Asystasia gangetica",
+    "Calotropis gigantea"
+  ],
+  "camera_trap_decision": "0 raw camera-trap images downloaded: LILA sets use CDLA-Permissive-1.0 (held for approval); GBIF WII Rajaji is CC-BY-NC 4.0 (excluded); GBIF WG MACHINE_OBSERVATION CC-BY-SA/CC0 hits were Xeno-canto audio spectrograms (rejected). Tabular CC-BY/CC0 camera-trap datasets (CamTrapAsia, Dryad Tigers in India) were acquired instead.",
+  "outputs": [
+    "datasets/metadata/phase5a_acquisition_manifest.csv",
+    "datasets/reports/phase5a_dataset_download_report.csv",
+    "datasets/metadata/phase5a_licence_verification.csv",
+    "datasets/metadata/phase5a_duplicate_audit.csv",
+    "datasets/metadata/phase5a_camera_trap_coverage.csv",
+    "datasets/metadata/phase5a_species_coverage_update.csv",
+    "datasets/reports/phase5a_acquisition_failures.csv",
+    "datasets/reports/phase5a_acquisition_report.json",
+    "datasets/reports/phase5a_acquisition_report.md"
+  ]
+}

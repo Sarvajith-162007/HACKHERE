@@ -1,0 +1,102 @@
+{
+  "schema_version": "5f.meta_quality.2",
+  "status": "metadata_extracted_image_binaries_not_embedded",
+  "zip_path": "datasets/phase5e/camera_trap/incoming/poomale_export.zip",
+  "zip_bytes": 624959,
+  "zip_sha256": "98e34ad83b074ccf72daf9b2edb88b3cf47fee7bc8e468d456f462eb37accfdb",
+  "project_id": "2006208",
+  "project_name": "Poomale",
+  "country_code": "IND",
+  "embargo": "0",
+  "projects_count": 1,
+  "cameras_count": 19,
+  "deployments_count": 19,
+  "total_metadata_rows": 1650,
+  "embedded_image_binaries_in_zip": 0,
+  "local_image_binaries_extracted": 0,
+  "bucket_counts": {
+    "accepted_blank": 25,
+    "accepted_metadata_only": 1615,
+    "excluded": 8,
+    "unlabelled": 2
+  },
+  "licence_distribution_rows": {
+    "CC0": 1650
+  },
+  "duplicate_image_ids_count": 3,
+  "shared_filenames_count": 40,
+  "timestamp_range": {
+    "min": "2023-05-01 22:51:13",
+    "max": "2023-08-10 08:24:42"
+  },
+  "day_night_timestamp_derived": {
+    "day_06_18": 614,
+    "night_18_06": 1036
+  },
+  "camera_mode_verified_in_csv": false,
+  "sensitive_coordinates_masked": true,
+  "phase3_target_species_overlap": {
+    "Panthera pardus": 12,
+    "Macaca radiata": 8
+  },
+  "extracted_files": [
+    {
+      "file_name": "projects.csv",
+      "archive_member": "wildlife-insights_2d7c3dcc-68f0-49b5-9642-c6bef15fdcda_all-platform-data/projects.csv",
+      "relative_path": "datasets/phase5f/camera_trap/metadata/poomale_2006208/projects.csv",
+      "bytes": 947,
+      "sha256": "b8a9c7d03689499ed5073de8412c780f9132bd21f9a7bd0ca029a3441b8a4f3e",
+      "file_format": "csv"
+    },
+    {
+      "file_name": "Data-Dictionary-for-Data-Download.pdf",
+      "archive_member": "wildlife-insights_2d7c3dcc-68f0-49b5-9642-c6bef15fdcda_all-platform-data/Data-Dictionary-for-Data-Download.pdf",
+      "relative_path": "datasets/phase5f/camera_trap/metadata/poomale_2006208/Data-Dictionary-for-Data-Download.pdf",
+      "bytes": 59079,
+      "sha256": "221e319b8f0d51fc6f7cbe4385980ed23204caf223212477f866dad0bff8089c",
+      "file_format": "pdf"
+    },
+    {
+      "file_name": "deployments.csv",
+      "archive_member": "wildlife-insights_2d7c3dcc-68f0-49b5-9642-c6bef15fdcda_all-platform-data/deployments.csv",
+      "relative_path": "datasets/phase5f/camera_trap/metadata/poomale_2006208/deployments.csv",
+      "bytes": 4015,
+      "sha256": "67344d55865c7873011553e016480f222ce01defe35074d0ba03cc71847cd4c9",
+      "file_format": "csv"
+    },
+    {
+      "file_name": "Data-Use-and-Citation-Guide.pdf",
+      "archive_member": "wildlife-insights_2d7c3dcc-68f0-49b5-9642-c6bef15fdcda_all-platform-data/Data-Use-and-Citation-Guide.pdf",
+      "relative_path": "datasets/phase5f/camera_trap/metadata/poomale_2006208/Data-Use-and-Citation-Guide.pdf",
+      "bytes": 391468,
+      "sha256": "b7320bf28ca69476ae8e2785159c6584314f7117a24a9e8fa36f9b57be62eef7",
+      "file_format": "pdf"
+    },
+    {
+      "file_name": "images.csv",
+      "archive_member": "wildlife-insights_2d7c3dcc-68f0-49b5-9642-c6bef15fdcda_all-platform-data/images.csv",
+      "relative_path": "datasets/phase5f/camera_trap/metadata/poomale_2006208/images.csv",
+      "bytes": 636015,
+      "sha256": "0c06c38557d286930db890e0cb68f93b12c0325fba07fd68971f1a1295bf1feb",
+      "file_format": "csv"
+    },
+    {
+      "file_name": "Wildlife-Insights-Terms-of-Use-and-Privacy-Policy.pdf",
+      "archive_member": "wildlife-insights_2d7c3dcc-68f0-49b5-9642-c6bef15fdcda_all-platform-data/Wildlife-Insights-Terms-of-Use-and-Privacy-Policy.pdf",
+      "relative_path": "datasets/phase5f/camera_trap/metadata/poomale_2006208/Wildlife-Insights-Terms-of-Use-and-Privacy-Policy.pdf",
+      "bytes": 192438,
+      "sha256": "20aa16f5f4f1ed33fa03c036bbb7ce4dfbd417963e7c0e7ef4c38fa0e067e2c1",
+      "file_format": "pdf"
+    },
+    {
+      "file_name": "cameras.csv",
+      "archive_member": "wildlife-insights_2d7c3dcc-68f0-49b5-9642-c6bef15fdcda_all-platform-data/cameras.csv",
+      "relative_path": "datasets/phase5f/camera_trap/metadata/poomale_2006208/cameras.csv",
+      "bytes": 879,
+      "sha256": "74b76c6a71c3bbbc6fdf0e1f176bd1f7d467c7526b68276d2281ca0380c40b83",
+      "file_format": "csv"
+    }
+  ],
+  "videos_skipped": 0,
+  "unsafe_items_blocked": 0
+}

@@ -1,0 +1,14 @@
+{
+  "scientific_name": "Calotropis gigantea",
+  "common_name": "Giant Milkweed",
+  "category": "shrubs",
+  "source": "Wikipedia_EN",
+  "source_url": "https://en.wikipedia.org/wiki/Calotropis_gigantea",
+  "api_url": "https://en.wikipedia.org/api/rest_v1/page/summary/Calotropis_gigantea",
+  "licence": "CC-BY-SA 4.0",
+  "attribution": "Wikipedia contributors (CC-BY-SA 4.0)",
+  "title": "Calotropis gigantea",
+  "description": "Species of plant",
+  "extract": "Calotropis gigantea, the crown flower, is a species of Calotropis native to India, Cambodia, Vietnam, Bangladesh, Indonesia, Malaysia, Philippines, Thailand, Sri Lanka, China, Pakistan, and Nepal.",
+  "fetched_at_utc": "2026-12-21T05:42:14+00:00"
+}
