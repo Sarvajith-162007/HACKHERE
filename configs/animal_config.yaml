@@ -1,0 +1,59 @@
+# Animal Kingdom — Illustrative Selective Acquisition Configuration
+# IMPORTANT: All entries have enabled: false so nothing downloads automatically.
+# Flip enabled: true only after inspecting dataset metadata and approving the phase.
+# Scientific names are used as canonical species identifiers.
+
+kingdom: animals
+default_max_images: 200
+
+valid_categories:
+  - birds
+  - insects
+  - mammals
+  - aquatic
+  - reptiles
+  - amphibians
+  - other_animals
+
+selections:
+  - enabled: false
+    dataset_name: iNaturalist_2021
+    kingdom: animals
+    category: birds
+    metadata_path: null  # Set to local path of train.json / val.json after metadata-only fetch
+    require_licence_in: []  # e.g. ["CC0", "CC-BY", "CC-BY-NC"]
+    species:
+      - scientific_name: "Pavo cristatus"
+        common_name: "Indian Peafowl"
+        max_images: 500
+      - scientific_name: "Corvus splendens"
+        common_name: "House Crow"
+        max_images: 500
+
+  - enabled: false
+    dataset_name: CUB_200_2011
+    kingdom: animals
+    category: birds
+    metadata_path: null  # Local path to extracted CUB_200_2011 metadata directory
+    species: []
+
+  - enabled: false
+    dataset_name: IP102
+    kingdom: animals
+    category: insects
+    metadata_path: null  # Local path to IP102 metadata/annotation files
+    species: []
+
+  - enabled: false
+    dataset_name: FishNet
+    kingdom: animals
+    category: aquatic
+    metadata_path: null  # Local path to FishNet metadata CSV/JSON
+    species: []
+
+  - enabled: false
+    dataset_name: Caltech_Camera_Traps
+    kingdom: animals
+    category: mammals
+    metadata_path: null  # Local path to CCT COCO-style JSON metadata
+    species: []

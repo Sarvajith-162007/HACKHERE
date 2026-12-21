@@ -1,0 +1,20 @@
+# HACKHERE — Beyond the Canopy (Phase 1: Dataset Infrastructure)
+# Core dependencies (already verified installed in Python 3.14 environment)
+
+PyYAML>=6.0.1
+Pillow>=10.0.0
+requests>=2.31.0
+tqdm>=4.66.0
+pandas>=2.1.0
+numpy>=1.26.0
+pytest>=8.0.0
+
+# Phase 5E geospatial COG clipping (installed inside project-local .venv only):
+rasterio>=1.5.2
+
+# Optional / future-phase dependencies (DO NOT install until needed):
+# imagehash>=4.3.1        # Optional alternative perceptual hashing (Phase 1 includes built-in Pillow dHash)
+# scikit-learn>=1.4.0     # Evaluation metrics in future phase
+# torch>=2.4.0            # GPU training (RTX 5050, 8 GB VRAM) in future phase
+# torchvision>=0.19.0     # Vision backbones in future phase
+# timm>=1.0.0             # Pretrained biodiversity models in future phase

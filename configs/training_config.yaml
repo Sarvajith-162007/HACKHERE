@@ -1,0 +1,19 @@
+# Placeholder training configuration — NOT ACTIVE IN PHASE 1.
+# Model training is explicitly deferred until after dataset acquisition
+# and quality verification are approved.
+
+status: "placeholder_not_active"
+
+hardware_target:
+  gpu: "NVIDIA RTX 5050"
+  vram_gb: 8
+  system_ram_gb: 16
+  os: "Windows 11"
+
+planned_defaults:
+  mixed_precision: true
+  num_workers: 4
+  image_size: 224
+  batch_size: 32
+  animals_manifest_dir: "datasets/splits"
+  plants_manifest_dir: "datasets/splits"

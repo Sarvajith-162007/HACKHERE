@@ -1,0 +1,49 @@
+# Plant Kingdom — Illustrative Selective Acquisition Configuration
+# IMPORTANT: All entries have enabled: false so nothing downloads automatically.
+# Flip enabled: true only after inspecting dataset metadata and approving the phase.
+# Scientific names are used as canonical species identifiers.
+
+kingdom: plants
+default_max_images: 200
+
+valid_categories:
+  - trees
+  - flowers
+  - shrubs
+  - herbs
+  - ferns
+  - other_plants
+
+selections:
+  - enabled: false
+    dataset_name: PlantNet_300K_v2
+    kingdom: plants
+    category: flowers
+    metadata_path: null  # Local path to folder containing plantnet300K_metadata.csv & species_metadata.csv
+    require_licence_in: []  # e.g. ["cc-by-sa", "cc-by-nc", "cc-by-nc-sa"]
+    species:
+      - scientific_name: "Hibiscus rosa-sinensis"
+        common_name: "Chinese Hibiscus"
+        max_images: 300
+
+  - enabled: false
+    dataset_name: PlantVillage
+    kingdom: plants
+    category: other_plants
+    metadata_path: null  # Local path to PlantVillage directory
+    species: []
+
+  - enabled: false
+    dataset_name: iNaturalist_2021
+    kingdom: plants
+    category: trees
+    metadata_path: null
+    species: []
+
+  - enabled: false
+    dataset_name: GBIF
+    kingdom: plants
+    category: herbs
+    metadata_path: null  # Local path to exported Darwin Core Archive multimedia/occurrence CSV or JSON
+    require_licence_in: ["CC0", "CC-BY", "CC-BY-NC"]
+    species: []

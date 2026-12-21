@@ -1,0 +1,107 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.venv/
+venv/
+env/
+
+# IDE / OS
+.vscode/
+.idea/
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# Logs & temporary files
+logs/*.log
+*.tmp
+*.part
+
+# Downloaded dataset media (keep directory structure & metadata schemas tracked)
+datasets/animals/*/*/*
+datasets/plants/*/*/*
+datasets/processed/
+!datasets/**/.gitkeep
+
+# Model weights & experiment outputs
+models/animals/checkpoints/*
+models/animals/final/*
+models/plants/checkpoints/*
+models/plants/final/*
+experiments/animals/*
+experiments/plants/*
+!models/**/.gitkeep
+!experiments/**/.gitkeep
+
+# Local raw metadata caches
+datasets/raw_metadata/
+
+# ==========================================
+# Biodiversity dataset binary protection
+# ==========================================
+
+# Images
+datasets/**/*.jpg
+datasets/**/*.jpeg
+datasets/**/*.png
+datasets/**/*.JPG
+datasets/**/*.JPEG
+datasets/**/*.PNG
+
+# Audio
+datasets/**/*.wav
+datasets/**/*.m4a
+datasets/**/*.aac
+datasets/**/*.mp3
+datasets/**/*.ogg
+datasets/**/*.flac
+
+# Video
+datasets/**/*.mp4
+datasets/**/*.mov
+datasets/**/*.avi
+datasets/**/*.mkv
+
+# Geospatial raster binaries
+datasets/**/*.tif
+datasets/**/*.tiff
+
+# Archives and downloaded packages
+datasets/**/*.zip
+datasets/**/*.gz
+datasets.zip
+
+# Downloaded source documents and spreadsheets
+datasets/**/*.pdf
+datasets/**/*.xlsx
+
+# Camera-trap metadata: keep local until privacy review
+datasets/phase5f/camera_trap/metadata/
+datasets/phase5h/camera_trap/*/metadata/
+
+# Local environment and secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+
+# ==========================================
+# Biodiversity metadata - keep local for review
+# ==========================================
+
+datasets/metadata/image_records.csv
+datasets/metadata/download_manifest.csv
+datasets/splits/animals_train.csv
+datasets/splits/plants_train.csv
+
+# Camera-trap acquisition and geographic metadata
+datasets/phase5h/camera_trap/wildintel_camtrapdp/manifests/
+
+# Geospatial metadata containing coordinates
+datasets/phase5b/metadata/phase5b_aoi_and_stations.json
+datasets/phase5e/metadata/phase5e_wg_nilgiris_aoi.geojson

@@ -1,0 +1,81 @@
+# HACKHERE — Beyond the Canopy (OOTY HACKS 2026, Mission 02)
+# Phase 1: Dataset infrastructure & metadata pipeline configuration.
+# SAFETY DEFAULTS:
+#   - allow_downloads is false by default.
+#   - dry_run is true by default.
+#   - Never download complete large datasets automatically.
+
+project:
+  name: "Beyond the Canopy — HACKHERE"
+  phase: 1
+  root_env_var: "HACKHERE_ROOT"
+
+paths:
+  datasets_dir: "datasets"
+  animals_dir: "datasets/animals"
+  plants_dir: "datasets/plants"
+  metadata_dir: "datasets/metadata"
+  splits_dir: "datasets/splits"
+  reports_dir: "datasets/reports"
+  processed_dir: "datasets/processed"
+  models_dir: "models"
+  experiments_dir: "experiments"
+  logs_dir: "logs"
+
+acquisition:
+  allow_downloads: false
+  dry_run: true
+  default_max_images_per_species: 200
+  hard_max_images_per_species: 5000
+  request_timeout_seconds: 30
+  max_retries: 3
+  retry_backoff_seconds: 2.0
+  min_delay_between_requests_seconds: 0.25
+  chunk_size_bytes: 65536
+  skip_existing_valid: true
+  verify_ssl: true
+  user_agent: "HACKHERE-Biodiversity-Research/0.1 (non-commercial hackathon prototype)"
+  allowed_licences: []  # Empty = accept any recorded licence (still preserved in metadata)
+
+validation:
+  allowed_extensions:
+    - ".jpg"
+    - ".jpeg"
+    - ".png"
+    - ".webp"
+    - ".bmp"
+    - ".tif"
+    - ".tiff"
+  allowed_pil_formats:
+    - "JPEG"
+    - "PNG"
+    - "WEBP"
+    - "BMP"
+    - "TIFF"
+  min_width: 64
+  min_height: 64
+  max_file_size_mb: 50
+  compute_sha256: true
+  compute_dhash: true
+  dhash_hamming_threshold: 4
+
+splitting:
+  train_ratio: 0.70
+  validation_ratio: 0.15
+  test_ratio: 0.15
+  random_seed: 42
+  min_images_per_species_for_split: 10
+  min_train_images_per_species: 7
+  group_column_priority:
+    - "collection_or_recording_id"
+    - "location_id"
+    - "original_observation_id"
+    - "dataset_source"
+
+# Reference to kingdom-specific selection configs.
+selection_configs:
+  animals: "configs/animal_config.yaml"
+  plants: "configs/plant_config.yaml"
+
+# Inline selection overrides (keep empty or enabled: false until approved).
+selections: []
