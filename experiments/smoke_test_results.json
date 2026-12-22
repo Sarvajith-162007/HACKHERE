@@ -1,0 +1,136 @@
+{
+  "known_image": {
+    "status": "KNOWN_SPECIES",
+    "top1_confidence": 0.9549,
+    "rejection_threshold": 0.82,
+    "predictive_entropy": 0.3193,
+    "predictions": [
+      {
+        "scientific_name": "Axis axis",
+        "common_name": "Chital",
+        "kingdom": "animals",
+        "category": "mammals",
+        "confidence": 0.9549
+      },
+      {
+        "scientific_name": "Calotes versicolor",
+        "common_name": "Indian Garden Lizard",
+        "kingdom": "animals",
+        "category": "reptiles",
+        "confidence": 0.0035
+      },
+      {
+        "scientific_name": "Macaca radiata",
+        "common_name": "Bonnet Macaque",
+        "kingdom": "animals",
+        "category": "mammals",
+        "confidence": 0.0032
+      }
+    ],
+    "ecological_profile": {
+      "common_name": "Chital",
+      "kingdom": "animals",
+      "category": "mammals",
+      "summary": "The chital (Axis axis; ), also called spotted deer and axis deer, is a deer species native to the Indian subcontinent. It was first described by Johann Christian Polycarp Erxleben in 1777. A moderate-sized deer, male chital reach 90 cm (35 in) and females 70 cm (28 in) at the shoulder. While males weigh 70\u201390 kg (150\u2013200 lb), females weigh around 40\u201360 kg (88\u2013132 lb). It is sexually dimorphic; males are larger than females, and antlers are present only on males. The upper parts are golden to rufous, completely covered in white spots. The abdomen, rump, throat, insides of legs, ears, and tail are all white. The antlers, three-pronged, are nearly 1 m (3 ft 3 in) long.\n\n\n== Etymology ==\nThe vernacular name \"chital\" (pronounced ) comes from c\u012btal (Hindi: \u091a\u0940\u0924\u0932), derived from the Sanskrit word citrala (\u091a\u093f\u0924\u094d\u0930\u0932), meaning \"variegated\" or \"spotted\". The name of the cheetah has a similar origin. Va",
+      "source_url": "https://en.wikipedia.org/wiki/Chital",
+      "licence": "CC-BY-SA 4.0",
+      "globi_interactions": 166,
+      "taxonomy": {
+        "kingdom": "Animalia",
+        "phylum": "Chordata",
+        "class": "Mammalia",
+        "order": "Artiodactyla",
+        "family": "Cervidae",
+        "genus": "Axis",
+        "source": "GBIF_Backbone"
+      }
+    },
+    "model_backbone": "efficientnet_b0"
+  },
+  "unseen_camera_trap": {
+    "status": "KNOWN_SPECIES",
+    "top1_confidence": 0.8949,
+    "rejection_threshold": 0.82,
+    "predictive_entropy": 0.5122,
+    "predictions": [
+      {
+        "scientific_name": "Pavo cristatus",
+        "common_name": "Indian Peafowl",
+        "kingdom": "animals",
+        "category": "birds",
+        "confidence": 0.8949
+      },
+      {
+        "scientific_name": "Halcyon smyrnensis",
+        "common_name": "White-throated Kingfisher",
+        "kingdom": "animals",
+        "category": "birds",
+        "confidence": 0.0588
+      },
+      {
+        "scientific_name": "Varanus bengalensis",
+        "common_name": "Bengal Monitor",
+        "kingdom": "animals",
+        "category": "reptiles",
+        "confidence": 0.0147
+      }
+    ],
+    "ecological_profile": {
+      "common_name": "Indian Peafowl",
+      "kingdom": "animals",
+      "category": "birds",
+      "summary": "The Indian peafowl (Pavo cristatus), also known as the common peafowl, or blue peafowl, is a species of peafowl native to the Indian subcontinent. While it originated in the Indian subcontinent, it has since been introduced to many other parts of the world. Male peafowl are referred to as peacocks, and female peafowl are referred to as peahens, although both sexes are often referred to colloquially as a \"peacock\".\nThe Indian peafowl displays a marked form of sexual dimorphism. The brightly coloured male has a blue coloured head with a fan-shaped crest and is best known for his long train. The train is made up of elongated upper-tail covert feathers with colourful eyespots. These stiff feathers are raised into a fan and quivered in a display during courtship. The peahen is predominantly brown in colour, with a white face and iridescent green lower neck, and lacks the elaborate train. Ther",
+      "source_url": "https://en.wikipedia.org/wiki/Indian_peafowl",
+      "licence": "CC-BY-SA 4.0",
+      "globi_interactions": 68,
+      "taxonomy": {
+        "kingdom": "Animalia",
+        "phylum": "Chordata",
+        "class": "Aves",
+        "order": "Galliformes",
+        "family": "Phasianidae",
+        "genus": "Pavo",
+        "source": "GBIF_Backbone"
+      }
+    },
+    "model_backbone": "efficientnet_b0"
+  },
+  "audio_test": {
+    "status": "DETECTED_SOUND",
+    "predictions": [
+      {
+        "label": "Duttaphrynus melanostictus",
+        "confidence": 0.7485,
+        "is_environment": false
+      },
+      {
+        "label": "Hoplobatrachus tigerinus",
+        "confidence": 0.0557,
+        "is_environment": false
+      },
+      {
+        "label": "Panthera pardus",
+        "confidence": 0.0429,
+        "is_environment": false
+      }
+    ],
+    "ecological_profile": {
+      "common_name": "Common Indian Toad",
+      "kingdom": "animals",
+      "category": "amphibians",
+      "summary": "Duttaphrynus melanostictus is commonly called Asian common toad, Asian black-spined toad, Asian toad, black-spectacled toad, common Sunda toad, and Javanese toad. It is probably a complex of more than one true toad species that is widely distributed in South and Southeast Asia.\nThe species grows to about 20 cm (8 in) long. Asian common toads breed during the monsoon, and their tadpoles are black. Young toads may be seen in large numbers after monsoon rains finish.\n\n\n== Distribution and habitat ==\n\nAsian common toads occur widely from northern Pakistan through Nepal, Bangladesh, India including the Andaman and Nicobar Islands, Sri Lanka, Myanmar, Thailand, Laos, Vietnam, Cambodia, southern China, Taiwan, Hong Kong and Macau to Malaysia, Singapore, and the Indonesian islands of Sumatra, Java, Borneo, Anambas and Natuna Islands. They have been recorded from sea level up to 1,800 m (5,900 ft",
+      "source_url": "https://en.wikipedia.org/wiki/Duttaphrynus_melanostictus",
+      "licence": "CC-BY-SA 4.0",
+      "globi_interactions": 69,
+      "taxonomy": {
+        "kingdom": "Animalia",
+        "phylum": "Chordata",
+        "class": "Amphibia",
+        "order": "Anura",
+        "family": "Bufonidae",
+        "genus": "Duttaphrynus",
+        "source": "GBIF_Backbone"
+      }
+    }
+  }
+}

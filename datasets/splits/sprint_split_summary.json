@@ -1,0 +1,213 @@
+{
+  "vision": {
+    "animals": {
+      "kingdom": "animals",
+      "total_eligible_images": 3461,
+      "train_count": 2420,
+      "validation_count": 520,
+      "test_count": 521,
+      "species_split_counts": {
+        "axis_axis": {
+          "train": 140,
+          "validation": 30,
+          "test": 30
+        },
+        "calotes_calotes": {
+          "train": 124,
+          "validation": 26,
+          "test": 28
+        },
+        "calotes_versicolor": {
+          "train": 140,
+          "validation": 30,
+          "test": 30
+        },
+        "duttaphrynus_melanostictus": {
+          "train": 140,
+          "validation": 30,
+          "test": 30
+        },
+        "etroplus_suratensis": {
+          "train": 78,
+          "validation": 17,
+          "test": 17
+        },
+        "euphlyctis_cyanophlyctis": {
+          "train": 137,
+          "validation": 30,
+          "test": 29
+        },
+        "halcyon_smyrnensis": {
+          "train": 140,
+          "validation": 30,
+          "test": 30
+        },
+        "hoplobatrachus_tigerinus": {
+          "train": 140,
+          "validation": 30,
+          "test": 30
+        },
+        "jamides_celeno": {
+          "train": 140,
+          "validation": 30,
+          "test": 30
+        },
+        "leptosia_nina": {
+          "train": 138,
+          "validation": 30,
+          "test": 30
+        },
+        "macaca_radiata": {
+          "train": 140,
+          "validation": 30,
+          "test": 30
+        },
+        "neptis_hylas": {
+          "train": 140,
+          "validation": 30,
+          "test": 30
+        },
+        "ocypode_ceratophthalmus": {
+          "train": 127,
+          "validation": 27,
+          "test": 27
+        },
+        "oreochromis_niloticus": {
+          "train": 138,
+          "validation": 30,
+          "test": 30
+        },
+        "panthera_pardus": {
+          "train": 139,
+          "validation": 30,
+          "test": 30
+        },
+        "pavo_cristatus": {
+          "train": 139,
+          "validation": 30,
+          "test": 30
+        },
+        "varanus_bengalensis": {
+          "train": 140,
+          "validation": 30,
+          "test": 30
+        },
+        "zosterops_palpebrosus": {
+          "train": 140,
+          "validation": 30,
+          "test": 30
+        }
+      },
+      "insufficient_species": [],
+      "leakage_check_passed": true
+    },
+    "plants": {
+      "kingdom": "plants",
+      "total_eligible_images": 784,
+      "train_count": 548,
+      "validation_count": 118,
+      "test_count": 118,
+      "species_split_counts": {
+        "asystasia_gangetica": {
+          "train": 139,
+          "validation": 30,
+          "test": 30
+        },
+        "calotropis_gigantea": {
+          "train": 139,
+          "validation": 30,
+          "test": 30
+        },
+        "hibiscus_rosa_sinensis": {
+          "train": 134,
+          "validation": 29,
+          "test": 29
+        },
+        "mallotus_philippensis": {
+          "train": 136,
+          "validation": 29,
+          "test": 29
+        }
+      },
+      "insufficient_species": [],
+      "leakage_check_passed": true
+    },
+    "unified": {
+      "train_count": 2968,
+      "validation_count": 638,
+      "test_count": 639,
+      "species_count": 22,
+      "leakage_train_val": 0,
+      "leakage_train_test": 0,
+      "leakage_val_test": 0
+    }
+  },
+  "audio": {
+    "train_count": 87,
+    "validation_count": 17,
+    "test_count": 16,
+    "classes": 10,
+    "per_class": {
+      "Axis axis": {
+        "train": 2,
+        "validation": 0,
+        "test": 0,
+        "total": 2
+      },
+      "Duttaphrynus melanostictus": {
+        "train": 15,
+        "validation": 3,
+        "test": 3,
+        "total": 21
+      },
+      "Euphlyctis cyanophlyctis": {
+        "train": 1,
+        "validation": 0,
+        "test": 0,
+        "total": 1
+      },
+      "Halcyon smyrnensis": {
+        "train": 30,
+        "validation": 6,
+        "test": 6,
+        "total": 42
+      },
+      "Hoplobatrachus tigerinus": {
+        "train": 1,
+        "validation": 0,
+        "test": 0,
+        "total": 1
+      },
+      "Macaca radiata": {
+        "train": 2,
+        "validation": 0,
+        "test": 0,
+        "total": 2
+      },
+      "Panthera pardus": {
+        "train": 12,
+        "validation": 2,
+        "test": 2,
+        "total": 16
+      },
+      "Pavo cristatus": {
+        "train": 12,
+        "validation": 3,
+        "test": 3,
+        "total": 18
+      },
+      "Zosterops palpebrosus": {
+        "train": 2,
+        "validation": 1,
+        "test": 0,
+        "total": 3
+      },
+      "background_environment": {
+        "train": 10,
+        "validation": 2,
+        "test": 2,
+        "total": 14
+      }
+    }
+  }
+}

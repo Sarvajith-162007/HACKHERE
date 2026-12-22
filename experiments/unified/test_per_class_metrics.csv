@@ -1,0 +1,23 @@
+class_name,precision,recall,f1_score,support
+Asystasia gangetica,0.9667,0.9667,0.9667,30
+Axis axis,1.0,1.0,1.0,30
+Calotes calotes,0.9231,0.8571,0.8889,28
+Calotes versicolor,0.8889,0.8,0.8421,30
+Calotropis gigantea,0.9655,0.9333,0.9492,30
+Duttaphrynus melanostictus,0.9259,0.8333,0.8772,30
+Etroplus suratensis,0.8333,0.8824,0.8571,17
+Euphlyctis cyanophlyctis,0.8065,0.8621,0.8333,29
+Halcyon smyrnensis,0.9,0.9,0.9,30
+Hibiscus rosa-sinensis,0.9032,0.9655,0.9333,29
+Hoplobatrachus tigerinus,0.8621,0.8333,0.8475,30
+Jamides celeno,0.963,0.8667,0.9123,30
+Leptosia nina,0.9091,1.0,0.9524,30
+Macaca radiata,0.963,0.8667,0.9123,30
+Mallotus philippensis,0.9,0.931,0.9153,29
+Neptis hylas,0.9667,0.9667,0.9667,30
+Ocypode ceratophthalmus,0.8966,0.963,0.9286,27
+Oreochromis niloticus,0.9333,0.9333,0.9333,30
+Panthera pardus,0.9333,0.9333,0.9333,30
+Pavo cristatus,0.8529,0.9667,0.9062,30
+Varanus bengalensis,0.8065,0.8333,0.8197,30
+Zosterops palpebrosus,0.9,0.9,0.9,30

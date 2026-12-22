@@ -294,3 +294,40 @@
 
 ### Stopped After Audit
 - Awaiting explicit user direction before any further acquisition or Stage 1 split/preparation work.
+
+## Phase 6A – Accelerated Multi-Modality Dataset Acquisition (2026-12-21)
+
+### Completed
+- Created separate workspace `datasets/phase6_acquisition/` (`images/`, `camera_trap/`, `animal_audio/`, `environmental_audio/`, `videos/`, `text/`, `ecological/`, `geospatial/`, `metadata/`, `manifests/`, `reports/`, `teammate_packages/`).
+- Implemented reusable utilities [phase6a_utils.py](../src/dataset/phase6a_utils.py) (strict token-based licence validator fixing all Phase 5J review edge cases, atomic resumable downloads with `Retry-After` and permanent-HTTP fail-fast, cross-phase SHA-256 baseline dedup index), acquisition engine [phase6a_acquisition.py](../src/dataset/phase6a_acquisition.py), and offline tests [test_phase6a_acquisition.py](../tests/test_phase6a_acquisition.py) (**`82 passed, 1 deselected`** in `2.79s`).
+- Acquired and integrity-verified **`46` brand-new unique files (`200.70 MB`, `0` duplicates against Phase 1–5J hashes)**:
+  - **Camera-trap (`7` files, `96.31 MB`):** `Figshare TRAIT 32737458` (`CC-BY 4.0`, all `5` files MD5-verified, insect/non-insect trajectories) + `Zenodo 6627707` Borneo tropical rainforest (`CC-BY 4.0`, `CT_image_data_info2.xlsx` `68.86 MB` + code ZIP MD5-verified; `4.06 GB` image ZIP deferred to Member 1).
+  - **Environmental audio (`11` files):** Western Ghats & India soundscapes (`Valparai / Selaliparai` dawn chorus, *Malabar Whistling-thrush*, *Indian Scimitar-Babbler*, *Forest Wagtail*, stream ambience, India soundscape — `CC0`/`CC-BY`/`CC-BY-SA`, separated from species-labelled animal vocalisations).
+  - **Text (`22` files):** Full Wikipedia plaintext ecology/habitat/diet/behaviour/threats extracts (`CC-BY-SA 4.0`) for **all `22/22` target species**.
+  - **Ecological (`1` file):** Authoritative **Catalogue of Life (`3LR`) vs GBIF Backbone** reconciliation JSON for the 2 `order` conflicts (*Oreochromis niloticus*, *Etroplus suratensis*: `Cichliformes` vs `Perciformes`).
+  - **Geospatial (`5` GeoTIFFs, zero overlap with 5B/5D/5E):** `JRC Global Surface Water v1.4` (`70E_20N`: `seasonality`, `recurrence`, `transitions`), `Copernicus DEM GLO-90 N12E075` (Kodagu/Coorg/Poomale), and lossless remote COG-clipped **`ESA WorldCover 10m 2021` Kodagu/Coorg** (`7800×6600`, `DEFLATE`, `CC-BY 4.0`).
+- Recorded **`12` Wikimedia `HTTP 429` rate-limited failures** (`4` env audio + `8` target-species WebM videos) honestly in `phase6a_download_failures.csv` without bypassing rate limits, plus **`8` pending manual/restricted items** in `phase6a_pending_and_restricted.csv`.
+- Produced all central/per-modality manifests, licence register, SHA-256 ledger, species/geographic coverage updates, and **4 standardized teammate task packages** (`member1`–`member4`).
+- Verified all Phase 1–5J protected assets untouched (`4,245` images, `106` orig + `106` derived MP3 audio, `3` baseline env OGGs, `14` Phase 5A files, `10` Phase 5B files, `1` Phase 5D file, `4` Phase 5E GeoTIFFs, `7` Poomale metadata files, `100` WildINTEL JPEGs; **`39.35 GB` free disk**).
+
+## Sprint End-to-End Training, Evaluation & Demo (2026-12-22)
+
+### Completed
+- Installed native Windows **`torch 2.11.0+cu128`**, **`torchvision 0.26.0+cu128`**, and **`torchaudio 2.11.0+cu128`** inside `.venv` (`Python 3.14.3`) and verified CUDA execution on **`NVIDIA GeForce RTX 5050 Laptop GPU`**.
+- Built leakage-safe grouped splits via [build_sprint_splits.py](../src/preprocessing/build_sprint_splits.py) (`datasets/splits/sprint_split_summary.json`):
+  - `animals`: `2,420 / 520 / 521` (`18` spp, `leakage_check_passed: true`)
+  - `plants`: `548 / 118 / 118` (`4` spp, `leakage_check_passed: true`)
+  - `unified`: `2,968 / 638 / 639` (`22` spp, `0` cross-split group overlap)
+  - `audio`: `87 / 17 / 16` (`10` classes: `9` animal spp + `background_environment`)
+- Added non-destructive `256px` JPEG thumbnail caching in `experiments/.thumb_cache/` (gitignored; raw `datasets/` untouched) inside [vision_trainer.py](../src/training/vision_trainer.py) and parallel headless VLC decoding (`--no-video`, 4 workers) inside [audio_training.py](../src/training/audio_training.py).
+- Trained and evaluated **all 4 models on RTX 5050 CUDA** (`experiments/sprint_training_summary.json`; total `2,112.6s`):
+  - **`unified_22_biodiversity`** (`EfficientNet-B0`, `10` ep, `15.67 MB`): val **`87.62%`**, test Top-1 **`90.92%`**, Top-3 **`96.24%`**, Macro-F1 **`90.80%`** (every species F1 ≥ `81.97%`), MSP Open-Set AUROC **`0.6869`** (`known_mean_msp=0.8440`, `unknown_mean_msp=0.6113`, `balanced_threshold=0.82`).
+  - **`animals_18_species`** (`EfficientNet-B0`, `10` ep, `15.64 MB`): val **`87.31%`**, test Top-1 **`89.64%`**, Top-3 **`97.70%`**, Macro-F1 **`89.69%`**, MSP Open-Set AUROC **`0.7587`**.
+  - **`plants_4_species`** (`EfficientNet-B0`, `10` ep, `15.57 MB`): val **`96.61%`**, test Top-1 **`95.76%`**, Top-3 **`100.00%`**, Macro-F1 **`95.73%`**, MSP Open-Set AUROC **`0.8823`**.
+  - **`audio_10_classes`** (`SmallBioacousticCNN_LogMel`, `35` ep, `1.22 MB`): val **`70.59%`**, test Top-1 **`50.00%`**, Top-3 **`75.00%`**, Macro-F1 **`38.98%`** (honest small-data baseline: `87` train clips across `10` classes, `5` classes have test support).
+- Built unified inference engine [inference.py](../app/backend/inference.py) (vision + audio + Wikipedia/taxonomy/GloBI ecological context) and Streamlit UI [app.py](../app/frontend/app.py).
+- Verified end-to-end smoke test [smoke_test_e2e.py](../src/evaluation/smoke_test_e2e.py) (`experiments/smoke_test_results.json`):
+  - Known test image (`Axis axis`) → `KNOWN_SPECIES: Chital` (`95.49%`).
+  - Known test audio (`Duttaphrynus melanostictus`) → `DETECTED_SOUND` (`74.85%`).
+  - Unseen Spanish night-IR camera-trap image (`R0001-DONA_0006__20201024_421.JPEG`) → overconfident `Pavo cristatus` (`89.49%`), concretely illustrating why MSP baseline needs stronger OOD scoring (e.g., energy/Mahalanobis/foundation embeddings) in future work.
+- Fixed UTF-8 BOM reading (`utf-8-sig`) in [test_phase6a_acquisition.py](../tests/test_phase6a_acquisition.py) without modifying raw Phase 6A CSVs.

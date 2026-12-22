@@ -19,6 +19,7 @@ desktop.ini
 logs/*.log
 *.tmp
 *.part
+experiments/.thumb_cache/
 
 # Downloaded dataset media (keep directory structure & metadata schemas tracked)
 datasets/animals/*/*/*
@@ -26,13 +27,15 @@ datasets/plants/*/*/*
 datasets/processed/
 !datasets/**/.gitkeep
 
-# Model weights & experiment outputs
+# Model weights & large checkpoints (keep metrics & reports tracked)
 models/animals/checkpoints/*
 models/animals/final/*
 models/plants/checkpoints/*
 models/plants/final/*
-experiments/animals/*
-experiments/plants/*
+models/unified/*
+models/audio/final/*
+*.pt
+*.pth
 !models/**/.gitkeep
 !experiments/**/.gitkeep
 

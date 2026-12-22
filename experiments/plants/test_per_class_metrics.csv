@@ -1,0 +1,5 @@
+class_name,precision,recall,f1_score,support
+Asystasia gangetica,0.9677,1.0,0.9836,30
+Calotropis gigantea,1.0,0.9,0.9474,30
+Hibiscus rosa-sinensis,0.9333,0.9655,0.9492,29
+Mallotus philippensis,0.9333,0.9655,0.9492,29

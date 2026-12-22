@@ -1,0 +1,11 @@
+class_name,precision,recall,f1_score,support
+Axis axis,0.0,0.0,0.0,0
+Duttaphrynus melanostictus,1.0,0.6667,0.8,3
+Euphlyctis cyanophlyctis,0.0,0.0,0.0,0
+Halcyon smyrnensis,1.0,0.1667,0.2857,6
+Hoplobatrachus tigerinus,0.0,0.0,0.0,0
+Macaca radiata,0.0,0.0,0.0,0
+Panthera pardus,0.4,1.0,0.5714,2
+Pavo cristatus,1.0,0.3333,0.5,3
+Zosterops palpebrosus,0.0,0.0,0.0,0
+background_environment,0.4,1.0,0.5714,2

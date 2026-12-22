@@ -1,0 +1,38 @@
+{
+  "unified": {
+    "backbone": "efficientnet_b0",
+    "train_seconds": 1104.9,
+    "best_val_acc": 0.8762,
+    "test_top1": 0.9092,
+    "test_top3": 0.9624,
+    "test_macro_f1": 0.908,
+    "open_set_auroc": 0.6869
+  },
+  "animals": {
+    "backbone": "efficientnet_b0",
+    "train_seconds": 731.7,
+    "best_val_acc": 0.8731,
+    "test_top1": 0.8964,
+    "test_top3": 0.977,
+    "test_macro_f1": 0.8969,
+    "open_set_auroc": 0.7587
+  },
+  "plants": {
+    "backbone": "efficientnet_b0",
+    "train_seconds": 77.5,
+    "best_val_acc": 0.9661,
+    "test_top1": 0.9576,
+    "test_top3": 1.0,
+    "test_macro_f1": 0.9573,
+    "open_set_auroc": 0.8823
+  },
+  "audio": {
+    "backbone": "SmallBioacousticCNN_LogMel",
+    "train_seconds": 64.2,
+    "best_val_acc": 0.7059,
+    "test_top1": 0.5,
+    "test_top3": 0.75,
+    "test_macro_f1": 0.3898,
+    "open_set_auroc": null
+  }
+}

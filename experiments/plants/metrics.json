@@ -1,0 +1,108 @@
+{
+  "task_name": "plants_4_species",
+  "backbone": "efficientnet_b0",
+  "device": "cuda",
+  "epochs": 10,
+  "train_seconds": 77.5,
+  "best_val_acc": 0.9661,
+  "open_set_threshold": 0.85,
+  "model_path": "models/plants/final/plant_best.pt",
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 1.0492,
+      "train_acc": 0.6642,
+      "val_acc": 0.9407,
+      "seconds": 25.1
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.4837,
+      "train_acc": 0.9252,
+      "val_acc": 0.9322,
+      "seconds": 10.8
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.336,
+      "train_acc": 0.9617,
+      "val_acc": 0.9492,
+      "seconds": 8.5
+    },
+    {
+      "epoch": 4,
+      "train_loss": 0.2908,
+      "train_acc": 0.9781,
+      "val_acc": 0.9153,
+      "seconds": 5.5
+    },
+    {
+      "epoch": 5,
+      "train_loss": 0.2814,
+      "train_acc": 0.9781,
+      "val_acc": 0.9661,
+      "seconds": 5.1
+    },
+    {
+      "epoch": 6,
+      "train_loss": 0.2952,
+      "train_acc": 0.9781,
+      "val_acc": 0.9576,
+      "seconds": 4.7
+    },
+    {
+      "epoch": 7,
+      "train_loss": 0.2688,
+      "train_acc": 0.9891,
+      "val_acc": 0.9576,
+      "seconds": 4.4
+    },
+    {
+      "epoch": 8,
+      "train_loss": 0.2551,
+      "train_acc": 0.9909,
+      "val_acc": 0.9576,
+      "seconds": 4.2
+    },
+    {
+      "epoch": 9,
+      "train_loss": 0.253,
+      "train_acc": 0.9891,
+      "val_acc": 0.9661,
+      "seconds": 4.5
+    },
+    {
+      "epoch": 10,
+      "train_loss": 0.2547,
+      "train_acc": 0.9927,
+      "val_acc": 0.9576,
+      "seconds": 4.6
+    }
+  ],
+  "test_metrics": {
+    "samples": 118,
+    "num_classes": 4,
+    "top1_accuracy": 0.9576,
+    "top3_accuracy": 1.0,
+    "macro_precision": 0.9586,
+    "macro_recall": 0.9578,
+    "macro_f1": 0.9573,
+    "weighted_precision": 0.959,
+    "weighted_recall": 0.9576,
+    "weighted_f1": 0.9575,
+    "per_class_csv": "test_per_class_metrics.csv",
+    "confusion_matrix_png": "test_confusion_matrix.png"
+  },
+  "open_set_unknown_rejection": {
+    "available": true,
+    "known_count": 118,
+    "unknown_count": 120,
+    "auroc_known_vs_unknown": 0.8823,
+    "known_mean_msp": 0.889,
+    "unknown_mean_msp": 0.6061,
+    "threshold_at_95pct_known_tpr": 0.5615,
+    "fpr_unknown_accepted_at_95tpr": 0.5167,
+    "balanced_threshold": 0.85,
+    "balanced_accuracy": 0.802
+  }
+}
