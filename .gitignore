@@ -17,9 +17,12 @@ desktop.ini
 
 # Logs & temporary files
 logs/*.log
+debug.log
 *.tmp
 *.part
 experiments/.thumb_cache/
+.tmp/
+.birdnet_appdata/
 
 # Downloaded dataset media (keep directory structure & metadata schemas tracked)
 datasets/animals/*/*/*
@@ -36,6 +39,13 @@ models/unified/*
 models/audio/final/*
 *.pt
 *.pth
+models/**/*.pt
+models/**/*.pth
+models/**/*.pb
+models/**/*.onnx
+models/**/*.h5
+experiments/animals/*
+experiments/plants/*
 !models/**/.gitkeep
 !experiments/**/.gitkeep
 
@@ -59,7 +69,9 @@ datasets/**/*.wav
 datasets/**/*.m4a
 datasets/**/*.aac
 datasets/**/*.mp3
+datasets/**/*.mpga
 datasets/**/*.ogg
+datasets/**/*.oga
 datasets/**/*.flac
 
 # Video
@@ -75,7 +87,14 @@ datasets/**/*.tiff
 # Archives and downloaded packages
 datasets/**/*.zip
 datasets/**/*.gz
+datasets/**/*.npz
 datasets.zip
+
+# Stage 8 large generated datasets, embeddings, and intermediate experiment outputs
+datasets/phase8/embeddings/
+datasets/phase8/segments/
+datasets/phase8/splits/
+datasets/phase8/experiments/
 
 # Downloaded source documents and spreadsheets
 datasets/**/*.pdf

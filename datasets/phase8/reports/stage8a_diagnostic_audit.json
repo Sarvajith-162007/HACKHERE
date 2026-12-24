@@ -1,0 +1,715 @@
+{
+  "recording_and_segment_audit": {
+    "total_flac_files": 1115,
+    "recordings_with_valid_segments": 1114,
+    "excluded_recordings": [
+      "WGH_0282_001_20181204_165000.flac"
+    ],
+    "annotations_for_excluded_recordings": [
+      {
+        "Filename": "WGH_0282_001_20181204_165000.flac",
+        "Start Time (s)": "193.0",
+        "End Time (s)": "193.8",
+        "Low Freq (Hz)": "1586",
+        "High Freq (Hz)": "2790",
+        "Species eBird Code": "????"
+      },
+      {
+        "Filename": "WGH_0282_001_20181204_165000.flac",
+        "Start Time (s)": "193.0",
+        "End Time (s)": "193.8",
+        "Low Freq (Hz)": "1586",
+        "High Freq (Hz)": "2790",
+        "Species eBird Code": "????"
+      },
+      {
+        "Filename": "WGH_0282_001_20181204_165000.flac",
+        "Start Time (s)": "202.3",
+        "End Time (s)": "203.2",
+        "Low Freq (Hz)": "1638",
+        "High Freq (Hz)": "2730",
+        "Species eBird Code": "????"
+      },
+      {
+        "Filename": "WGH_0282_001_20181204_165000.flac",
+        "Start Time (s)": "202.3",
+        "End Time (s)": "203.2",
+        "Low Freq (Hz)": "1638",
+        "High Freq (Hz)": "2730",
+        "Species eBird Code": "????"
+      }
+    ],
+    "segment_duration_breakdown": {
+      "exact_5.0s": 16480,
+      "partial_2.0_to_4.99s": 101
+    }
+  },
+  "train_val_test": {
+    "birdnet_v3": {
+      "recording_heldout": {
+        "segment_level": {
+          "train": {
+            "n_items": 11344,
+            "threshold": 0.8,
+            "macro_precision": 0.4507,
+            "macro_recall": 0.7817,
+            "macro_f1": 0.5433,
+            "weighted_f1": 0.6522,
+            "micro_precision": 0.5342,
+            "micro_recall": 0.7176,
+            "micro_f1": 0.6125,
+            "macro_ap": 0.6003,
+            "micro_ap": 0.6904
+          },
+          "validation": {
+            "n_items": 2548,
+            "threshold": 0.8,
+            "macro_precision": 0.1984,
+            "macro_recall": 0.2409,
+            "macro_f1": 0.197,
+            "weighted_f1": 0.455,
+            "micro_precision": 0.4114,
+            "micro_recall": 0.4269,
+            "micro_f1": 0.419,
+            "macro_ap": 0.1987,
+            "micro_ap": 0.4334
+          },
+          "test": {
+            "n_items": 2689,
+            "threshold": 0.8,
+            "macro_precision": 0.1762,
+            "macro_recall": 0.1887,
+            "macro_f1": 0.1708,
+            "weighted_f1": 0.47,
+            "micro_precision": 0.4011,
+            "micro_recall": 0.4339,
+            "micro_f1": 0.4169,
+            "macro_ap": 0.1652,
+            "micro_ap": 0.4351
+          }
+        },
+        "recording_level": {
+          "train": {
+            "n_items": 780,
+            "threshold": 0.85,
+            "macro_precision": 0.3563,
+            "macro_recall": 0.7529,
+            "macro_f1": 0.4609,
+            "weighted_f1": 0.5423,
+            "micro_precision": 0.382,
+            "micro_recall": 0.7139,
+            "micro_f1": 0.4977,
+            "macro_ap": 0.5683,
+            "micro_ap": 0.5959
+          },
+          "validation": {
+            "n_items": 167,
+            "threshold": 0.85,
+            "macro_precision": 0.2268,
+            "macro_recall": 0.3926,
+            "macro_f1": 0.2696,
+            "weighted_f1": 0.4083,
+            "micro_precision": 0.2767,
+            "micro_recall": 0.4811,
+            "micro_f1": 0.3513,
+            "macro_ap": 0.317,
+            "micro_ap": 0.4015
+          },
+          "test": {
+            "n_items": 167,
+            "threshold": 0.85,
+            "macro_precision": 0.1976,
+            "macro_recall": 0.3688,
+            "macro_f1": 0.2389,
+            "weighted_f1": 0.3889,
+            "micro_precision": 0.2475,
+            "micro_recall": 0.49,
+            "micro_f1": 0.3289,
+            "macro_ap": 0.2562,
+            "micro_ap": 0.3847
+          }
+        }
+      },
+      "site_heldout": {
+        "segment_level": {
+          "train": {
+            "n_items": 13277,
+            "threshold": 0.3,
+            "macro_precision": 0.1031,
+            "macro_recall": 0.9966,
+            "macro_f1": 0.1748,
+            "weighted_f1": 0.3579,
+            "micro_precision": 0.1229,
+            "micro_recall": 0.9838,
+            "micro_f1": 0.2185,
+            "macro_ap": 0.6122,
+            "micro_ap": 0.6447
+          },
+          "validation": {
+            "n_items": 1985,
+            "threshold": 0.3,
+            "macro_precision": 0.0383,
+            "macro_recall": 0.326,
+            "macro_f1": 0.064,
+            "weighted_f1": 0.118,
+            "micro_precision": 0.0451,
+            "micro_recall": 0.4204,
+            "micro_f1": 0.0814,
+            "macro_ap": 0.0474,
+            "micro_ap": 0.0455
+          },
+          "test": {
+            "n_items": 1319,
+            "threshold": 0.3,
+            "macro_precision": 0.0329,
+            "macro_recall": 0.3087,
+            "macro_f1": 0.0497,
+            "weighted_f1": 0.0808,
+            "micro_precision": 0.0282,
+            "micro_recall": 0.2712,
+            "micro_f1": 0.0512,
+            "macro_ap": 0.0473,
+            "micro_ap": 0.0289
+          }
+        },
+        "recording_level": {
+          "train": {
+            "n_items": 852,
+            "threshold": 0.7,
+            "macro_precision": 0.1767,
+            "macro_recall": 0.9281,
+            "macro_f1": 0.2817,
+            "weighted_f1": 0.4103,
+            "micro_precision": 0.1969,
+            "micro_recall": 0.9021,
+            "micro_f1": 0.3232,
+            "macro_ap": 0.5643,
+            "micro_ap": 0.5684
+          },
+          "validation": {
+            "n_items": 147,
+            "threshold": 0.7,
+            "macro_precision": 0.067,
+            "macro_recall": 0.2709,
+            "macro_f1": 0.1008,
+            "weighted_f1": 0.1412,
+            "micro_precision": 0.0745,
+            "micro_recall": 0.3556,
+            "micro_f1": 0.1232,
+            "macro_ap": 0.1129,
+            "micro_ap": 0.079
+          },
+          "test": {
+            "n_items": 115,
+            "threshold": 0.7,
+            "macro_precision": 0.0731,
+            "macro_recall": 0.2613,
+            "macro_f1": 0.0969,
+            "weighted_f1": 0.1145,
+            "micro_precision": 0.0595,
+            "micro_recall": 0.2595,
+            "micro_f1": 0.0968,
+            "macro_ap": 0.1277,
+            "micro_ap": 0.0623
+          }
+        }
+      }
+    },
+    "perch_v2": {
+      "recording_heldout": {
+        "segment_level": {
+          "train": {
+            "n_items": 11344,
+            "threshold": 0.7,
+            "macro_precision": 0.4022,
+            "macro_recall": 0.944,
+            "macro_f1": 0.5376,
+            "weighted_f1": 0.6797,
+            "micro_precision": 0.4642,
+            "micro_recall": 0.8943,
+            "micro_f1": 0.6111,
+            "macro_ap": 0.717,
+            "micro_ap": 0.7785
+          },
+          "validation": {
+            "n_items": 2548,
+            "threshold": 0.7,
+            "macro_precision": 0.1708,
+            "macro_recall": 0.2944,
+            "macro_f1": 0.1937,
+            "weighted_f1": 0.4652,
+            "micro_precision": 0.3243,
+            "micro_recall": 0.4897,
+            "micro_f1": 0.3902,
+            "macro_ap": 0.2082,
+            "micro_ap": 0.459
+          },
+          "test": {
+            "n_items": 2689,
+            "threshold": 0.7,
+            "macro_precision": 0.1878,
+            "macro_recall": 0.2623,
+            "macro_f1": 0.2061,
+            "weighted_f1": 0.5126,
+            "micro_precision": 0.3388,
+            "micro_recall": 0.5428,
+            "micro_f1": 0.4172,
+            "macro_ap": 0.1942,
+            "micro_ap": 0.4822
+          }
+        },
+        "recording_level": {
+          "train": {
+            "n_items": 780,
+            "threshold": 0.7,
+            "macro_precision": 0.2748,
+            "macro_recall": 0.9474,
+            "macro_f1": 0.4057,
+            "weighted_f1": 0.4997,
+            "micro_precision": 0.2786,
+            "micro_recall": 0.9205,
+            "micro_f1": 0.4277,
+            "macro_ap": 0.6666,
+            "micro_ap": 0.696
+          },
+          "validation": {
+            "n_items": 167,
+            "threshold": 0.7,
+            "macro_precision": 0.1697,
+            "macro_recall": 0.4765,
+            "macro_f1": 0.2309,
+            "weighted_f1": 0.3677,
+            "micro_precision": 0.1795,
+            "micro_recall": 0.5985,
+            "micro_f1": 0.2762,
+            "macro_ap": 0.2865,
+            "micro_ap": 0.4068
+          },
+          "test": {
+            "n_items": 167,
+            "threshold": 0.7,
+            "macro_precision": 0.1614,
+            "macro_recall": 0.4364,
+            "macro_f1": 0.216,
+            "weighted_f1": 0.3597,
+            "micro_precision": 0.1661,
+            "micro_recall": 0.5976,
+            "micro_f1": 0.26,
+            "macro_ap": 0.2805,
+            "micro_ap": 0.3921
+          }
+        }
+      },
+      "site_heldout": {
+        "segment_level": {
+          "train": {
+            "n_items": 13277,
+            "threshold": 0.25,
+            "macro_precision": 0.1177,
+            "macro_recall": 0.9989,
+            "macro_f1": 0.1991,
+            "weighted_f1": 0.3741,
+            "micro_precision": 0.1426,
+            "micro_recall": 0.9909,
+            "micro_f1": 0.2493,
+            "macro_ap": 0.733,
+            "micro_ap": 0.7442
+          },
+          "validation": {
+            "n_items": 1985,
+            "threshold": 0.25,
+            "macro_precision": 0.0378,
+            "macro_recall": 0.2816,
+            "macro_f1": 0.0613,
+            "weighted_f1": 0.1157,
+            "micro_precision": 0.0488,
+            "micro_recall": 0.3737,
+            "micro_f1": 0.0863,
+            "macro_ap": 0.0435,
+            "micro_ap": 0.0423
+          },
+          "test": {
+            "n_items": 1319,
+            "threshold": 0.25,
+            "macro_precision": 0.042,
+            "macro_recall": 0.2706,
+            "macro_f1": 0.0604,
+            "weighted_f1": 0.1036,
+            "micro_precision": 0.0363,
+            "micro_recall": 0.2764,
+            "micro_f1": 0.0642,
+            "macro_ap": 0.0491,
+            "micro_ap": 0.0329
+          }
+        },
+        "recording_level": {
+          "train": {
+            "n_items": 852,
+            "threshold": 0.55,
+            "macro_precision": 0.1615,
+            "macro_recall": 0.9807,
+            "macro_f1": 0.2658,
+            "weighted_f1": 0.3762,
+            "micro_precision": 0.1754,
+            "micro_recall": 0.9645,
+            "micro_f1": 0.2969,
+            "macro_ap": 0.6806,
+            "micro_ap": 0.6715
+          },
+          "validation": {
+            "n_items": 147,
+            "threshold": 0.55,
+            "macro_precision": 0.0612,
+            "macro_recall": 0.3616,
+            "macro_f1": 0.1008,
+            "weighted_f1": 0.1441,
+            "micro_precision": 0.0762,
+            "micro_recall": 0.4444,
+            "micro_f1": 0.1301,
+            "macro_ap": 0.0916,
+            "micro_ap": 0.0697
+          },
+          "test": {
+            "n_items": 115,
+            "threshold": 0.55,
+            "macro_precision": 0.0806,
+            "macro_recall": 0.3725,
+            "macro_f1": 0.1203,
+            "weighted_f1": 0.1531,
+            "micro_precision": 0.0751,
+            "micro_recall": 0.3946,
+            "micro_f1": 0.1262,
+            "macro_ap": 0.1259,
+            "micro_ap": 0.0707
+          }
+        }
+      }
+    }
+  },
+  "learning_curves": {
+    "birdnet_v3": [
+      {
+        "fraction": 0.2,
+        "n_train_recordings": 156,
+        "n_train_segments": 2315,
+        "threshold": 0.65,
+        "train_macro_f1": 0.5889,
+        "val_macro_f1": 0.1347,
+        "train_micro_f1": 0.674,
+        "val_micro_f1": 0.3509,
+        "val_macro_ap": 0.1355
+      },
+      {
+        "fraction": 0.4,
+        "n_train_recordings": 312,
+        "n_train_segments": 4660,
+        "threshold": 0.7,
+        "train_macro_f1": 0.564,
+        "val_macro_f1": 0.155,
+        "train_micro_f1": 0.6393,
+        "val_micro_f1": 0.3622,
+        "val_macro_ap": 0.1556
+      },
+      {
+        "fraction": 0.6,
+        "n_train_recordings": 468,
+        "n_train_segments": 6705,
+        "threshold": 0.8,
+        "train_macro_f1": 0.6012,
+        "val_macro_f1": 0.1827,
+        "train_micro_f1": 0.6473,
+        "val_micro_f1": 0.4118,
+        "val_macro_ap": 0.1866
+      },
+      {
+        "fraction": 0.8,
+        "n_train_recordings": 624,
+        "n_train_segments": 9074,
+        "threshold": 0.8,
+        "train_macro_f1": 0.5753,
+        "val_macro_f1": 0.1936,
+        "train_micro_f1": 0.6294,
+        "val_micro_f1": 0.4165,
+        "val_macro_ap": 0.1909
+      },
+      {
+        "fraction": 1.0,
+        "n_train_recordings": 780,
+        "n_train_segments": 11344,
+        "threshold": 0.8,
+        "train_macro_f1": 0.5433,
+        "val_macro_f1": 0.197,
+        "train_micro_f1": 0.6125,
+        "val_micro_f1": 0.419,
+        "val_macro_ap": 0.1987
+      }
+    ],
+    "perch_v2": [
+      {
+        "fraction": 0.2,
+        "n_train_recordings": 156,
+        "n_train_segments": 2315,
+        "threshold": 0.65,
+        "train_macro_f1": 0.6422,
+        "val_macro_f1": 0.1286,
+        "train_micro_f1": 0.7488,
+        "val_micro_f1": 0.3836,
+        "val_macro_ap": 0.14
+      },
+      {
+        "fraction": 0.4,
+        "n_train_recordings": 312,
+        "n_train_segments": 4660,
+        "threshold": 0.75,
+        "train_macro_f1": 0.6834,
+        "val_macro_f1": 0.1608,
+        "train_micro_f1": 0.7401,
+        "val_micro_f1": 0.4184,
+        "val_macro_ap": 0.1772
+      },
+      {
+        "fraction": 0.6,
+        "n_train_recordings": 468,
+        "n_train_segments": 6705,
+        "threshold": 0.75,
+        "train_macro_f1": 0.6505,
+        "val_macro_f1": 0.1934,
+        "train_micro_f1": 0.7079,
+        "val_micro_f1": 0.4263,
+        "val_macro_ap": 0.2142
+      },
+      {
+        "fraction": 0.8,
+        "n_train_recordings": 624,
+        "n_train_segments": 9074,
+        "threshold": 0.75,
+        "train_macro_f1": 0.6206,
+        "val_macro_f1": 0.2029,
+        "train_micro_f1": 0.6812,
+        "val_micro_f1": 0.4271,
+        "val_macro_ap": 0.2149
+      },
+      {
+        "fraction": 1.0,
+        "n_train_recordings": 780,
+        "n_train_segments": 11344,
+        "threshold": 0.7,
+        "train_macro_f1": 0.5376,
+        "val_macro_f1": 0.1937,
+        "train_micro_f1": 0.6111,
+        "val_micro_f1": 0.3902,
+        "val_macro_ap": 0.2082
+      }
+    ]
+  },
+  "per_species_threshold_analysis": {
+    "birdnet_v3": {
+      "recording_heldout": {
+        "segment_global_test": {
+          "n_items": 2689,
+          "threshold": 0.8,
+          "macro_precision": 0.1762,
+          "macro_recall": 0.1887,
+          "macro_f1": 0.1708,
+          "weighted_f1": 0.47,
+          "micro_precision": 0.4011,
+          "micro_recall": 0.4339,
+          "micro_f1": 0.4169,
+          "macro_ap": 0.1652,
+          "micro_ap": 0.4351
+        },
+        "segment_per_species_val_calibrated_test": {
+          "macro_precision": 0.1429,
+          "macro_recall": 0.3427,
+          "macro_f1": 0.1545,
+          "weighted_f1": 0.4584,
+          "micro_precision": 0.1216,
+          "micro_recall": 0.5576,
+          "micro_f1": 0.1996
+        },
+        "recording_global_test": {
+          "n_items": 167,
+          "threshold": 0.85,
+          "macro_precision": 0.1976,
+          "macro_recall": 0.3688,
+          "macro_f1": 0.2389,
+          "weighted_f1": 0.3889,
+          "micro_precision": 0.2475,
+          "micro_recall": 0.49,
+          "micro_f1": 0.3289,
+          "macro_ap": 0.2562,
+          "micro_ap": 0.3847
+        },
+        "recording_per_species_val_calibrated_test": {
+          "macro_precision": 0.1771,
+          "macro_recall": 0.4086,
+          "macro_f1": 0.2079,
+          "weighted_f1": 0.3811,
+          "micro_precision": 0.1248,
+          "micro_recall": 0.5339,
+          "micro_f1": 0.2023
+        },
+        "per_species_seg_threshold_stats": {
+          "min": 0.1,
+          "median": 0.6,
+          "max": 0.9
+        }
+      },
+      "site_heldout": {
+        "segment_global_test": {
+          "n_items": 1319,
+          "threshold": 0.3,
+          "macro_precision": 0.0329,
+          "macro_recall": 0.3087,
+          "macro_f1": 0.0497,
+          "weighted_f1": 0.0808,
+          "micro_precision": 0.0282,
+          "micro_recall": 0.2712,
+          "micro_f1": 0.0512,
+          "macro_ap": 0.0473,
+          "micro_ap": 0.0289
+        },
+        "segment_per_species_val_calibrated_test": {
+          "macro_precision": 0.034,
+          "macro_recall": 0.3237,
+          "macro_f1": 0.0446,
+          "weighted_f1": 0.0698,
+          "micro_precision": 0.0272,
+          "micro_recall": 0.2554,
+          "micro_f1": 0.0491
+        },
+        "recording_global_test": {
+          "n_items": 115,
+          "threshold": 0.7,
+          "macro_precision": 0.0731,
+          "macro_recall": 0.2613,
+          "macro_f1": 0.0969,
+          "weighted_f1": 0.1145,
+          "micro_precision": 0.0595,
+          "micro_recall": 0.2595,
+          "micro_f1": 0.0968,
+          "macro_ap": 0.1277,
+          "micro_ap": 0.0623
+        },
+        "recording_per_species_val_calibrated_test": {
+          "macro_precision": 0.0824,
+          "macro_recall": 0.4062,
+          "macro_f1": 0.0929,
+          "weighted_f1": 0.1211,
+          "micro_precision": 0.0478,
+          "micro_recall": 0.3568,
+          "micro_f1": 0.0843
+        },
+        "per_species_seg_threshold_stats": {
+          "min": 0.1,
+          "median": 0.25,
+          "max": 0.9
+        }
+      }
+    },
+    "perch_v2": {
+      "recording_heldout": {
+        "segment_global_test": {
+          "n_items": 2689,
+          "threshold": 0.7,
+          "macro_precision": 0.1878,
+          "macro_recall": 0.2623,
+          "macro_f1": 0.2061,
+          "weighted_f1": 0.5126,
+          "micro_precision": 0.3388,
+          "micro_recall": 0.5428,
+          "micro_f1": 0.4172,
+          "macro_ap": 0.1942,
+          "micro_ap": 0.4822
+        },
+        "segment_per_species_val_calibrated_test": {
+          "macro_precision": 0.1568,
+          "macro_recall": 0.3565,
+          "macro_f1": 0.1708,
+          "weighted_f1": 0.4833,
+          "micro_precision": 0.148,
+          "micro_recall": 0.6059,
+          "micro_f1": 0.2379
+        },
+        "recording_global_test": {
+          "n_items": 167,
+          "threshold": 0.7,
+          "macro_precision": 0.1614,
+          "macro_recall": 0.4364,
+          "macro_f1": 0.216,
+          "weighted_f1": 0.3597,
+          "micro_precision": 0.1661,
+          "micro_recall": 0.5976,
+          "micro_f1": 0.26,
+          "macro_ap": 0.2805,
+          "micro_ap": 0.3921
+        },
+        "recording_per_species_val_calibrated_test": {
+          "macro_precision": 0.1703,
+          "macro_recall": 0.4464,
+          "macro_f1": 0.2064,
+          "weighted_f1": 0.3805,
+          "micro_precision": 0.119,
+          "micro_recall": 0.5657,
+          "micro_f1": 0.1967
+        },
+        "per_species_seg_threshold_stats": {
+          "min": 0.1,
+          "median": 0.5,
+          "max": 0.9
+        }
+      },
+      "site_heldout": {
+        "segment_global_test": {
+          "n_items": 1319,
+          "threshold": 0.25,
+          "macro_precision": 0.042,
+          "macro_recall": 0.2706,
+          "macro_f1": 0.0604,
+          "weighted_f1": 0.1036,
+          "micro_precision": 0.0363,
+          "micro_recall": 0.2764,
+          "micro_f1": 0.0642,
+          "macro_ap": 0.0491,
+          "micro_ap": 0.0329
+        },
+        "segment_per_species_val_calibrated_test": {
+          "macro_precision": 0.0378,
+          "macro_recall": 0.2787,
+          "macro_f1": 0.0474,
+          "weighted_f1": 0.0724,
+          "micro_precision": 0.0281,
+          "micro_recall": 0.2082,
+          "micro_f1": 0.0496
+        },
+        "recording_global_test": {
+          "n_items": 115,
+          "threshold": 0.55,
+          "macro_precision": 0.0806,
+          "macro_recall": 0.3725,
+          "macro_f1": 0.1203,
+          "weighted_f1": 0.1531,
+          "micro_precision": 0.0751,
+          "micro_recall": 0.3946,
+          "micro_f1": 0.1262,
+          "macro_ap": 0.1259,
+          "micro_ap": 0.0707
+        },
+        "recording_per_species_val_calibrated_test": {
+          "macro_precision": 0.0727,
+          "macro_recall": 0.3764,
+          "macro_f1": 0.0941,
+          "weighted_f1": 0.1305,
+          "micro_precision": 0.0638,
+          "micro_recall": 0.3514,
+          "micro_f1": 0.108
+        },
+        "per_species_seg_threshold_stats": {
+          "min": 0.1,
+          "median": 0.25,
+          "max": 0.8
+        }
+      }
+    }
+  }
+}

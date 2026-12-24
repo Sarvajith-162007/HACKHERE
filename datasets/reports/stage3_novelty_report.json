@@ -1,0 +1,1394 @@
+{
+  "generated_at_utc": "2026-12-23T04:32:57+00:00",
+  "config": {
+    "quality_gates": {
+      "visual": {
+        "min_side_px": 256,
+        "min_blur_variance": 15.0,
+        "min_embedding_norm": 0.5
+      },
+      "audio": {
+        "min_duration_s": 2.0,
+        "min_rms": 0.0005,
+        "max_clipping_ratio": 0.01,
+        "min_snr_db": 3.0,
+        "min_embedding_norm": 0.5
+      }
+    },
+    "novelty_scoring": {
+      "validation_cosine_quantile": 0.05,
+      "validation_mahalanobis_quantile": 0.95,
+      "validation_entropy_quantile": 0.95,
+      "min_prob_margin": 0.15
+    },
+    "hdbscan": {
+      "visual": {
+        "min_cluster_size": 5,
+        "min_samples": 3,
+        "metric": "euclidean"
+      },
+      "audio": {
+        "min_cluster_size": 3,
+        "min_samples": 2,
+        "metric": "euclidean"
+      }
+    },
+    "ecological_correlation": {
+      "max_nasa_power_distance_deg": 1.0,
+      "min_supported_year": 2020,
+      "max_supported_year": 2024
+    }
+  },
+  "modalities": {
+    "visual_animals": {
+      "embedding_dim": 384,
+      "thresholds": {
+        "cosine_sim_min": 0.2882,
+        "mahalanobis_dist_max": 26.0014,
+        "entropy_max": 0.6238,
+        "prob_margin_min": 0.15
+      },
+      "validation_triage_counts": {
+        "known": 454,
+        "uncertain_known": 53,
+        "potentially_unfamiliar_biological": 13,
+        "poor_quality_or_noise": 1
+      },
+      "test_triage_counts": {
+        "known": 454,
+        "uncertain_known": 49,
+        "potentially_unfamiliar_biological": 14,
+        "poor_quality_or_noise": 3
+      },
+      "test_false_unfamiliar_rate": 0.0269,
+      "test_quality_rejected_count": 3,
+      "hdbscan_test_all": {
+        "modality": "visual_animals_test",
+        "num_observations": 520,
+        "min_cluster_size": 5,
+        "min_samples": 3,
+        "metric": "euclidean",
+        "num_clusters": 13,
+        "noise_count": 123,
+        "noise_fraction": 0.2365,
+        "silhouette_score": 0.181,
+        "davies_bouldin_index": 1.8197,
+        "clusters": [
+          {
+            "cluster_id": 4,
+            "modality": "visual_animals_test",
+            "size": 73,
+            "representative_observation_ids": [
+              "inat_348928242_636447092",
+              "inat_30263062_47269889",
+              "inat_20872269_32203789"
+            ],
+            "mean_centroid_cosine": 0.6399,
+            "predicted_class_distribution": {
+              "euphlyctis_cyanophlyctis": 31,
+              "duttaphrynus_melanostictus": 21,
+              "hoplobatrachus_tigerinus": 21
+            },
+            "triage_state_distribution": {
+              "known": 68,
+              "uncertain_known": 5
+            }
+          },
+          {
+            "cluster_id": 11,
+            "modality": "visual_animals_test",
+            "size": 65,
+            "representative_observation_ids": [
+              "inat_103698658_173616907",
+              "inat_258750484_464320196",
+              "inat_19675664_30304572"
+            ],
+            "mean_centroid_cosine": 0.6175,
+            "predicted_class_distribution": {
+              "jamides_celeno": 25,
+              "neptis_hylas": 25,
+              "leptosia_nina": 14,
+              "varanus_bengalensis": 1
+            },
+            "triage_state_distribution": {
+              "known": 61,
+              "uncertain_known": 4
+            }
+          },
+          {
+            "cluster_id": 8,
+            "modality": "visual_animals_test",
+            "size": 49,
+            "representative_observation_ids": [
+              "gbif_4936838749_0",
+              "gbif_4863934276_4",
+              "gbif_4863934276_3"
+            ],
+            "mean_centroid_cosine": 0.6418,
+            "predicted_class_distribution": {
+              "calotes_calotes": 24,
+              "calotes_versicolor": 17,
+              "varanus_bengalensis": 8
+            },
+            "triage_state_distribution": {
+              "known": 48,
+              "uncertain_known": 1
+            }
+          },
+          {
+            "cluster_id": 2,
+            "modality": "visual_animals_test",
+            "size": 29,
+            "representative_observation_ids": [
+              "inat_200892994_354524634",
+              "inat_201663763_356025459",
+              "inat_126932699_215431154"
+            ],
+            "mean_centroid_cosine": 0.6186,
+            "predicted_class_distribution": {
+              "halcyon_smyrnensis": 24,
+              "pavo_cristatus": 4,
+              "varanus_bengalensis": 1
+            },
+            "triage_state_distribution": {
+              "known": 23,
+              "uncertain_known": 4,
+              "potentially_unfamiliar_biological": 1,
+              "poor_quality_or_noise": 1
+            }
+          },
+          {
+            "cluster_id": 9,
+            "modality": "visual_animals_test",
+            "size": 29,
+            "representative_observation_ids": [
+              "inat_316438673_571719302",
+              "inat_190767331_334499273",
+              "inat_254105689_455081679"
+            ],
+            "mean_centroid_cosine": 0.7519,
+            "predicted_class_distribution": {
+              "axis_axis": 29
+            },
+            "triage_state_distribution": {
+              "known": 29
+            }
+          },
+          {
+            "cluster_id": 1,
+            "modality": "visual_animals_test",
+            "size": 26,
+            "representative_observation_ids": [
+              "inat_401212339_736373357",
+              "inat_146024261_250956733",
+              "inat_94531070_156823097"
+            ],
+            "mean_centroid_cosine": 0.759,
+            "predicted_class_distribution": {
+              "ocypode_ceratophthalmus": 26
+            },
+            "triage_state_distribution": {
+              "known": 26
+            }
+          },
+          {
+            "cluster_id": 0,
+            "modality": "visual_animals_test",
+            "size": 25,
+            "representative_observation_ids": [
+              "inat_324163413_586673916",
+              "inat_287280649_516539905",
+              "inat_226639870_401977697"
+            ],
+            "mean_centroid_cosine": 0.6964,
+            "predicted_class_distribution": {
+              "macaca_radiata": 25
+            },
+            "triage_state_distribution": {
+              "known": 25
+            }
+          },
+          {
+            "cluster_id": 6,
+            "modality": "visual_animals_test",
+            "size": 22,
+            "representative_observation_ids": [
+              "inat_55378307_88177569",
+              "inat_292663338_526686356",
+              "inat_129253177_219631560"
+            ],
+            "mean_centroid_cosine": 0.7585,
+            "predicted_class_distribution": {
+              "etroplus_suratensis": 14,
+              "oreochromis_niloticus": 8
+            },
+            "triage_state_distribution": {
+              "known": 20,
+              "uncertain_known": 2
+            }
+          },
+          {
+            "cluster_id": 3,
+            "modality": "visual_animals_test",
+            "size": 20,
+            "representative_observation_ids": [
+              "inat_156462821_270555581",
+              "inat_45573673_72270825",
+              "inat_141691640_242798521"
+            ],
+            "mean_centroid_cosine": 0.7561,
+            "predicted_class_distribution": {
+              "pavo_cristatus": 20
+            },
+            "triage_state_distribution": {
+              "known": 20
+            }
+          },
+          {
+            "cluster_id": 7,
+            "modality": "visual_animals_test",
+            "size": 19,
+            "representative_observation_ids": [
+              "inat_256402831_459706693",
+              "inat_251194713_449410082",
+              "inat_34214349_53814028"
+            ],
+            "mean_centroid_cosine": 0.6618,
+            "predicted_class_distribution": {
+              "zosterops_palpebrosus": 18,
+              "calotes_versicolor": 1
+            },
+            "triage_state_distribution": {
+              "known": 19
+            }
+          },
+          {
+            "cluster_id": 10,
+            "modality": "visual_animals_test",
+            "size": 18,
+            "representative_observation_ids": [
+              "inat_20392918_31491603",
+              "inat_205847817_364012019",
+              "inat_104024849_174245201"
+            ],
+            "mean_centroid_cosine": 0.7169,
+            "predicted_class_distribution": {
+              "panthera_pardus": 18
+            },
+            "triage_state_distribution": {
+              "known": 18
+            }
+          },
+          {
+            "cluster_id": 5,
+            "modality": "visual_animals_test",
+            "size": 16,
+            "representative_observation_ids": [
+              "inat_281764835_506181012",
+              "inat_165930064_287284630",
+              "inat_345755312_630155836"
+            ],
+            "mean_centroid_cosine": 0.7215,
+            "predicted_class_distribution": {
+              "oreochromis_niloticus": 16
+            },
+            "triage_state_distribution": {
+              "known": 15,
+              "poor_quality_or_noise": 1
+            }
+          },
+          {
+            "cluster_id": 12,
+            "modality": "visual_animals_test",
+            "size": 6,
+            "representative_observation_ids": [
+              "inat_108364134_182434249",
+              "gbif_6919369466_0",
+              "inat_176580759_307013954"
+            ],
+            "mean_centroid_cosine": 0.7795,
+            "predicted_class_distribution": {
+              "leptosia_nina": 5,
+              "jamides_celeno": 1
+            },
+            "triage_state_distribution": {
+              "known": 6
+            }
+          }
+        ]
+      },
+      "hdbscan_test_flagged": {
+        "modality": "visual_animals_flagged_test",
+        "num_observations": 63,
+        "min_cluster_size": 3,
+        "min_samples": 2,
+        "metric": "euclidean",
+        "num_clusters": 5,
+        "noise_count": 33,
+        "noise_fraction": 0.5238,
+        "silhouette_score": 0.1148,
+        "davies_bouldin_index": 1.8994,
+        "clusters": [
+          {
+            "cluster_id": 2,
+            "modality": "visual_animals_flagged_test",
+            "size": 9,
+            "representative_observation_ids": [
+              "inat_85607389_140880830",
+              "inat_328726755_595738679",
+              "inat_397853140_729758447"
+            ],
+            "mean_centroid_cosine": 0.636,
+            "predicted_class_distribution": {
+              "euphlyctis_cyanophlyctis": 5,
+              "duttaphrynus_melanostictus": 2,
+              "hoplobatrachus_tigerinus": 2
+            },
+            "triage_state_distribution": {
+              "uncertain_known": 9
+            }
+          },
+          {
+            "cluster_id": 0,
+            "modality": "visual_animals_flagged_test",
+            "size": 8,
+            "representative_observation_ids": [
+              "inat_273122424_491279556",
+              "inat_223140610_395337659",
+              "inat_349028959_636636504"
+            ],
+            "mean_centroid_cosine": 0.6557,
+            "predicted_class_distribution": {
+              "varanus_bengalensis": 3,
+              "pavo_cristatus": 3,
+              "halcyon_smyrnensis": 1,
+              "neptis_hylas": 1
+            },
+            "triage_state_distribution": {
+              "uncertain_known": 6,
+              "potentially_unfamiliar_biological": 2
+            }
+          },
+          {
+            "cluster_id": 4,
+            "modality": "visual_animals_flagged_test",
+            "size": 5,
+            "representative_observation_ids": [
+              "inat_66811189_107790431",
+              "inat_129259026_219641442",
+              "inat_57903035_92401082"
+            ],
+            "mean_centroid_cosine": 0.697,
+            "predicted_class_distribution": {
+              "hoplobatrachus_tigerinus": 1,
+              "pavo_cristatus": 1,
+              "panthera_pardus": 1,
+              "leptosia_nina": 1,
+              "neptis_hylas": 1
+            },
+            "triage_state_distribution": {
+              "uncertain_known": 5
+            }
+          },
+          {
+            "cluster_id": 1,
+            "modality": "visual_animals_flagged_test",
+            "size": 4,
+            "representative_observation_ids": [
+              "inat_366740034_669674976",
+              "inat_193679384_340251997",
+              "inat_419975878_774084966"
+            ],
+            "mean_centroid_cosine": 0.685,
+            "predicted_class_distribution": {
+              "panthera_pardus": 3,
+              "duttaphrynus_melanostictus": 1
+            },
+            "triage_state_distribution": {
+              "uncertain_known": 2,
+              "potentially_unfamiliar_biological": 2
+            }
+          },
+          {
+            "cluster_id": 3,
+            "modality": "visual_animals_flagged_test",
+            "size": 4,
+            "representative_observation_ids": [
+              "inat_286731625_515507527",
+              "inat_168799103_292586237",
+              "inat_237474827_422638353"
+            ],
+            "mean_centroid_cosine": 0.7896,
+            "predicted_class_distribution": {
+              "leptosia_nina": 2,
+              "jamides_celeno": 1,
+              "varanus_bengalensis": 1
+            },
+            "triage_state_distribution": {
+              "uncertain_known": 4
+            }
+          }
+        ]
+      },
+      "ecological_linkage_counts": {
+        "geo_linked": 520,
+        "globi_linked": 520,
+        "climate_linked": 197,
+        "raster_linked": 124
+      }
+    },
+    "visual_plants": {
+      "embedding_dim": 384,
+      "thresholds": {
+        "cosine_sim_min": 0.3902,
+        "mahalanobis_dist_max": 25.045,
+        "entropy_max": 0.7047,
+        "prob_margin_min": 0.15
+      },
+      "validation_triage_counts": {
+        "known": 108,
+        "uncertain_known": 6,
+        "potentially_unfamiliar_biological": 4
+      },
+      "test_triage_counts": {
+        "known": 106,
+        "uncertain_known": 9,
+        "potentially_unfamiliar_biological": 3
+      },
+      "test_false_unfamiliar_rate": 0.0254,
+      "test_quality_rejected_count": 0,
+      "hdbscan_test_all": {
+        "modality": "visual_plants_test",
+        "num_observations": 118,
+        "min_cluster_size": 5,
+        "min_samples": 3,
+        "metric": "euclidean",
+        "num_clusters": 4,
+        "noise_count": 5,
+        "noise_fraction": 0.0424,
+        "silhouette_score": 0.2059,
+        "davies_bouldin_index": 1.7688,
+        "clusters": [
+          {
+            "cluster_id": 3,
+            "modality": "visual_plants_test",
+            "size": 30,
+            "representative_observation_ids": [
+              "inat_35870291_56617730",
+              "inat_259914579_466663264",
+              "inat_16513998_24857657"
+            ],
+            "mean_centroid_cosine": 0.6468,
+            "predicted_class_distribution": {
+              "mallotus_philippensis": 29,
+              "asystasia_gangetica": 1
+            },
+            "triage_state_distribution": {
+              "known": 27,
+              "uncertain_known": 3
+            }
+          },
+          {
+            "cluster_id": 2,
+            "modality": "visual_plants_test",
+            "size": 29,
+            "representative_observation_ids": [
+              "inat_229502744_407386579",
+              "inat_372879136_681408136",
+              "gbif_4866468015_0"
+            ],
+            "mean_centroid_cosine": 0.6634,
+            "predicted_class_distribution": {
+              "asystasia_gangetica": 29
+            },
+            "triage_state_distribution": {
+              "known": 27,
+              "uncertain_known": 2
+            }
+          },
+          {
+            "cluster_id": 0,
+            "modality": "visual_plants_test",
+            "size": 27,
+            "representative_observation_ids": [
+              "gbif_4866471261_0",
+              "gbif_4866466885_0",
+              "gbif_5109162770_1"
+            ],
+            "mean_centroid_cosine": 0.7542,
+            "predicted_class_distribution": {
+              "hibiscus_rosa_sinensis": 27
+            },
+            "triage_state_distribution": {
+              "known": 27
+            }
+          },
+          {
+            "cluster_id": 1,
+            "modality": "visual_plants_test",
+            "size": 27,
+            "representative_observation_ids": [
+              "inat_348711352_636019389",
+              "inat_33833429_53182633",
+              "inat_166405252_288163750"
+            ],
+            "mean_centroid_cosine": 0.7125,
+            "predicted_class_distribution": {
+              "calotropis_gigantea": 27
+            },
+            "triage_state_distribution": {
+              "known": 25,
+              "uncertain_known": 2
+            }
+          }
+        ]
+      },
+      "hdbscan_test_flagged": {
+        "modality": "visual_plants_flagged_test",
+        "num_observations": 12,
+        "min_cluster_size": 3,
+        "min_samples": 2,
+        "metric": "euclidean",
+        "num_clusters": 0,
+        "noise_count": 12,
+        "noise_fraction": 1.0,
+        "silhouette_score": null,
+        "davies_bouldin_index": null,
+        "clusters": []
+      },
+      "ecological_linkage_counts": {
+        "geo_linked": 118,
+        "globi_linked": 118,
+        "climate_linked": 27,
+        "raster_linked": 16
+      }
+    },
+    "audio_birdnet_v3": {
+      "embedding_dim": 1280,
+      "evaluated_known_classes": [
+        "duttaphrynus_melanostictus",
+        "halcyon_smyrnensis",
+        "panthera_pardus",
+        "pavo_cristatus"
+      ],
+      "thresholds": {
+        "cosine_sim_min": 0.6345,
+        "mahalanobis_dist_max": 56.0967,
+        "entropy_max": 0.9979,
+        "prob_margin_min": 0.15
+      },
+      "validation_triage_counts": {
+        "uncertain_known": 15,
+        "known": 1
+      },
+      "test_triage_counts": {
+        "uncertain_known": 14
+      },
+      "test_false_unfamiliar_rate": 0.0,
+      "test_quality_rejected_count": 0,
+      "hdbscan_test_all": {
+        "modality": "audio_birdnet_v3_test",
+        "num_observations": 14,
+        "min_cluster_size": 3,
+        "min_samples": 2,
+        "metric": "euclidean",
+        "num_clusters": 2,
+        "noise_count": 0,
+        "noise_fraction": 0.0,
+        "silhouette_score": 0.1876,
+        "davies_bouldin_index": 1.3149,
+        "clusters": [
+          {
+            "cluster_id": 1,
+            "modality": "audio_birdnet_v3_test",
+            "size": 11,
+            "representative_observation_ids": [
+              "inat_snd_272127371_1388059",
+              "inat_snd_86681964_273194",
+              "inat_snd_161342970_694694"
+            ],
+            "mean_centroid_cosine": 0.7354,
+            "predicted_class_distribution": {
+              "halcyon_smyrnensis": 7,
+              "panthera_pardus": 4
+            },
+            "triage_state_distribution": {
+              "uncertain_known": 11
+            }
+          },
+          {
+            "cluster_id": 0,
+            "modality": "audio_birdnet_v3_test",
+            "size": 3,
+            "representative_observation_ids": [
+              "inat_snd_156911350_658221",
+              "inat_snd_151132810_614857",
+              "inat_snd_275571971_1418795"
+            ],
+            "mean_centroid_cosine": 0.9043,
+            "predicted_class_distribution": {
+              "pavo_cristatus": 3
+            },
+            "triage_state_distribution": {
+              "uncertain_known": 3
+            }
+          }
+        ]
+      },
+      "ecological_linkage_counts": {
+        "geo_linked": 12,
+        "globi_linked": 14,
+        "climate_linked": 3,
+        "raster_linked": 1
+      }
+    }
+  },
+  "sample_candidate_explanations": [
+    {
+      "observation": {
+        "observation_id": "inat_112717719_190406945",
+        "original_observation_id": "112717719",
+        "true_species_id": "axis_axis",
+        "split": "test",
+        "cluster_id": -1,
+        "triage_state": "uncertain_known",
+        "quality_status": "acceptable",
+        "predicted_known_class": "axis_axis",
+        "nearest_prototype_class": "axis_axis",
+        "max_cosine_sim": 0.2134,
+        "min_mahalanobis_dist": 25.3139,
+        "predictive_entropy": 0.4035,
+        "top1_prob": 0.7102,
+        "prob_margin": 0.5819,
+        "explanation": "Acceptable biological observation near known species axis_axis (top1_prob=0.710), but ambiguous (cosine_sim=0.213<0.288).",
+        "quality_reasons": "",
+        "geo_linked": true,
+        "raster_linked": true,
+        "climate_linked": true,
+        "globi_linked": true
+      },
+      "quality_metrics": {
+        "readable": true,
+        "width": 1024,
+        "height": 768,
+        "min_side_px": 768,
+        "blur_variance": 1059.886,
+        "embedding_norm": 1.0
+      },
+      "ecological_context": {
+        "direct_observation_metadata": {
+          "observation_id": "112717719",
+          "modality": "visual_animals",
+          "latitude": 11.6922394082,
+          "longitude": 76.323883608,
+          "observation_date": "2022-04-21",
+          "evidence_type": "direct_observation_metadata"
+        },
+        "inferred_ecological_context": {
+          "globi_interactions": {
+            "interaction_count": 166,
+            "top_interaction_types": {
+              "hasParasite": 42,
+              "eats": 39,
+              "hostOf": 26
+            },
+            "provenance": "DS_GLOBI_INTERACTIONS (CC-BY 4.0)",
+            "evidence_type": "inferred_ecological_context"
+          },
+          "land_cover_worldcover_10m": {
+            "class_code": 10,
+            "class_label": "Tree cover",
+            "provenance": "ESA WorldCover 10m 2021 (esa_worldcover_10m_2021_aoi_nilgiris_core.tif, CC-BY 4.0)",
+            "evidence_type": "inferred_ecological_context"
+          },
+          "elevation_copernicus_dem_90m": {
+            "elevation_m": 900.0,
+            "provenance": "Copernicus DEM GLO-90 (Copernicus_DSM_COG_30_N11_00_E076_00_DEM.tif, CC-BY 4.0 equiv.)",
+            "evidence_type": "inferred_ecological_context"
+          },
+          "climate_nasa_power": {
+            "station_name": "",
+            "station_distance_deg": 0.0645,
+            "year_month": "202204",
+            "t2m_c": 26.45,
+            "precip_mm_day": 3.11,
+            "rh2m_pct": 72.71,
+            "provenance": "DS_NASA_POWER_WG_16STATIONS (U.S. Gov Public Domain)",
+            "evidence_type": "inferred_ecological_context"
+          }
+        },
+        "geo_linked": true,
+        "raster_linked": true,
+        "climate_linked": true,
+        "globi_linked": true
+      }
+    },
+    {
+      "observation": {
+        "observation_id": "gbif_3785148313_1",
+        "original_observation_id": "3785148313",
+        "true_species_id": "calotes_calotes",
+        "split": "test",
+        "cluster_id": -1,
+        "triage_state": "potentially_unfamiliar_biological",
+        "quality_status": "acceptable",
+        "predicted_known_class": "zosterops_palpebrosus",
+        "nearest_prototype_class": "zosterops_palpebrosus",
+        "max_cosine_sim": 0.1968,
+        "min_mahalanobis_dist": 26.6384,
+        "predictive_entropy": 0.7191,
+        "top1_prob": 0.3896,
+        "prob_margin": 0.2161,
+        "explanation": "Acceptable quality, but distant from all known training references (cosine_sim=0.197 < 0.288; mahalanobis=26.64 > 26.00). Nearest known prototype: zosterops_palpebrosus. Flagged for expert review.",
+        "quality_reasons": "",
+        "geo_linked": true,
+        "raster_linked": true,
+        "climate_linked": true,
+        "globi_linked": true
+      },
+      "quality_metrics": {
+        "readable": true,
+        "width": 2048,
+        "height": 1536,
+        "min_side_px": 1536,
+        "blur_variance": 2701.763,
+        "embedding_norm": 1.0
+      },
+      "ecological_context": {
+        "direct_observation_metadata": {
+          "observation_id": "3785148313",
+          "modality": "visual_animals",
+          "latitude": 10.999531,
+          "longitude": 76.753488,
+          "observation_date": "2022-05-18T16:08:28",
+          "evidence_type": "direct_observation_metadata"
+        },
+        "inferred_ecological_context": {
+          "globi_interactions": {
+            "interaction_count": 73,
+            "top_interaction_types": {
+              "eats": 60,
+              "visitsFlowersOf": 5,
+              "hasParasite": 3
+            },
+            "provenance": "DS_GLOBI_INTERACTIONS (CC-BY 4.0)",
+            "evidence_type": "inferred_ecological_context"
+          },
+          "elevation_copernicus_dem_90m": {
+            "elevation_m": 497.4,
+            "provenance": "Copernicus DEM GLO-90 (Copernicus_DSM_COG_30_N10_00_E076_00_DEM.tif, CC-BY 4.0 equiv.)",
+            "evidence_type": "inferred_ecological_context"
+          },
+          "climate_nasa_power": {
+            "station_name": "",
+            "station_distance_deg": 0.2785,
+            "year_month": "202205",
+            "t2m_c": 24.8,
+            "precip_mm_day": 4.92,
+            "rh2m_pct": 78.46,
+            "provenance": "DS_NASA_POWER_WG_16STATIONS (U.S. Gov Public Domain)",
+            "evidence_type": "inferred_ecological_context"
+          }
+        },
+        "geo_linked": true,
+        "raster_linked": true,
+        "climate_linked": true,
+        "globi_linked": true
+      }
+    },
+    {
+      "observation": {
+        "observation_id": "gbif_3785148313_2",
+        "original_observation_id": "3785148313",
+        "true_species_id": "calotes_calotes",
+        "split": "test",
+        "cluster_id": -1,
+        "triage_state": "uncertain_known",
+        "quality_status": "acceptable",
+        "predicted_known_class": "zosterops_palpebrosus",
+        "nearest_prototype_class": "zosterops_palpebrosus",
+        "max_cosine_sim": 0.1881,
+        "min_mahalanobis_dist": 25.9524,
+        "predictive_entropy": 0.7574,
+        "top1_prob": 0.2953,
+        "prob_margin": 0.1027,
+        "explanation": "Acceptable biological observation near known species zosterops_palpebrosus (top1_prob=0.295), but ambiguous (entropy=0.757>0.624; margin=0.103<0.150; cosine_sim=0.188<0.288).",
+        "quality_reasons": "",
+        "geo_linked": true,
+        "raster_linked": true,
+        "climate_linked": true,
+        "globi_linked": true
+      },
+      "quality_metrics": {
+        "readable": true,
+        "width": 2048,
+        "height": 1536,
+        "min_side_px": 1536,
+        "blur_variance": 2434.368,
+        "embedding_norm": 1.0
+      },
+      "ecological_context": {
+        "direct_observation_metadata": {
+          "observation_id": "3785148313",
+          "modality": "visual_animals",
+          "latitude": 10.999531,
+          "longitude": 76.753488,
+          "observation_date": "2022-05-18T16:08:28",
+          "evidence_type": "direct_observation_metadata"
+        },
+        "inferred_ecological_context": {
+          "globi_interactions": {
+            "interaction_count": 73,
+            "top_interaction_types": {
+              "eats": 60,
+              "visitsFlowersOf": 5,
+              "hasParasite": 3
+            },
+            "provenance": "DS_GLOBI_INTERACTIONS (CC-BY 4.0)",
+            "evidence_type": "inferred_ecological_context"
+          },
+          "elevation_copernicus_dem_90m": {
+            "elevation_m": 497.4,
+            "provenance": "Copernicus DEM GLO-90 (Copernicus_DSM_COG_30_N10_00_E076_00_DEM.tif, CC-BY 4.0 equiv.)",
+            "evidence_type": "inferred_ecological_context"
+          },
+          "climate_nasa_power": {
+            "station_name": "",
+            "station_distance_deg": 0.2785,
+            "year_month": "202205",
+            "t2m_c": 24.8,
+            "precip_mm_day": 4.92,
+            "rh2m_pct": 78.46,
+            "provenance": "DS_NASA_POWER_WG_16STATIONS (U.S. Gov Public Domain)",
+            "evidence_type": "inferred_ecological_context"
+          }
+        },
+        "geo_linked": true,
+        "raster_linked": true,
+        "climate_linked": true,
+        "globi_linked": true
+      }
+    },
+    {
+      "observation": {
+        "observation_id": "inat_168799103_292586237",
+        "original_observation_id": "168799103",
+        "true_species_id": "calotes_versicolor",
+        "split": "test",
+        "cluster_id": 11,
+        "triage_state": "uncertain_known",
+        "quality_status": "acceptable",
+        "predicted_known_class": "leptosia_nina",
+        "nearest_prototype_class": "leptosia_nina",
+        "max_cosine_sim": 0.3956,
+        "min_mahalanobis_dist": 20.6289,
+        "predictive_entropy": 0.7196,
+        "top1_prob": 0.3177,
+        "prob_margin": 0.1162,
+        "explanation": "Acceptable biological observation near known species leptosia_nina (top1_prob=0.318), but ambiguous (entropy=0.720>0.624; margin=0.116<0.150).",
+        "quality_reasons": "",
+        "geo_linked": true,
+        "raster_linked": false,
+        "climate_linked": true,
+        "globi_linked": true
+      },
+      "quality_metrics": {
+        "readable": true,
+        "width": 461,
+        "height": 1024,
+        "min_side_px": 461,
+        "blur_variance": 5764.053,
+        "embedding_norm": 1.0
+      },
+      "ecological_context": {
+        "direct_observation_metadata": {
+          "observation_id": "168799103",
+          "modality": "visual_animals",
+          "latitude": 11.3194263997,
+          "longitude": 75.9951231,
+          "observation_date": "2023-06-22",
+          "evidence_type": "direct_observation_metadata"
+        },
+        "inferred_ecological_context": {
+          "globi_interactions": {
+            "interaction_count": 197,
+            "top_interaction_types": {
+              "eats": 118,
+              "visitsFlowersOf": 32,
+              "hasHost": 31
+            },
+            "provenance": "DS_GLOBI_INTERACTIONS (CC-BY 4.0)",
+            "evidence_type": "inferred_ecological_context"
+          },
+          "climate_nasa_power": {
+            "station_name": "",
+            "station_distance_deg": 0.4393,
+            "year_month": "202306",
+            "t2m_c": 24.44,
+            "precip_mm_day": 5.65,
+            "rh2m_pct": 82.83,
+            "provenance": "DS_NASA_POWER_WG_16STATIONS (U.S. Gov Public Domain)",
+            "evidence_type": "inferred_ecological_context"
+          }
+        },
+        "geo_linked": true,
+        "raster_linked": false,
+        "climate_linked": true,
+        "globi_linked": true
+      }
+    },
+    {
+      "observation": {
+        "observation_id": "inat_156687851_270968859",
+        "original_observation_id": "156687851",
+        "true_species_id": "calotes_versicolor",
+        "split": "test",
+        "cluster_id": -1,
+        "triage_state": "uncertain_known",
+        "quality_status": "acceptable",
+        "predicted_known_class": "varanus_bengalensis",
+        "nearest_prototype_class": "calotes_versicolor",
+        "max_cosine_sim": 0.4865,
+        "min_mahalanobis_dist": 19.9215,
+        "predictive_entropy": 0.4177,
+        "top1_prob": 0.5146,
+        "prob_margin": 0.1484,
+        "explanation": "Acceptable biological observation near known species varanus_bengalensis (top1_prob=0.515), but ambiguous (margin=0.148<0.150).",
+        "quality_reasons": "",
+        "geo_linked": true,
+        "raster_linked": false,
+        "climate_linked": true,
+        "globi_linked": true
+      },
+      "quality_metrics": {
+        "readable": true,
+        "width": 1024,
+        "height": 788,
+        "min_side_px": 788,
+        "blur_variance": 607.803,
+        "embedding_norm": 1.0
+      },
+      "ecological_context": {
+        "direct_observation_metadata": {
+          "observation_id": "156687851",
+          "modality": "visual_animals",
+          "latitude": 9.7904813889,
+          "longitude": 76.304095,
+          "observation_date": "2020-05-26",
+          "evidence_type": "direct_observation_metadata"
+        },
+        "inferred_ecological_context": {
+          "globi_interactions": {
+            "interaction_count": 11,
+            "top_interaction_types": {
+              "hasParasite": 3,
+              "eats": 2,
+              "preysOn": 2
+            },
+            "provenance": "DS_GLOBI_INTERACTIONS (CC-BY 4.0)",
+            "evidence_type": "inferred_ecological_context"
+          },
+          "climate_nasa_power": {
+            "station_name": "",
+            "station_distance_deg": 0.8398,
+            "year_month": "202005",
+            "t2m_c": 27.0,
+            "precip_mm_day": 3.53,
+            "rh2m_pct": 77.15,
+            "provenance": "DS_NASA_POWER_WG_16STATIONS (U.S. Gov Public Domain)",
+            "evidence_type": "inferred_ecological_context"
+          }
+        },
+        "geo_linked": true,
+        "raster_linked": false,
+        "climate_linked": true,
+        "globi_linked": true
+      }
+    },
+    {
+      "observation": {
+        "observation_id": "inat_349028959_636636504",
+        "original_observation_id": "349028959",
+        "true_species_id": "calotes_versicolor",
+        "split": "test",
+        "cluster_id": 2,
+        "triage_state": "uncertain_known",
+        "quality_status": "acceptable",
+        "predicted_known_class": "pavo_cristatus",
+        "nearest_prototype_class": "calotes_calotes",
+        "max_cosine_sim": 0.1891,
+        "min_mahalanobis_dist": 24.5281,
+        "predictive_entropy": 0.7179,
+        "top1_prob": 0.3065,
+        "prob_margin": 0.0452,
+        "explanation": "Acceptable biological observation near known species pavo_cristatus (top1_prob=0.307), but ambiguous (entropy=0.718>0.624; margin=0.045<0.150; cosine_sim=0.189<0.288).",
+        "quality_reasons": "",
+        "geo_linked": true,
+        "raster_linked": false,
+        "climate_linked": false,
+        "globi_linked": true
+      },
+      "quality_metrics": {
+        "readable": true,
+        "width": 1024,
+        "height": 916,
+        "min_side_px": 916,
+        "blur_variance": 5950.409,
+        "embedding_norm": 1.0
+      },
+      "ecological_context": {
+        "direct_observation_metadata": {
+          "observation_id": "349028959",
+          "modality": "visual_animals",
+          "latitude": 15.5341275278,
+          "longitude": 73.7591358333,
+          "observation_date": "2017-11-29",
+          "evidence_type": "direct_observation_metadata"
+        },
+        "inferred_ecological_context": {
+          "globi_interactions": {
+            "interaction_count": 68,
+            "top_interaction_types": {
+              "interactsWith": 21,
+              "hasEctoparasite": 14,
+              "hasPathogen": 11
+            },
+            "provenance": "DS_GLOBI_INTERACTIONS (CC-BY 4.0)",
+            "evidence_type": "inferred_ecological_context"
+          }
+        },
+        "geo_linked": true,
+        "raster_linked": false,
+        "climate_linked": false,
+        "globi_linked": true
+      }
+    },
+    {
+      "observation": {
+        "observation_id": "inat_snd_275571971_1418795",
+        "recording_or_obs_id": "275571971:1418795",
+        "external_inat_obs_id": "275571971",
+        "true_species_id": "duttaphrynus_melanostictus",
+        "split": "test",
+        "cluster_id": 0,
+        "triage_state": "uncertain_known",
+        "quality_status": "acceptable",
+        "predicted_known_class": "pavo_cristatus",
+        "nearest_prototype_class": "pavo_cristatus",
+        "max_cosine_sim": 0.7495,
+        "min_mahalanobis_dist": 39.8444,
+        "predictive_entropy": 0.9935,
+        "top1_prob": 0.2946,
+        "prob_margin": 0.0257,
+        "explanation": "Acceptable biological observation near known species pavo_cristatus (top1_prob=0.295), but ambiguous (margin=0.026<0.150).",
+        "quality_reasons": "",
+        "geo_linked": true,
+        "raster_linked": false,
+        "climate_linked": false,
+        "globi_linked": true
+      },
+      "quality_metrics": {
+        "readable": true,
+        "sample_rate_hz": 48000,
+        "duration_s": 12.885,
+        "rms": 0.009131,
+        "clipping_ratio": 0.0,
+        "snr_proxy_db": 4.602,
+        "embedding_norm": 1.0,
+        "valid_encoded": true
+      },
+      "ecological_context": {
+        "direct_observation_metadata": {
+          "observation_id": "275571971",
+          "modality": "audio",
+          "latitude": 1.349696171,
+          "longitude": 103.6857793853,
+          "observation_date": "2025-03-19",
+          "evidence_type": "direct_observation_metadata"
+        },
+        "inferred_ecological_context": {
+          "globi_interactions": {
+            "interaction_count": 68,
+            "top_interaction_types": {
+              "interactsWith": 21,
+              "hasEctoparasite": 14,
+              "hasPathogen": 11
+            },
+            "provenance": "DS_GLOBI_INTERACTIONS (CC-BY 4.0)",
+            "evidence_type": "inferred_ecological_context"
+          }
+        },
+        "geo_linked": true,
+        "raster_linked": false,
+        "climate_linked": false,
+        "globi_linked": true
+      }
+    },
+    {
+      "observation": {
+        "observation_id": "inat_snd_151132810_614857",
+        "recording_or_obs_id": "151132810:614857",
+        "external_inat_obs_id": "151132810",
+        "true_species_id": "duttaphrynus_melanostictus",
+        "split": "test",
+        "cluster_id": 0,
+        "triage_state": "uncertain_known",
+        "quality_status": "acceptable",
+        "predicted_known_class": "pavo_cristatus",
+        "nearest_prototype_class": "pavo_cristatus",
+        "max_cosine_sim": 0.7917,
+        "min_mahalanobis_dist": 38.1895,
+        "predictive_entropy": 0.9922,
+        "top1_prob": 0.2937,
+        "prob_margin": 0.0154,
+        "explanation": "Acceptable biological observation near known species pavo_cristatus (top1_prob=0.294), but ambiguous (margin=0.015<0.150).",
+        "quality_reasons": "",
+        "geo_linked": true,
+        "raster_linked": false,
+        "climate_linked": false,
+        "globi_linked": true
+      },
+      "quality_metrics": {
+        "readable": true,
+        "sample_rate_hz": 44100,
+        "duration_s": 15.308,
+        "rms": 0.019742,
+        "clipping_ratio": 0.0,
+        "snr_proxy_db": 7.68,
+        "embedding_norm": 1.0,
+        "valid_encoded": true
+      },
+      "ecological_context": {
+        "direct_observation_metadata": {
+          "observation_id": "151132810",
+          "modality": "audio",
+          "latitude": 13.2074916875,
+          "longitude": 100.9894964845,
+          "observation_date": "2023-03-14",
+          "evidence_type": "direct_observation_metadata"
+        },
+        "inferred_ecological_context": {
+          "globi_interactions": {
+            "interaction_count": 68,
+            "top_interaction_types": {
+              "interactsWith": 21,
+              "hasEctoparasite": 14,
+              "hasPathogen": 11
+            },
+            "provenance": "DS_GLOBI_INTERACTIONS (CC-BY 4.0)",
+            "evidence_type": "inferred_ecological_context"
+          }
+        },
+        "geo_linked": true,
+        "raster_linked": false,
+        "climate_linked": false,
+        "globi_linked": true
+      }
+    }
+  ],
+  "ecological_linkage_examples": [
+    {
+      "observation_id": "inat_112717719_190406945",
+      "species_id": "axis_axis",
+      "ecological_evidence": {
+        "direct_observation_metadata": {
+          "observation_id": "112717719",
+          "modality": "visual_animals",
+          "latitude": 11.6922394082,
+          "longitude": 76.323883608,
+          "observation_date": "2022-04-21",
+          "evidence_type": "direct_observation_metadata"
+        },
+        "inferred_ecological_context": {
+          "globi_interactions": {
+            "interaction_count": 166,
+            "top_interaction_types": {
+              "hasParasite": 42,
+              "eats": 39,
+              "hostOf": 26
+            },
+            "provenance": "DS_GLOBI_INTERACTIONS (CC-BY 4.0)",
+            "evidence_type": "inferred_ecological_context"
+          },
+          "land_cover_worldcover_10m": {
+            "class_code": 10,
+            "class_label": "Tree cover",
+            "provenance": "ESA WorldCover 10m 2021 (esa_worldcover_10m_2021_aoi_nilgiris_core.tif, CC-BY 4.0)",
+            "evidence_type": "inferred_ecological_context"
+          },
+          "elevation_copernicus_dem_90m": {
+            "elevation_m": 900.0,
+            "provenance": "Copernicus DEM GLO-90 (Copernicus_DSM_COG_30_N11_00_E076_00_DEM.tif, CC-BY 4.0 equiv.)",
+            "evidence_type": "inferred_ecological_context"
+          },
+          "climate_nasa_power": {
+            "station_name": "",
+            "station_distance_deg": 0.0645,
+            "year_month": "202204",
+            "t2m_c": 26.45,
+            "precip_mm_day": 3.11,
+            "rh2m_pct": 72.71,
+            "provenance": "DS_NASA_POWER_WG_16STATIONS (U.S. Gov Public Domain)",
+            "evidence_type": "inferred_ecological_context"
+          }
+        },
+        "geo_linked": true,
+        "raster_linked": true,
+        "climate_linked": true,
+        "globi_linked": true
+      }
+    },
+    {
+      "observation_id": "inat_227942454_404435442",
+      "species_id": "axis_axis",
+      "ecological_evidence": {
+        "direct_observation_metadata": {
+          "observation_id": "227942454",
+          "modality": "visual_animals",
+          "latitude": 11.5628777783,
+          "longitude": 76.6479277783,
+          "observation_date": "2023-04-04",
+          "evidence_type": "direct_observation_metadata"
+        },
+        "inferred_ecological_context": {
+          "globi_interactions": {
+            "interaction_count": 166,
+            "top_interaction_types": {
+              "hasParasite": 42,
+              "eats": 39,
+              "hostOf": 26
+            },
+            "provenance": "DS_GLOBI_INTERACTIONS (CC-BY 4.0)",
+            "evidence_type": "inferred_ecological_context"
+          },
+          "land_cover_worldcover_10m": {
+            "class_code": 30,
+            "class_label": "Grassland",
+            "provenance": "ESA WorldCover 10m 2021 (esa_worldcover_10m_2021_aoi_nilgiris_core.tif, CC-BY 4.0)",
+            "evidence_type": "inferred_ecological_context"
+          },
+          "elevation_copernicus_dem_90m": {
+            "elevation_m": 939.1,
+            "provenance": "Copernicus DEM GLO-90 (Copernicus_DSM_COG_30_N11_00_E076_00_DEM.tif, CC-BY 4.0 equiv.)",
+            "evidence_type": "inferred_ecological_context"
+          },
+          "climate_nasa_power": {
+            "station_name": "",
+            "station_distance_deg": 0.1151,
+            "year_month": "202304",
+            "t2m_c": 26.97,
+            "precip_mm_day": 1.68,
+            "rh2m_pct": 63.65,
+            "provenance": "DS_NASA_POWER_WG_16STATIONS (U.S. Gov Public Domain)",
+            "evidence_type": "inferred_ecological_context"
+          }
+        },
+        "geo_linked": true,
+        "raster_linked": true,
+        "climate_linked": true,
+        "globi_linked": true
+      }
+    },
+    {
+      "observation_id": "inat_254105689_455081679",
+      "species_id": "axis_axis",
+      "ecological_evidence": {
+        "direct_observation_metadata": {
+          "observation_id": "254105689",
+          "modality": "visual_animals",
+          "latitude": 11.6716011,
+          "longitude": 76.3686564,
+          "observation_date": "2024-12-04",
+          "evidence_type": "direct_observation_metadata"
+        },
+        "inferred_ecological_context": {
+          "globi_interactions": {
+            "interaction_count": 166,
+            "top_interaction_types": {
+              "hasParasite": 42,
+              "eats": 39,
+              "hostOf": 26
+            },
+            "provenance": "DS_GLOBI_INTERACTIONS (CC-BY 4.0)",
+            "evidence_type": "inferred_ecological_context"
+          },
+          "land_cover_worldcover_10m": {
+            "class_code": 10,
+            "class_label": "Tree cover",
+            "provenance": "ESA WorldCover 10m 2021 (esa_worldcover_10m_2021_aoi_nilgiris_core.tif, CC-BY 4.0)",
+            "evidence_type": "inferred_ecological_context"
+          },
+          "elevation_copernicus_dem_90m": {
+            "elevation_m": 859.4,
+            "provenance": "Copernicus DEM GLO-90 (Copernicus_DSM_COG_30_N11_00_E076_00_DEM.tif, CC-BY 4.0 equiv.)",
+            "evidence_type": "inferred_ecological_context"
+          },
+          "climate_nasa_power": {
+            "station_name": "",
+            "station_distance_deg": 0.1038,
+            "year_month": "202412",
+            "t2m_c": 22.59,
+            "precip_mm_day": 3.76,
+            "rh2m_pct": 85.85,
+            "provenance": "DS_NASA_POWER_WG_16STATIONS (U.S. Gov Public Domain)",
+            "evidence_type": "inferred_ecological_context"
+          }
+        },
+        "geo_linked": true,
+        "raster_linked": true,
+        "climate_linked": true,
+        "globi_linked": true
+      }
+    },
+    {
+      "observation_id": "inat_232939439_413909630",
+      "species_id": "axis_axis",
+      "ecological_evidence": {
+        "direct_observation_metadata": {
+          "observation_id": "232939439",
+          "modality": "visual_animals",
+          "latitude": 10.2907985192,
+          "longitude": 76.5155830979,
+          "observation_date": "2024-06-16",
+          "evidence_type": "direct_observation_metadata"
+        },
+        "inferred_ecological_context": {
+          "globi_interactions": {
+            "interaction_count": 166,
+            "top_interaction_types": {
+              "hasParasite": 42,
+              "eats": 39,
+              "hostOf": 26
+            },
+            "provenance": "DS_GLOBI_INTERACTIONS (CC-BY 4.0)",
+            "evidence_type": "inferred_ecological_context"
+          },
+          "elevation_copernicus_dem_90m": {
+            "elevation_m": 79.1,
+            "provenance": "Copernicus DEM GLO-90 (Copernicus_DSM_COG_30_N10_00_E076_00_DEM.tif, CC-BY 4.0 equiv.)",
+            "evidence_type": "inferred_ecological_context"
+          },
+          "climate_nasa_power": {
+            "station_name": "",
+            "station_distance_deg": 0.4368,
+            "year_month": "202406",
+            "t2m_c": 24.12,
+            "precip_mm_day": 7.23,
+            "rh2m_pct": 88.91,
+            "provenance": "DS_NASA_POWER_WG_16STATIONS (U.S. Gov Public Domain)",
+            "evidence_type": "inferred_ecological_context"
+          }
+        },
+        "geo_linked": true,
+        "raster_linked": true,
+        "climate_linked": true,
+        "globi_linked": true
+      }
+    }
+  ],
+  "limitations": [
+    "No labelled unknown-species ground-truth set exists in the repository; false-unfamiliar rate is measured on known held-out test observations.",
+    "Visual and audio modalities are evaluated and clustered independently because only 1 paired observation (iNat 148511144) exists.",
+    "ESA WorldCover 10m and Copernicus DEM 90m rasters cover Western Ghats AOIs only; observations outside those bounds retain geo_linked=True without fabricated raster values."
+  ]
+}

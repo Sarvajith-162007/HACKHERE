@@ -1,0 +1,35 @@
+# Stage 3 Configuration: Quality Gates, Novelty Scoring, HDBSCAN & Ecological Correlation
+# Thresholds are calibrated empirically on Phase 3 / 3D / Stage 2 dataset distributions.
+
+quality_gates:
+  visual:
+    min_side_px: 256          # 6/4245 (0.14%) Phase 3 images fall below 256px
+    min_blur_variance: 15.0   # Laplacian variance on 224x224 grayscale
+    min_embedding_norm: 0.5
+  audio:
+    min_duration_s: 2.0       # 1/106 Phase 3-3C recordings falls below 2.0s
+    min_rms: 0.0005           # 0/106 fall below 0.0005; min observed is 0.000709
+    max_clipping_ratio: 0.01  # 0/106 exceed 0.01
+    min_snr_db: 3.0           # Dynamic range proxy (90th vs 10th percentile frame RMS)
+    min_embedding_norm: 0.5
+
+novelty_scoring:
+  validation_cosine_quantile: 0.05       # 5th percentile of validation known-class cosine sim
+  validation_mahalanobis_quantile: 0.95  # 95th percentile of validation Mahalanobis distance
+  validation_entropy_quantile: 0.95      # 95th percentile of validation predictive entropy
+  min_prob_margin: 0.15                  # Minimum top1 - top2 probability margin for confident known
+
+hdbscan:
+  visual:
+    min_cluster_size: 5
+    min_samples: 3
+    metric: "euclidean"  # Euclidean on L2-normalized embeddings == monotonic with cosine
+  audio:
+    min_cluster_size: 3
+    min_samples: 2
+    metric: "euclidean"
+
+ecological_correlation:
+  max_nasa_power_distance_deg: 1.0
+  min_supported_year: 2020
+  max_supported_year: 2024

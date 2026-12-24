@@ -1,12 +1,11 @@
-# Placeholder training configuration — NOT ACTIVE IN PHASE 1.
-# Model training is explicitly deferred until after dataset acquisition
-# and quality verification are approved.
+# Stage 1 hardware-aligned training configuration.
+# Model training remains deferred until Stage 2 approval.
 
-status: "placeholder_not_active"
+status: "stage1_hardware_aligned"
 
 hardware_target:
-  gpu: "NVIDIA RTX 5050"
-  vram_gb: 8
+  gpu: "NVIDIA GeForce RTX 2050"
+  vram_gb: 4
   system_ram_gb: 16
   os: "Windows 11"
 
@@ -14,6 +13,6 @@ planned_defaults:
   mixed_precision: true
   num_workers: 4
   image_size: 224
-  batch_size: 32
+  batch_size: 16
   animals_manifest_dir: "datasets/splits"
   plants_manifest_dir: "datasets/splits"

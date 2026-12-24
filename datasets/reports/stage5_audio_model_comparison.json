@@ -1,0 +1,293 @@
+{
+  "generated_at_utc": "2026-12-23T06:06:52+00:00",
+  "evaluated_species_4way": [
+    "duttaphrynus_melanostictus",
+    "halcyon_smyrnensis",
+    "panthera_pardus",
+    "pavo_cristatus"
+  ],
+  "excluded_low_sample_species": [
+    "axis_axis",
+    "euphlyctis_cyanophlyctis",
+    "hoplobatrachus_tigerinus",
+    "macaca_radiata",
+    "zosterops_palpebrosus"
+  ],
+  "models": {
+    "birdnet_v3": {
+      "embedding_dim": 1280,
+      "validation_accuracy": 0.6,
+      "test_accuracy": 0.5714,
+      "test_macro_f1": 0.3974,
+      "test_weighted_f1": 0.4908,
+      "test_top3_accuracy": 1.0,
+      "per_class_test": {
+        "duttaphrynus_melanostictus": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 3
+        },
+        "halcyon_smyrnensis": {
+          "precision": 0.8571,
+          "recall": 1.0,
+          "f1": 0.9231,
+          "support": 6
+        },
+        "panthera_pardus": {
+          "precision": 0.5,
+          "recall": 1.0,
+          "f1": 0.6667,
+          "support": 2
+        },
+        "pavo_cristatus": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 3
+        }
+      },
+      "extraction_stats": {
+        "train": {
+          "num_recordings": 76,
+          "valid_encoded": 76,
+          "unprocessable": 0,
+          "elapsed_seconds": 114.635
+        },
+        "validation": {
+          "num_recordings": 16,
+          "valid_encoded": 16,
+          "unprocessable": 0,
+          "elapsed_seconds": 45.056
+        },
+        "test": {
+          "num_recordings": 14,
+          "valid_encoded": 14,
+          "unprocessable": 0,
+          "elapsed_seconds": 44.876
+        }
+      },
+      "novelty_and_separability": {
+        "thresholds": {
+          "cosine_sim_min": 0.6345,
+          "mahalanobis_dist_max": 56.0967,
+          "entropy_max": 0.9979,
+          "prob_margin_min": 0.15
+        },
+        "test_triage_counts": {
+          "uncertain_known": 14
+        },
+        "test_false_unfamiliar_rate": 0.0,
+        "test_mean_cosine_sim": 0.7439,
+        "separability_train_4spp": {
+          "num_samples": 68,
+          "num_classes": 4,
+          "mean_intra_class_cosine": 0.5199,
+          "mean_inter_centroid_cosine": 0.7108,
+          "separability_margin": -0.191,
+          "silhouette_score": 0.0455,
+          "davies_bouldin_index": 4.0548
+        },
+        "separability_test_4spp": {
+          "num_samples": 14,
+          "num_classes": 4,
+          "mean_intra_class_cosine": 0.6361,
+          "mean_inter_centroid_cosine": 0.488,
+          "separability_margin": 0.1481,
+          "silhouette_score": 0.1826,
+          "davies_bouldin_index": 1.3898
+        },
+        "hdbscan_test": {
+          "modality": "birdnet_v3_audio_test",
+          "num_observations": 14,
+          "min_cluster_size": 3,
+          "min_samples": 2,
+          "metric": "euclidean",
+          "num_clusters": 2,
+          "noise_count": 0,
+          "noise_fraction": 0.0,
+          "silhouette_score": 0.1876,
+          "davies_bouldin_index": 1.3149,
+          "clusters": [
+            {
+              "cluster_id": 1,
+              "modality": "birdnet_v3_audio_test",
+              "size": 11,
+              "representative_observation_ids": [
+                "inat_snd_272127371_1388059",
+                "inat_snd_86681964_273194",
+                "inat_snd_161342970_694694"
+              ],
+              "mean_centroid_cosine": 0.7354,
+              "predicted_class_distribution": {
+                "halcyon_smyrnensis": 7,
+                "panthera_pardus": 4
+              },
+              "triage_state_distribution": {
+                "uncertain_known": 11
+              }
+            },
+            {
+              "cluster_id": 0,
+              "modality": "birdnet_v3_audio_test",
+              "size": 3,
+              "representative_observation_ids": [
+                "inat_snd_156911350_658221",
+                "inat_snd_151132810_614857",
+                "inat_snd_275571971_1418795"
+              ],
+              "mean_centroid_cosine": 0.9043,
+              "predicted_class_distribution": {
+                "pavo_cristatus": 3
+              },
+              "triage_state_distribution": {
+                "uncertain_known": 3
+              }
+            }
+          ]
+        }
+      }
+    },
+    "perch_v2": {
+      "embedding_dim": 1536,
+      "validation_accuracy": 0.6,
+      "test_accuracy": 0.6429,
+      "test_macro_f1": 0.575,
+      "test_weighted_f1": 0.5929,
+      "test_top3_accuracy": 1.0,
+      "per_class_test": {
+        "duttaphrynus_melanostictus": {
+          "precision": 1.0,
+          "recall": 0.3333,
+          "f1": 0.5,
+          "support": 3
+        },
+        "halcyon_smyrnensis": {
+          "precision": 0.6667,
+          "recall": 1.0,
+          "f1": 0.8,
+          "support": 6
+        },
+        "panthera_pardus": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 2
+        },
+        "pavo_cristatus": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 3
+        }
+      },
+      "extraction_stats": {
+        "train": {
+          "num_recordings": 76,
+          "valid_encoded": 76,
+          "unprocessable": 0,
+          "elapsed_seconds": 154.87
+        },
+        "validation": {
+          "num_recordings": 16,
+          "valid_encoded": 16,
+          "unprocessable": 0,
+          "elapsed_seconds": 67.969
+        },
+        "test": {
+          "num_recordings": 14,
+          "valid_encoded": 14,
+          "unprocessable": 0,
+          "elapsed_seconds": 72.261
+        }
+      },
+      "novelty_and_separability": {
+        "thresholds": {
+          "cosine_sim_min": 0.3463,
+          "mahalanobis_dist_max": 64.0176,
+          "entropy_max": 0.9476,
+          "prob_margin_min": 0.15
+        },
+        "test_triage_counts": {
+          "uncertain_known": 5,
+          "known": 9
+        },
+        "test_false_unfamiliar_rate": 0.0,
+        "test_mean_cosine_sim": 0.5182,
+        "separability_train_4spp": {
+          "num_samples": 68,
+          "num_classes": 4,
+          "mean_intra_class_cosine": 0.2604,
+          "mean_inter_centroid_cosine": 0.4302,
+          "separability_margin": -0.1698,
+          "silhouette_score": 0.039,
+          "davies_bouldin_index": 4.2939
+        },
+        "separability_test_4spp": {
+          "num_samples": 14,
+          "num_classes": 4,
+          "mean_intra_class_cosine": 0.4374,
+          "mean_inter_centroid_cosine": 0.1635,
+          "separability_margin": 0.2739,
+          "silhouette_score": 0.1761,
+          "davies_bouldin_index": 1.4308
+        },
+        "hdbscan_test": {
+          "modality": "perch_v2_audio_test",
+          "num_observations": 14,
+          "min_cluster_size": 3,
+          "min_samples": 2,
+          "metric": "euclidean",
+          "num_clusters": 2,
+          "noise_count": 0,
+          "noise_fraction": 0.0,
+          "silhouette_score": 0.1159,
+          "davies_bouldin_index": 1.562,
+          "clusters": [
+            {
+              "cluster_id": 1,
+              "modality": "perch_v2_audio_test",
+              "size": 11,
+              "representative_observation_ids": [
+                "inat_snd_86681964_273194",
+                "inat_snd_38802355_58198",
+                "inat_snd_272127371_1388059"
+              ],
+              "mean_centroid_cosine": 0.5244,
+              "predicted_class_distribution": {
+                "halcyon_smyrnensis": 9,
+                "panthera_pardus": 2
+              },
+              "triage_state_distribution": {
+                "known": 9,
+                "uncertain_known": 2
+              }
+            },
+            {
+              "cluster_id": 0,
+              "modality": "perch_v2_audio_test",
+              "size": 3,
+              "representative_observation_ids": [
+                "inat_snd_156911350_658221",
+                "inat_snd_151132810_614857",
+                "inat_snd_275571971_1418795"
+              ],
+              "mean_centroid_cosine": 0.8416,
+              "predicted_class_distribution": {
+                "pavo_cristatus": 2,
+                "duttaphrynus_melanostictus": 1
+              },
+              "triage_state_distribution": {
+                "uncertain_known": 3
+              }
+            }
+          ]
+        }
+      }
+    }
+  },
+  "notes": [
+    "Feature spaces are kept strictly separate (1280-dim BirdNET vs 1536-dim Perch v2).",
+    "5 low-sample species (1-3 recordings) are excluded from 3-way test evaluation."
+  ]
+}
