@@ -1,0 +1,53 @@
+gbif_taxon_key,scientific_name,common_name,group,precision,recall,f1,support
+1013651,Cylindroiulus punctatus,Blunt-tailed Snake Millipede,molluscs_other_invertebrates,0.1111,1.0,0.2,1
+1341979,Apis cerana,Asiatic Honey Bee,insects_arachnids_silent,0.0,0.0,0.0,1
+2160133,Araneus diadematus,European Garden Spider,insects_arachnids_silent,1.0,0.75,0.8571,4
+2224231,Pagurus bernhardus,Common Hermit Crab,marine,1.0,0.75,0.8571,4
+2264442,Aurelia aurita,Moon Jelly,marine,0.8,0.8,0.8,5
+2289671,Octopus vulgaris,Common Octopus,marine,1.0,0.4286,0.6,7
+2334438,Pterois volitans,Red Lionfish,marine,1.0,1.0,1.0,1
+2374663,Zanclus cornutus,Moorish Idol,marine,0.75,1.0,0.8571,3
+2422538,Duttaphrynus melanostictus,Common Indian Toad,amphibians,0.6471,0.8462,0.7333,13
+2426805,Rana temporaria,European Common Frog,amphibians,0.0,0.0,0.0,2
+2427573,Hyla arborea,European Tree Frog,amphibians,0.75,0.375,0.5,8
+2430513,Euphlyctis cyanophlyctis,Indian Skipper Frog,amphibians,0.7727,0.9444,0.85,18
+2433753,Lutra lutra,Eurasian Otter,freshwater_aquatic,0.0,0.0,0.0,1
+2440447,Tursiops truncatus,Common Bottlenose Dolphin,marine,1.0,1.0,1.0,4
+2440934,Axis axis,Chital,terrestrial_mammals,1.0,1.0,1.0,11
+2441026,Bos gaurus,Gaur,terrestrial_mammals,0.3333,0.5,0.4,2
+2442225,Chelonia mydas,Green Sea Turtle,reptiles,0.0,0.0,0.0,1
+2449028,Chamaeleo zeylanicus,Indian Chameleon,reptiles,0.4286,0.75,0.5455,4
+2476012,Buceros bicornis,Great Hornbill,birds,0.6667,1.0,0.8,2
+2479226,Psittacula krameri,Rose-ringed Parakeet,birds,0.3333,0.6667,0.4444,3
+2480506,Aquila chrysaetos,Golden Eagle,birds,1.0,0.75,0.8571,4
+2489005,Acridotheres tristis,Common Myna,birds,0.8333,1.0,0.9091,5
+2489362,Zosterops palpebrosus,Indian White-eye,birds,0.9643,0.9,0.931,30
+2548311,Trametes versicolor,Turkey Tail,plants_fungi,0.8,1.0,0.8889,4
+2882449,Nelumbo nucifera,Sacred Lotus,plants_fungi,0.6,1.0,0.75,3
+3152559,Hibiscus rosa-sinensis,Chinese Hibiscus,plants_fungi,0.973,0.9474,0.96,38
+3579089,Calotropis gigantea,Giant Milkweed,plants_fungi,1.0,0.6,0.75,10
+4285694,Oreochromis niloticus,Nile Tilapia,freshwater_aquatic,0.913,0.84,0.875,25
+4286975,Cyprinus carpio,Common Carp,freshwater_aquatic,1.0,1.0,1.0,3
+4990191,Coccinella septempunctata,Seven-spot Ladybird,insects_arachnids_silent,0.8,1.0,0.8889,4
+5051775,Anax imperator,Emperor Dragonfly,insects_arachnids_silent,1.0,0.5,0.6667,4
+5131339,Neptis hylas,Common Sailor,insects_arachnids_silent,0.9167,1.0,0.9565,22
+5137861,Leptosia nina,Psyche,insects_arachnids_silent,0.9,1.0,0.9474,18
+5171030,Argiope anasuja,Signature Spider,insects_arachnids_silent,0.5714,1.0,0.7273,4
+5212106,Amphiprion ocellaris,Ocellaris Clownfish,marine,1.0,1.0,1.0,2
+5217302,Rhacophorus malabaricus,Malabar Gliding Frog,amphibians,1.0,0.6667,0.8,6
+5219243,Vulpes vulpes,Red Fox,terrestrial_mammals,0.3333,0.5,0.4,4
+5219436,Panthera pardus,Leopard,terrestrial_mammals,0.8333,0.6452,0.7273,31
+5219461,Elephas maximus,Asian Elephant,terrestrial_mammals,0.6667,0.6667,0.6667,3
+5227765,Gallus sonneratii,Grey Junglefowl,birds,0.75,0.75,0.75,4
+5228328,Halcyon smyrnensis,White-throated Kingfisher,birds,1.0,0.7,0.8235,20
+5258678,Aleuria aurantia,Orange Peel Fungus,plants_fungi,1.0,1.0,1.0,3
+5275012,Pteridium aquilinum,Bracken Fern,plants_fungi,0.5714,0.6667,0.6154,6
+5285637,Pinus sylvestris,Scots Pine,plants_fungi,0.2857,1.0,0.4444,2
+8168319,Amanita muscaria,Fly Agaric,plants_fungi,1.0,1.0,1.0,3
+8197849,Xanthoria parietina,Maritime Sunburst Lichen,plants_fungi,0.8,0.6667,0.7273,6
+8215487,Salmo trutta,Brown Trout,freshwater_aquatic,1.0,0.5,0.6667,4
+8227194,Sphagnum capillifolium,Red Bog-moss,plants_fungi,0.8333,1.0,0.9091,5
+8790531,Lissachatina fulica,Giant African Snail,molluscs_other_invertebrates,1.0,0.75,0.8571,4
+9055455,Camelus dromedarius,Dromedary Camel,terrestrial_mammals,0.6667,1.0,0.8,4
+9125207,Calotes versicolor,Oriental Garden Lizard,reptiles,0.75,0.9375,0.8333,16
+9451184,Pavo cristatus,Indian Peafowl,birds,1.0,0.56,0.7179,25

@@ -1,0 +1,25 @@
+{
+  "model_id": "image_v3_1_efficientnet_b0",
+  "version": "3.1.0",
+  "seed": 42,
+  "batch_size": 32,
+  "max_epochs": 18,
+  "stage1_freeze_epochs": 2,
+  "stage1_head_lr": 0.001,
+  "stage2_backbone_lr": 0.0001,
+  "stage2_head_lr": 0.0005,
+  "weight_decay": 0.01,
+  "dropout": 0.4,
+  "label_smoothing": 0.1,
+  "class_weighting": "dampened_sqrt_capped_[0.5,4.0]_train_only",
+  "class_weight_max_min_ratio": 8.0,
+  "early_stopping_metric": "val_loss",
+  "early_stopping_patience": 5,
+  "underrepresented_classes_train_lt_5": [
+    {
+      "gbif_taxon_key": "1013651",
+      "scientific_name": "Cylindroiulus punctatus",
+      "train_count": 1
+    }
+  ]
+}

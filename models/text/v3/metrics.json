@@ -1,0 +1,20 @@
+{
+  "model_id": "text_v3_tfidf_cosine_retrieval",
+  "version": "3.0.0",
+  "checkpoint": "models/text/v3/text_v3_model.pkl",
+  "checkpoint_sha256": "81a52ffaa2d70800e79d5e9d2197533e281529fcaa0e378684c07021c7ff25be",
+  "checkpoint_bytes": 2683530,
+  "reference_species_indexed": 222,
+  "unknown_holdout_texts_excluded": 43,
+  "exact_name_lookup_aliases": 457,
+  "exact_scientific_name_hit_rate": 1.0,
+  "masked_description_eval_queries": 222,
+  "masked_description_top1_retrieval": 0.9955,
+  "masked_description_top3_retrieval": 1.0,
+  "known_masked_mean_cosine": 0.63,
+  "unknown_holdout_mean_cosine": 0.2679,
+  "known_vs_unknown_retrieval_auroc": 0.9744,
+  "known_threshold": 0.5588,
+  "uncertain_threshold": 0.14,
+  "honest_caveat": "1-document-per-species Wikipedia corpus (222 known / 43 holdout). Masked-description retrieval is an internal proxy, NOT an independent multi-author classification test. No pretrained LLM weights were selected or downloaded."
+}
