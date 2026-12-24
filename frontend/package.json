@@ -1,0 +1,29 @@
+{
+  "name": "zenvia-platform",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "ZENVIA — Beyond the Canopy: Multimodal AI for Biodiversity Discovery & Unknown Species Recognition (Ooty Hacks 2026 - Mission 02)",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc -b && vite build",
+    "preview": "vite preview",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "framer-motion": "^12.6.0",
+    "lucide-react": "^0.487.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "xlsx": "^0.18.5"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.1.0",
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "@vitejs/plugin-react": "^4.3.4",
+    "tailwindcss": "^4.1.0",
+    "typescript": "~5.7.2",
+    "vite": "^6.2.0"
+  }
+}

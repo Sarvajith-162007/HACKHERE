@@ -1,0 +1,127 @@
+:root {
+  /* Core Palette — ZENVIA Beyond the Canopy */
+  --zenvia-bg-deep: #081713;
+  --zenvia-bg-forest: #10271D;
+  --zenvia-surface-emerald: #1B3B2A;
+  --zenvia-accent-leaf: #9FD66F;
+  --zenvia-sage-soft: #DCEBD4;
+  --zenvia-text-offwhite: #F6F8F3;
+  --zenvia-white: #FFFFFF;
+
+  /* Supporting neutral & semantic tones */
+  --zenvia-border-subtle: rgba(220, 235, 212, 0.14);
+  --zenvia-border-strong: rgba(159, 214, 111, 0.35);
+  --zenvia-text-muted: rgba(220, 235, 212, 0.72);
+  --zenvia-text-dim: rgba(220, 235, 212, 0.50);
+
+  /* Light report surface tokens */
+  --report-bg: #FFFFFF;
+  --report-surface: #F6F8F3;
+  --report-border: #DCE5D8;
+  --report-ink: #0E1F18;
+  --report-muted: #4A5F55;
+  --report-accent: #1B3B2A;
+  --report-accent-soft: #EAF3E4;
+
+  /* Typography */
+  --font-display: 'Outfit', 'Inter', system-ui, -apple-system, sans-serif;
+  --font-sans: 'Inter', system-ui, -apple-system, sans-serif;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    background-color: var(--zenvia-bg-deep);
+    color: var(--zenvia-text-offwhite);
+    scroll-behavior: smooth;
+    overflow-x: clip;
+  }
+
+  body {
+    margin: 0;
+    overflow-x: clip;
+    background-color: var(--zenvia-bg-deep);
+    color: var(--zenvia-text-offwhite);
+  }
+
+  h1, h2, h3, h4, .font-display {
+    font-family: var(--font-display);
+  }
+
+  /* Respect user motion preferences */
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+    *, *::before, *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+    }
+  }
+}
+
+/* Subtle custom scrollbars for dark workspace and light report modal */
+.zenvia-scroll-dark::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+.zenvia-scroll-dark::-webkit-scrollbar-track {
+  background: transparent;
+}
+.zenvia-scroll-dark::-webkit-scrollbar-thumb {
+  background: rgba(220, 235, 212, 0.18);
+  border-radius: 9999px;
+}
+.zenvia-scroll-dark::-webkit-scrollbar-thumb:hover {
+  background: rgba(159, 214, 111, 0.35);
+}
+
+.zenvia-scroll-light::-webkit-scrollbar {
+  width: 7px;
+  height: 7px;
+}
+.zenvia-scroll-light::-webkit-scrollbar-track {
+  background: #F6F8F3;
+}
+.zenvia-scroll-light::-webkit-scrollbar-thumb {
+  background: #C4D2BF;
+  border-radius: 9999px;
+}
+.zenvia-scroll-light::-webkit-scrollbar-thumb:hover {
+  background: #9EB299;
+}
+
+/* Subtle cinematic hero drift */
+@keyframes canopyDrift {
+  0% {
+    transform: scale(1.02) translate3d(0, 0, 0);
+  }
+  50% {
+    transform: scale(1.07) translate3d(-0.8%, -0.5%, 0);
+  }
+  100% {
+    transform: scale(1.02) translate3d(0, 0, 0);
+  }
+}
+
+.animate-canopy-drift {
+  animation: canopyDrift 28s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-canopy-drift {
+    animation: none;
+  }
+}
+
+/* Focus ring consistency */
+:focus-visible {
+  outline: 2px solid var(--zenvia-accent-leaf);
+  outline-offset: 2px;
+}
+
+.report-theme :focus-visible {
+  outline: 2px solid #1B3B2A;
+  outline-offset: 2px;
+}
