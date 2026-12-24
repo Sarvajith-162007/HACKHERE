@@ -1,0 +1,10 @@
+dataset_id,category_group,files_valid,files_failed,bytes,mb,status
+DS_COP_DEM_GLO90_N11E076,terrain,1,0,5362066,5.1137,acquired_complete
+DS_COP_DEM_GLO90_N10E076,terrain,1,0,5426124,5.1748,acquired_complete
+DS_HANSEN_GFC_LOSSYEAR_20N070E,forest_habitat,1,0,18729153,17.8615,acquired_complete
+DS_HANSEN_GFC_GAIN_20N070E,forest_habitat,1,0,13662875,13.0299,acquired_complete
+DS_SOILGRIDS_PHH2O_NILGIRIS,environmental,1,0,38066,0.0363,acquired_complete
+DS_SOILGRIDS_SOC_NILGIRIS,environmental,1,0,110786,0.1057,acquired_complete
+DS_SOILGRIDS_CLAY_NILGIRIS,environmental,1,0,83251,0.0794,acquired_complete
+DS_SOILGRIDS_SAND_NILGIRIS,environmental,1,0,80792,0.077,acquired_complete
+DS_NASA_POWER_WG_CLIMATE,environmental,2,0,350662,0.3344,acquired_complete

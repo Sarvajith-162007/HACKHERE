@@ -1,0 +1,980 @@
+{
+  "schema_version": "3.2",
+  "phase": "3_step_1_preview_corrected",
+  "generated_at_utc": "2026-12-20T03:00:31+00:00",
+  "approved_licence_policy": [
+    "CC-BY",
+    "CC-BY-SA",
+    "CC0"
+  ],
+  "max_target_per_species": 200,
+  "images_downloaded": 0,
+  "species_count": 22,
+  "reconciliation": {
+    "total_fetched": 8231,
+    "approved_total": 7949,
+    "approved_duplicate_cross_source_obs": 2047,
+    "approved_duplicate_url": 15,
+    "approved_unique": 5887,
+    "disallowed_or_missing_total": 282,
+    "disallowed_or_missing_unique": 279,
+    "disallowed_or_missing_duplicate_cross_source_obs": 0,
+    "disallowed_or_missing_duplicate_url": 3,
+    "all_duplicate_cross_source_obs": 2047,
+    "all_duplicate_url": 18
+  },
+  "total_candidates_fetched": 8231,
+  "total_approved_unique_candidates": 5887,
+  "total_selected_for_preview": 4268,
+  "duplicates_flagged": {
+    "approved_duplicate_url": 15,
+    "approved_duplicate_cross_source_obs": 2047,
+    "disallowed_duplicate_url": 3,
+    "disallowed_duplicate_cross_source_obs": 0,
+    "all_duplicate_url": 18,
+    "all_duplicate_cross_source_obs": 2047
+  },
+  "excluded_preserved_specimens_total": 88,
+  "excluded_preserved_specimens_csv": "C:\\Users\\sarva_gkmekek\\Desktop\\HACKHERE_FILES\\datasets\\metadata\\phase3_excluded_specimens.csv",
+  "exclusion_reasons_all_unselected": {
+    "duplicate_cross_source_obs": 2047,
+    "exceeds_species_cap": 1573,
+    "licence_disallowed": 282,
+    "missing_required_attribution": 1,
+    "preserved_specimen": 44,
+    "duplicate_url": 15,
+    "url_broken": 1
+  },
+  "attribution_status_selected": {
+    "present": 4044,
+    "recovered": 224
+  },
+  "attribution_status_approved_unique": {
+    "present": 5644,
+    "recovered": 242,
+    "missing_required": 1
+  },
+  "source_distribution_selected": {
+    "iNaturalist_API": 3537,
+    "GBIF": 731
+  },
+  "licence_distribution_selected": {
+    "CC-BY": 3204,
+    "CC-BY-SA": 653,
+    "CC0": 411
+  },
+  "geography_distribution_selected": {
+    "western_ghats": 3470,
+    "global": 560,
+    "india": 238
+  },
+  "url_check_summary_all_candidates": {
+    "accessible": 257,
+    "unchecked": 7947,
+    "broken": 1,
+    "non_image": 26
+  },
+  "quality_concerns": {
+    "inat_square_thumbnails_in_selected": 0,
+    "preserved_specimens_in_selected": 0,
+    "missing_required_attribution_in_selected": 0,
+    "cc0_no_attribution_required_in_selected": 0,
+    "missing_dimensions_in_selected": 731
+  },
+  "storage_estimate": {
+    "per_source_head_samples": {
+      "GBIF": 131,
+      "iNaturalist_API": 126
+    },
+    "per_source_avg_bytes": {
+      "GBIF": 1558935.6,
+      "iNaturalist_API": 440044.1
+    },
+    "per_source_estimated_mb": {
+      "iNaturalist_API": 1484.33,
+      "GBIF": 1086.79
+    },
+    "estimated_total_mb_from_measured_sources": 2571.12,
+    "estimated_total_gb_from_measured_sources": 2.51
+  },
+  "insufficient_species_count": 4,
+  "insufficient_species": [
+    {
+      "scientific_name": "Ocypode ceratophthalmus",
+      "category": "aquatic",
+      "selected": 182,
+      "target": 200,
+      "shortfall": 18
+    },
+    {
+      "scientific_name": "Etroplus suratensis",
+      "category": "aquatic",
+      "selected": 112,
+      "target": 200,
+      "shortfall": 88
+    },
+    {
+      "scientific_name": "Calotes calotes",
+      "category": "reptiles",
+      "selected": 179,
+      "target": 200,
+      "shortfall": 21
+    },
+    {
+      "scientific_name": "Hibiscus rosa-sinensis",
+      "category": "flowers",
+      "selected": 195,
+      "target": 200,
+      "shortfall": 5
+    }
+  ],
+  "species_summary": [
+    {
+      "kingdom": "animals",
+      "category": "birds",
+      "scientific_name": "Pavo cristatus",
+      "common_name": "Indian Peafowl",
+      "target_max": 200,
+      "candidates_fetched_total": 400,
+      "approved_unique_candidates": 352,
+      "excluded_preserved_specimens": 0,
+      "excluded_missing_required_attribution": 0,
+      "selected_for_acquisition": 200,
+      "head_checked": 12,
+      "head_accessible": 12,
+      "head_broken_or_non_image": 0,
+      "source_distribution": {
+        "iNaturalist_API": 194,
+        "GBIF": 6
+      },
+      "licence_distribution": {
+        "CC-BY": 151,
+        "CC0": 32,
+        "CC-BY-SA": 17
+      },
+      "geo_distribution": {
+        "western_ghats": 200
+      },
+      "api_counts": {
+        "gbif_api_total_india_any_licence": 8799,
+        "gbif_api_total_wg_any_licence": 3365,
+        "gbif_api_total_approved_india": 0,
+        "gbif_candidates_fetched": 200,
+        "inat_api_total_wg_any_licence": 4446,
+        "inat_api_total_global_any_licence": 35992,
+        "inat_api_total_approved_wg": 708,
+        "inat_api_total_approved_global": 0,
+        "inat_candidates_fetched": 200
+      }
+    },
+    {
+      "kingdom": "animals",
+      "category": "birds",
+      "scientific_name": "Halcyon smyrnensis",
+      "common_name": "White-throated Kingfisher",
+      "target_max": 200,
+      "candidates_fetched_total": 400,
+      "approved_unique_candidates": 335,
+      "excluded_preserved_specimens": 0,
+      "excluded_missing_required_attribution": 0,
+      "selected_for_acquisition": 200,
+      "head_checked": 12,
+      "head_accessible": 12,
+      "head_broken_or_non_image": 0,
+      "source_distribution": {
+        "iNaturalist_API": 194,
+        "GBIF": 6
+      },
+      "licence_distribution": {
+        "CC-BY": 151,
+        "CC0": 17,
+        "CC-BY-SA": 32
+      },
+      "geo_distribution": {
+        "western_ghats": 200
+      },
+      "api_counts": {
+        "gbif_api_total_india_any_licence": 8952,
+        "gbif_api_total_wg_any_licence": 4189,
+        "gbif_api_total_approved_india": 0,
+        "gbif_candidates_fetched": 200,
+        "inat_api_total_wg_any_licence": 5440,
+        "inat_api_total_global_any_licence": 27175,
+        "inat_api_total_approved_wg": 826,
+        "inat_api_total_approved_global": 0,
+        "inat_candidates_fetched": 200
+      }
+    },
+    {
+      "kingdom": "animals",
+      "category": "birds",
+      "scientific_name": "Zosterops palpebrosus",
+      "common_name": "Indian White-eye",
+      "target_max": 200,
+      "candidates_fetched_total": 400,
+      "approved_unique_candidates": 223,
+      "excluded_preserved_specimens": 0,
+      "excluded_missing_required_attribution": 0,
+      "selected_for_acquisition": 200,
+      "head_checked": 12,
+      "head_accessible": 12,
+      "head_broken_or_non_image": 0,
+      "source_distribution": {
+        "iNaturalist_API": 194,
+        "GBIF": 6
+      },
+      "licence_distribution": {
+        "CC-BY": 159,
+        "CC0": 21,
+        "CC-BY-SA": 20
+      },
+      "geo_distribution": {
+        "western_ghats": 200
+      },
+      "api_counts": {
+        "gbif_api_total_india_any_licence": 2496,
+        "gbif_api_total_wg_any_licence": 1146,
+        "gbif_api_total_approved_india": 0,
+        "gbif_candidates_fetched": 200,
+        "inat_api_total_wg_any_licence": 1598,
+        "inat_api_total_global_any_licence": 4214,
+        "inat_api_total_approved_wg": 213,
+        "inat_api_total_approved_global": 0,
+        "inat_candidates_fetched": 200
+      }
+    },
+    {
+      "kingdom": "animals",
+      "category": "insects",
+      "scientific_name": "Jamides celeno",
+      "common_name": "Common Caerulean",
+      "target_max": 200,
+      "candidates_fetched_total": 400,
+      "approved_unique_candidates": 320,
+      "excluded_preserved_specimens": 0,
+      "excluded_missing_required_attribution": 0,
+      "selected_for_acquisition": 200,
+      "head_checked": 12,
+      "head_accessible": 12,
+      "head_broken_or_non_image": 0,
+      "source_distribution": {
+        "iNaturalist_API": 194,
+        "GBIF": 6
+      },
+      "licence_distribution": {
+        "CC-BY": 154,
+        "CC-BY-SA": 25,
+        "CC0": 21
+      },
+      "geo_distribution": {
+        "western_ghats": 200
+      },
+      "api_counts": {
+        "gbif_api_total_india_any_licence": 4012,
+        "gbif_api_total_wg_any_licence": 2884,
+        "gbif_api_total_approved_india": 0,
+        "gbif_candidates_fetched": 200,
+        "inat_api_total_wg_any_licence": 4216,
+        "inat_api_total_global_any_licence": 9798,
+        "inat_api_total_approved_wg": 590,
+        "inat_api_total_approved_global": 0,
+        "inat_candidates_fetched": 200
+      }
+    },
+    {
+      "kingdom": "animals",
+      "category": "insects",
+      "scientific_name": "Leptosia nina",
+      "common_name": "Psyche",
+      "target_max": 200,
+      "candidates_fetched_total": 400,
+      "approved_unique_candidates": 308,
+      "excluded_preserved_specimens": 0,
+      "excluded_missing_required_attribution": 0,
+      "selected_for_acquisition": 200,
+      "head_checked": 12,
+      "head_accessible": 12,
+      "head_broken_or_non_image": 0,
+      "source_distribution": {
+        "iNaturalist_API": 194,
+        "GBIF": 6
+      },
+      "licence_distribution": {
+        "CC-BY": 142,
+        "CC-BY-SA": 39,
+        "CC0": 19
+      },
+      "geo_distribution": {
+        "western_ghats": 200
+      },
+      "api_counts": {
+        "gbif_api_total_india_any_licence": 3194,
+        "gbif_api_total_wg_any_licence": 1992,
+        "gbif_api_total_approved_india": 0,
+        "gbif_candidates_fetched": 200,
+        "inat_api_total_wg_any_licence": 2888,
+        "inat_api_total_global_any_licence": 10455,
+        "inat_api_total_approved_wg": 378,
+        "inat_api_total_approved_global": 0,
+        "inat_candidates_fetched": 200
+      }
+    },
+    {
+      "kingdom": "animals",
+      "category": "insects",
+      "scientific_name": "Neptis hylas",
+      "common_name": "Common Sailor",
+      "target_max": 200,
+      "candidates_fetched_total": 400,
+      "approved_unique_candidates": 312,
+      "excluded_preserved_specimens": 0,
+      "excluded_missing_required_attribution": 0,
+      "selected_for_acquisition": 200,
+      "head_checked": 12,
+      "head_accessible": 12,
+      "head_broken_or_non_image": 0,
+      "source_distribution": {
+        "iNaturalist_API": 194,
+        "GBIF": 6
+      },
+      "licence_distribution": {
+        "CC0": 18,
+        "CC-BY": 154,
+        "CC-BY-SA": 28
+      },
+      "geo_distribution": {
+        "western_ghats": 200
+      },
+      "api_counts": {
+        "gbif_api_total_india_any_licence": 4171,
+        "gbif_api_total_wg_any_licence": 2724,
+        "gbif_api_total_approved_india": 0,
+        "gbif_candidates_fetched": 200,
+        "inat_api_total_wg_any_licence": 3888,
+        "inat_api_total_global_any_licence": 13962,
+        "inat_api_total_approved_wg": 540,
+        "inat_api_total_approved_global": 0,
+        "inat_candidates_fetched": 200
+      }
+    },
+    {
+      "kingdom": "animals",
+      "category": "mammals",
+      "scientific_name": "Panthera pardus",
+      "common_name": "Leopard",
+      "target_max": 200,
+      "candidates_fetched_total": 400,
+      "approved_unique_candidates": 303,
+      "excluded_preserved_specimens": 0,
+      "excluded_missing_required_attribution": 1,
+      "selected_for_acquisition": 200,
+      "head_checked": 12,
+      "head_accessible": 12,
+      "head_broken_or_non_image": 0,
+      "source_distribution": {
+        "iNaturalist_API": 98,
+        "GBIF": 102
+      },
+      "licence_distribution": {
+        "CC-BY": 150,
+        "CC-BY-SA": 9,
+        "CC0": 41
+      },
+      "geo_distribution": {
+        "western_ghats": 87,
+        "india": 63,
+        "global": 50
+      },
+      "api_counts": {
+        "gbif_api_total_india_any_licence": 823,
+        "gbif_api_total_wg_any_licence": 303,
+        "gbif_api_total_approved_india": 180,
+        "gbif_candidates_fetched": 200,
+        "inat_api_total_wg_any_licence": 370,
+        "inat_api_total_global_any_licence": 10441,
+        "inat_api_total_approved_wg": 48,
+        "inat_api_total_approved_global": 946,
+        "inat_candidates_fetched": 200
+      }
+    },
+    {
+      "kingdom": "animals",
+      "category": "mammals",
+      "scientific_name": "Axis axis",
+      "common_name": "Chital",
+      "target_max": 200,
+      "candidates_fetched_total": 400,
+      "approved_unique_candidates": 236,
+      "excluded_preserved_specimens": 0,
+      "excluded_missing_required_attribution": 0,
+      "selected_for_acquisition": 200,
+      "head_checked": 12,
+      "head_accessible": 12,
+      "head_broken_or_non_image": 0,
+      "source_distribution": {
+        "iNaturalist_API": 192,
+        "GBIF": 8
+      },
+      "licence_distribution": {
+        "CC-BY": 151,
+        "CC0": 33,
+        "CC-BY-SA": 16
+      },
+      "geo_distribution": {
+        "western_ghats": 200
+      },
+      "api_counts": {
+        "gbif_api_total_india_any_licence": 3503,
+        "gbif_api_total_wg_any_licence": 1037,
+        "gbif_api_total_approved_india": 0,
+        "gbif_candidates_fetched": 200,
+        "inat_api_total_wg_any_licence": 1460,
+        "inat_api_total_global_any_licence": 13819,
+        "inat_api_total_approved_wg": 235,
+        "inat_api_total_approved_global": 1344,
+        "inat_candidates_fetched": 200
+      }
+    },
+    {
+      "kingdom": "animals",
+      "category": "mammals",
+      "scientific_name": "Macaca radiata",
+      "common_name": "Bonnet Macaque",
+      "target_max": 200,
+      "candidates_fetched_total": 400,
+      "approved_unique_candidates": 336,
+      "excluded_preserved_specimens": 0,
+      "excluded_missing_required_attribution": 0,
+      "selected_for_acquisition": 200,
+      "head_checked": 12,
+      "head_accessible": 12,
+      "head_broken_or_non_image": 0,
+      "source_distribution": {
+        "iNaturalist_API": 194,
+        "GBIF": 6
+      },
+      "licence_distribution": {
+        "CC-BY-SA": 23,
+        "CC-BY": 152,
+        "CC0": 25
+      },
+      "geo_distribution": {
+        "western_ghats": 200
+      },
+      "api_counts": {
+        "gbif_api_total_india_any_licence": 3320,
+        "gbif_api_total_wg_any_licence": 2714,
+        "gbif_api_total_approved_india": 0,
+        "gbif_candidates_fetched": 200,
+        "inat_api_total_wg_any_licence": 3700,
+        "inat_api_total_global_any_licence": 4660,
+        "inat_api_total_approved_wg": 680,
+        "inat_api_total_approved_global": 0,
+        "inat_candidates_fetched": 200
+      }
+    },
+    {
+      "kingdom": "animals",
+      "category": "aquatic",
+      "scientific_name": "Oreochromis niloticus",
+      "common_name": "Nile Tilapia",
+      "target_max": 200,
+      "candidates_fetched_total": 400,
+      "approved_unique_candidates": 264,
+      "excluded_preserved_specimens": 0,
+      "excluded_missing_required_attribution": 0,
+      "selected_for_acquisition": 200,
+      "head_checked": 12,
+      "head_accessible": 12,
+      "head_broken_or_non_image": 0,
+      "source_distribution": {
+        "iNaturalist_API": 177,
+        "GBIF": 23
+      },
+      "licence_distribution": {
+        "CC-BY": 151,
+        "CC-BY-SA": 35,
+        "CC0": 14
+      },
+      "geo_distribution": {
+        "western_ghats": 29,
+        "india": 23,
+        "global": 148
+      },
+      "api_counts": {
+        "gbif_api_total_india_any_licence": 106,
+        "gbif_api_total_wg_any_licence": 55,
+        "gbif_api_total_approved_india": 42,
+        "gbif_candidates_fetched": 200,
+        "inat_api_total_wg_any_licence": 85,
+        "inat_api_total_global_any_licence": 4546,
+        "inat_api_total_approved_wg": 29,
+        "inat_api_total_approved_global": 398,
+        "inat_candidates_fetched": 200
+      }
+    },
+    {
+      "kingdom": "animals",
+      "category": "aquatic",
+      "scientific_name": "Ocypode ceratophthalmus",
+      "common_name": "Horned Ghost Crab",
+      "target_max": 200,
+      "candidates_fetched_total": 343,
+      "approved_unique_candidates": 186,
+      "excluded_preserved_specimens": 4,
+      "excluded_missing_required_attribution": 0,
+      "selected_for_acquisition": 182,
+      "head_checked": 12,
+      "head_accessible": 12,
+      "head_broken_or_non_image": 0,
+      "source_distribution": {
+        "iNaturalist_API": 143,
+        "GBIF": 39
+      },
+      "licence_distribution": {
+        "CC-BY": 152,
+        "CC0": 21,
+        "CC-BY-SA": 9
+      },
+      "geo_distribution": {
+        "western_ghats": 18,
+        "global": 164
+      },
+      "api_counts": {
+        "gbif_api_total_india_any_licence": 67,
+        "gbif_api_total_wg_any_licence": 53,
+        "gbif_api_total_approved_india": 26,
+        "gbif_candidates_fetched": 200,
+        "inat_api_total_wg_any_licence": 71,
+        "inat_api_total_global_any_licence": 1665,
+        "inat_api_total_approved_wg": 18,
+        "inat_api_total_approved_global": 143,
+        "inat_candidates_fetched": 143
+      }
+    },
+    {
+      "kingdom": "animals",
+      "category": "aquatic",
+      "scientific_name": "Etroplus suratensis",
+      "common_name": "Pearlspot",
+      "target_max": 200,
+      "candidates_fetched_total": 286,
+      "approved_unique_candidates": 127,
+      "excluded_preserved_specimens": 14,
+      "excluded_missing_required_attribution": 0,
+      "selected_for_acquisition": 112,
+      "head_checked": 12,
+      "head_accessible": 11,
+      "head_broken_or_non_image": 1,
+      "source_distribution": {
+        "iNaturalist_API": 104,
+        "GBIF": 8
+      },
+      "licence_distribution": {
+        "CC-BY": 93,
+        "CC-BY-SA": 16,
+        "CC0": 3
+      },
+      "geo_distribution": {
+        "western_ghats": 98,
+        "global": 14
+      },
+      "api_counts": {
+        "gbif_api_total_india_any_licence": 186,
+        "gbif_api_total_wg_any_licence": 149,
+        "gbif_api_total_approved_india": 103,
+        "gbif_candidates_fetched": 182,
+        "inat_api_total_wg_any_licence": 191,
+        "inat_api_total_global_any_licence": 462,
+        "inat_api_total_approved_wg": 90,
+        "inat_api_total_approved_global": 104,
+        "inat_candidates_fetched": 104
+      }
+    },
+    {
+      "kingdom": "animals",
+      "category": "reptiles",
+      "scientific_name": "Calotes versicolor",
+      "common_name": "Oriental Garden Lizard",
+      "target_max": 200,
+      "candidates_fetched_total": 400,
+      "approved_unique_candidates": 355,
+      "excluded_preserved_specimens": 0,
+      "excluded_missing_required_attribution": 0,
+      "selected_for_acquisition": 200,
+      "head_checked": 12,
+      "head_accessible": 12,
+      "head_broken_or_non_image": 0,
+      "source_distribution": {
+        "iNaturalist_API": 194,
+        "GBIF": 6
+      },
+      "licence_distribution": {
+        "CC-BY-SA": 31,
+        "CC-BY": 157,
+        "CC0": 12
+      },
+      "geo_distribution": {
+        "western_ghats": 200
+      },
+      "api_counts": {
+        "gbif_api_total_india_any_licence": 9066,
+        "gbif_api_total_wg_any_licence": 4169,
+        "gbif_api_total_approved_india": 0,
+        "gbif_candidates_fetched": 200,
+        "inat_api_total_wg_any_licence": 5792,
+        "inat_api_total_global_any_licence": 32670,
+        "inat_api_total_approved_wg": 938,
+        "inat_api_total_approved_global": 0,
+        "inat_candidates_fetched": 200
+      }
+    },
+    {
+      "kingdom": "animals",
+      "category": "reptiles",
+      "scientific_name": "Calotes calotes",
+      "common_name": "Common Green Forest Lizard",
+      "target_max": 200,
+      "candidates_fetched_total": 218,
+      "approved_unique_candidates": 179,
+      "excluded_preserved_specimens": 0,
+      "excluded_missing_required_attribution": 0,
+      "selected_for_acquisition": 179,
+      "head_checked": 12,
+      "head_accessible": 12,
+      "head_broken_or_non_image": 0,
+      "source_distribution": {
+        "iNaturalist_API": 18,
+        "GBIF": 161
+      },
+      "licence_distribution": {
+        "CC-BY": 172,
+        "CC0": 6,
+        "CC-BY-SA": 1
+      },
+      "geo_distribution": {
+        "western_ghats": 169,
+        "india": 6,
+        "global": 4
+      },
+      "api_counts": {
+        "gbif_api_total_india_any_licence": 329,
+        "gbif_api_total_wg_any_licence": 277,
+        "gbif_api_total_approved_india": 127,
+        "gbif_candidates_fetched": 200,
+        "inat_api_total_wg_any_licence": 7831,
+        "inat_api_total_global_any_licence": 60665,
+        "inat_api_total_approved_wg": 1284,
+        "inat_api_total_approved_global": 4640,
+        "inat_candidates_fetched": 18
+      }
+    },
+    {
+      "kingdom": "animals",
+      "category": "reptiles",
+      "scientific_name": "Varanus bengalensis",
+      "common_name": "Bengal Monitor",
+      "target_max": 200,
+      "candidates_fetched_total": 400,
+      "approved_unique_candidates": 206,
+      "excluded_preserved_specimens": 0,
+      "excluded_missing_required_attribution": 0,
+      "selected_for_acquisition": 200,
+      "head_checked": 12,
+      "head_accessible": 12,
+      "head_broken_or_non_image": 0,
+      "source_distribution": {
+        "iNaturalist_API": 194,
+        "GBIF": 6
+      },
+      "licence_distribution": {
+        "CC-BY": 161,
+        "CC-BY-SA": 29,
+        "CC0": 10
+      },
+      "geo_distribution": {
+        "western_ghats": 200
+      },
+      "api_counts": {
+        "gbif_api_total_india_any_licence": 1738,
+        "gbif_api_total_wg_any_licence": 729,
+        "gbif_api_total_approved_india": 0,
+        "gbif_candidates_fetched": 200,
+        "inat_api_total_wg_any_licence": 1023,
+        "inat_api_total_global_any_licence": 12307,
+        "inat_api_total_approved_wg": 203,
+        "inat_api_total_approved_global": 0,
+        "inat_candidates_fetched": 200
+      }
+    },
+    {
+      "kingdom": "animals",
+      "category": "amphibians",
+      "scientific_name": "Duttaphrynus melanostictus",
+      "common_name": "Common Indian Toad",
+      "target_max": 200,
+      "candidates_fetched_total": 400,
+      "approved_unique_candidates": 335,
+      "excluded_preserved_specimens": 0,
+      "excluded_missing_required_attribution": 0,
+      "selected_for_acquisition": 200,
+      "head_checked": 12,
+      "head_accessible": 12,
+      "head_broken_or_non_image": 0,
+      "source_distribution": {
+        "iNaturalist_API": 194,
+        "GBIF": 6
+      },
+      "licence_distribution": {
+        "CC-BY": 186,
+        "CC-BY-SA": 6,
+        "CC0": 8
+      },
+      "geo_distribution": {
+        "western_ghats": 200
+      },
+      "api_counts": {
+        "gbif_api_total_india_any_licence": 4886,
+        "gbif_api_total_wg_any_licence": 2804,
+        "gbif_api_total_approved_india": 0,
+        "gbif_candidates_fetched": 200,
+        "inat_api_total_wg_any_licence": 3804,
+        "inat_api_total_global_any_licence": 41585,
+        "inat_api_total_approved_wg": 636,
+        "inat_api_total_approved_global": 0,
+        "inat_candidates_fetched": 200
+      }
+    },
+    {
+      "kingdom": "animals",
+      "category": "amphibians",
+      "scientific_name": "Hoplobatrachus tigerinus",
+      "common_name": "Indian Bullfrog",
+      "target_max": 200,
+      "candidates_fetched_total": 400,
+      "approved_unique_candidates": 276,
+      "excluded_preserved_specimens": 0,
+      "excluded_missing_required_attribution": 0,
+      "selected_for_acquisition": 200,
+      "head_checked": 12,
+      "head_accessible": 12,
+      "head_broken_or_non_image": 0,
+      "source_distribution": {
+        "iNaturalist_API": 194,
+        "GBIF": 6
+      },
+      "licence_distribution": {
+        "CC-BY-SA": 37,
+        "CC-BY": 145,
+        "CC0": 18
+      },
+      "geo_distribution": {
+        "western_ghats": 200
+      },
+      "api_counts": {
+        "gbif_api_total_india_any_licence": 1805,
+        "gbif_api_total_wg_any_licence": 1149,
+        "gbif_api_total_approved_india": 0,
+        "gbif_candidates_fetched": 200,
+        "inat_api_total_wg_any_licence": 1563,
+        "inat_api_total_global_any_licence": 2658,
+        "inat_api_total_approved_wg": 294,
+        "inat_api_total_approved_global": 0,
+        "inat_candidates_fetched": 200
+      }
+    },
+    {
+      "kingdom": "animals",
+      "category": "amphibians",
+      "scientific_name": "Euphlyctis cyanophlyctis",
+      "common_name": "Indian Skipper Frog",
+      "target_max": 200,
+      "candidates_fetched_total": 384,
+      "approved_unique_candidates": 223,
+      "excluded_preserved_specimens": 2,
+      "excluded_missing_required_attribution": 0,
+      "selected_for_acquisition": 200,
+      "head_checked": 12,
+      "head_accessible": 12,
+      "head_broken_or_non_image": 0,
+      "source_distribution": {
+        "iNaturalist_API": 163,
+        "GBIF": 37
+      },
+      "licence_distribution": {
+        "CC-BY-SA": 14,
+        "CC0": 24,
+        "CC-BY": 162
+      },
+      "geo_distribution": {
+        "western_ghats": 144,
+        "global": 56
+      },
+      "api_counts": {
+        "gbif_api_total_india_any_licence": 1257,
+        "gbif_api_total_wg_any_licence": 625,
+        "gbif_api_total_approved_india": 0,
+        "gbif_candidates_fetched": 200,
+        "inat_api_total_wg_any_licence": 638,
+        "inat_api_total_global_any_licence": 1542,
+        "inat_api_total_approved_wg": 107,
+        "inat_api_total_approved_global": 184,
+        "inat_candidates_fetched": 184
+      }
+    },
+    {
+      "kingdom": "plants",
+      "category": "trees",
+      "scientific_name": "Mallotus philippensis",
+      "common_name": "Kamala Tree",
+      "target_max": 200,
+      "candidates_fetched_total": 400,
+      "approved_unique_candidates": 269,
+      "excluded_preserved_specimens": 22,
+      "excluded_missing_required_attribution": 0,
+      "selected_for_acquisition": 200,
+      "head_checked": 35,
+      "head_accessible": 12,
+      "head_broken_or_non_image": 23,
+      "source_distribution": {
+        "iNaturalist_API": 153,
+        "GBIF": 47
+      },
+      "licence_distribution": {
+        "CC-BY-SA": 77,
+        "CC0": 21,
+        "CC-BY": 102
+      },
+      "geo_distribution": {
+        "western_ghats": 80,
+        "india": 30,
+        "global": 90
+      },
+      "api_counts": {
+        "gbif_api_total_india_any_licence": 658,
+        "gbif_api_total_wg_any_licence": 193,
+        "gbif_api_total_approved_india": 447,
+        "gbif_candidates_fetched": 200,
+        "inat_api_total_wg_any_licence": 199,
+        "inat_api_total_global_any_licence": 6039,
+        "inat_api_total_approved_wg": 63,
+        "inat_api_total_approved_global": 982,
+        "inat_candidates_fetched": 200
+      }
+    },
+    {
+      "kingdom": "plants",
+      "category": "shrubs",
+      "scientific_name": "Calotropis gigantea",
+      "common_name": "Giant Milkweed",
+      "target_max": 200,
+      "candidates_fetched_total": 400,
+      "approved_unique_candidates": 315,
+      "excluded_preserved_specimens": 0,
+      "excluded_missing_required_attribution": 0,
+      "selected_for_acquisition": 200,
+      "head_checked": 12,
+      "head_accessible": 12,
+      "head_broken_or_non_image": 0,
+      "source_distribution": {
+        "iNaturalist_API": 185,
+        "GBIF": 15
+      },
+      "licence_distribution": {
+        "CC-BY": 159,
+        "CC0": 18,
+        "CC-BY-SA": 23
+      },
+      "geo_distribution": {
+        "western_ghats": 200
+      },
+      "api_counts": {
+        "gbif_api_total_india_any_licence": 4692,
+        "gbif_api_total_wg_any_licence": 1850,
+        "gbif_api_total_approved_india": 0,
+        "gbif_candidates_fetched": 200,
+        "inat_api_total_wg_any_licence": 3121,
+        "inat_api_total_global_any_licence": 27731,
+        "inat_api_total_approved_wg": 511,
+        "inat_api_total_approved_global": 2394,
+        "inat_candidates_fetched": 200
+      }
+    },
+    {
+      "kingdom": "plants",
+      "category": "flowers",
+      "scientific_name": "Hibiscus rosa-sinensis",
+      "common_name": "Chinese Hibiscus",
+      "target_max": 200,
+      "candidates_fetched_total": 200,
+      "approved_unique_candidates": 197,
+      "excluded_preserved_specimens": 2,
+      "excluded_missing_required_attribution": 0,
+      "selected_for_acquisition": 195,
+      "head_checked": 9,
+      "head_accessible": 6,
+      "head_broken_or_non_image": 3,
+      "source_distribution": {
+        "GBIF": 195
+      },
+      "licence_distribution": {
+        "CC-BY": 80,
+        "CC-BY-SA": 115
+      },
+      "geo_distribution": {
+        "western_ghats": 79,
+        "india": 116
+      },
+      "api_counts": {
+        "gbif_api_total_india_any_licence": 355,
+        "gbif_api_total_wg_any_licence": 123,
+        "gbif_api_total_approved_india": 238,
+        "gbif_candidates_fetched": 200,
+        "inat_api_total_wg_any_licence": 478,
+        "inat_api_total_global_any_licence": 7828,
+        "inat_api_total_approved_wg": 39,
+        "inat_api_total_approved_global": 400,
+        "inat_candidates_fetched": 0
+      }
+    },
+    {
+      "kingdom": "plants",
+      "category": "herbs",
+      "scientific_name": "Asystasia gangetica",
+      "common_name": "Coromandel",
+      "target_max": 200,
+      "candidates_fetched_total": 400,
+      "approved_unique_candidates": 230,
+      "excluded_preserved_specimens": 0,
+      "excluded_missing_required_attribution": 0,
+      "selected_for_acquisition": 200,
+      "head_checked": 12,
+      "head_accessible": 12,
+      "head_broken_or_non_image": 0,
+      "source_distribution": {
+        "iNaturalist_API": 170,
+        "GBIF": 30
+      },
+      "licence_distribution": {
+        "CC-BY": 120,
+        "CC-BY-SA": 51,
+        "CC0": 29
+      },
+      "geo_distribution": {
+        "western_ghats": 166,
+        "global": 34
+      },
+      "api_counts": {
+        "gbif_api_total_india_any_licence": 886,
+        "gbif_api_total_wg_any_licence": 576,
+        "gbif_api_total_approved_india": 0,
+        "gbif_candidates_fetched": 200,
+        "inat_api_total_wg_any_licence": 940,
+        "inat_api_total_global_any_licence": 24612,
+        "inat_api_total_approved_wg": 177,
+        "inat_api_total_approved_global": 2412,
+        "inat_candidates_fetched": 200
+      }
+    }
+  ]
+}

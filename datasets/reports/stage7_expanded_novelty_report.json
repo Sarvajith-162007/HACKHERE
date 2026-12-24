@@ -1,0 +1,162 @@
+{
+  "generated_at_utc": "2026-12-23T07:22:24+00:00",
+  "note": "No labelled unknown-species ground truth exists; false-unfamiliar rate is measured on known held-out test observations.",
+  "birdnet_v3_expanded": {
+    "thresholds": {
+      "cosine_sim_min": 0.6314,
+      "mahalanobis_dist_max": 57.6259,
+      "entropy_max": 0.9058,
+      "prob_margin_min": 0.15
+    },
+    "test_triage_counts": {
+      "known": 7,
+      "uncertain_known": 10,
+      "poor_quality_or_noise": 1
+    },
+    "test_false_unfamiliar_rate": 0.0,
+    "test_quality_rejected_count": 1,
+    "separability_test_8spp": {
+      "num_samples": 18,
+      "num_classes": 8,
+      "mean_intra_class_cosine": 0.6361,
+      "mean_inter_centroid_cosine": 0.4411,
+      "separability_margin": 0.1949,
+      "silhouette_score": 0.1247,
+      "davies_bouldin_index": 0.9855
+    },
+    "hdbscan_test": {
+      "modality": "birdnet_v3_expanded_test",
+      "num_observations": 18,
+      "min_cluster_size": 3,
+      "min_samples": 2,
+      "metric": "euclidean",
+      "num_clusters": 2,
+      "noise_count": 0,
+      "noise_fraction": 0.0,
+      "silhouette_score": 0.1325,
+      "davies_bouldin_index": 1.7455,
+      "clusters": [
+        {
+          "cluster_id": 1,
+          "modality": "birdnet_v3_expanded_test",
+          "size": 14,
+          "representative_observation_ids": [
+            "inat_snd_272127371_1388059",
+            "inat_snd_86681964_273194",
+            "inat_snd_161342970_694694"
+          ],
+          "mean_centroid_cosine": 0.7082,
+          "predicted_class_distribution": {
+            "halcyon_smyrnensis": 4,
+            "pavo_cristatus": 4,
+            "panthera_pardus": 2,
+            "pseudophilautus_wynaadensis": 2,
+            "duttaphrynus_melanostictus": 1
+          },
+          "triage_state_distribution": {
+            "uncertain_known": 8,
+            "known": 6
+          }
+        },
+        {
+          "cluster_id": 0,
+          "modality": "birdnet_v3_expanded_test",
+          "size": 4,
+          "representative_observation_ids": [
+            "inat_snd_156911350_658221",
+            "inat_snd_151132810_614857",
+            "inat_snd_275571971_1418795"
+          ],
+          "mean_centroid_cosine": 0.8263,
+          "predicted_class_distribution": {
+            "pavo_cristatus": 2,
+            "duttaphrynus_melanostictus": 1,
+            "funambulus_palmarum": 1
+          },
+          "triage_state_distribution": {
+            "uncertain_known": 2,
+            "known": 1,
+            "poor_quality_or_noise": 1
+          }
+        }
+      ]
+    }
+  },
+  "perch_v2_expanded": {
+    "thresholds": {
+      "cosine_sim_min": 0.3019,
+      "mahalanobis_dist_max": 64.4027,
+      "entropy_max": 0.969,
+      "prob_margin_min": 0.15
+    },
+    "test_triage_counts": {
+      "uncertain_known": 14,
+      "known": 3,
+      "poor_quality_or_noise": 1
+    },
+    "test_false_unfamiliar_rate": 0.0,
+    "test_quality_rejected_count": 1,
+    "separability_test_8spp": {
+      "num_samples": 18,
+      "num_classes": 8,
+      "mean_intra_class_cosine": 0.4374,
+      "mean_inter_centroid_cosine": 0.129,
+      "separability_margin": 0.3084,
+      "silhouette_score": 0.1258,
+      "davies_bouldin_index": 1.0399
+    },
+    "hdbscan_test": {
+      "modality": "perch_v2_expanded_test",
+      "num_observations": 18,
+      "min_cluster_size": 3,
+      "min_samples": 2,
+      "metric": "euclidean",
+      "num_clusters": 2,
+      "noise_count": 1,
+      "noise_fraction": 0.0556,
+      "silhouette_score": 0.0804,
+      "davies_bouldin_index": 2.0261,
+      "clusters": [
+        {
+          "cluster_id": 1,
+          "modality": "perch_v2_expanded_test",
+          "size": 13,
+          "representative_observation_ids": [
+            "inat_snd_86681964_273194",
+            "inat_snd_272127371_1388059",
+            "inat_snd_38802355_58198"
+          ],
+          "mean_centroid_cosine": 0.493,
+          "predicted_class_distribution": {
+            "halcyon_smyrnensis": 8,
+            "panthera_pardus": 2,
+            "pseudophilautus_wynaadensis": 2,
+            "duttaphrynus_melanostictus": 1
+          },
+          "triage_state_distribution": {
+            "uncertain_known": 10,
+            "known": 3
+          }
+        },
+        {
+          "cluster_id": 0,
+          "modality": "perch_v2_expanded_test",
+          "size": 4,
+          "representative_observation_ids": [
+            "inat_snd_156911350_658221",
+            "inat_snd_151132810_614857",
+            "inat_snd_275571971_1418795"
+          ],
+          "mean_centroid_cosine": 0.7274,
+          "predicted_class_distribution": {
+            "pavo_cristatus": 3,
+            "funambulus_palmarum": 1
+          },
+          "triage_state_distribution": {
+            "uncertain_known": 4
+          }
+        }
+      ]
+    }
+  }
+}

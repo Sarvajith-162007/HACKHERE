@@ -9,12 +9,12 @@ pandas>=2.1.0
 numpy>=1.26.0
 pytest>=8.0.0
 
-# Phase 5E geospatial COG clipping (installed inside project-local .venv only):
+# Phase 5E geospatial COG clipping & Phase 5J readiness audit:
 rasterio>=1.5.2
 
 # Optional / future-phase dependencies (DO NOT install until needed):
 # imagehash>=4.3.1        # Optional alternative perceptual hashing (Phase 1 includes built-in Pillow dHash)
 # scikit-learn>=1.4.0     # Evaluation metrics in future phase
-# torch>=2.4.0            # GPU training (RTX 5050, 8 GB VRAM) in future phase
-# torchvision>=0.19.0     # Vision backbones in future phase
-# timm>=1.0.0             # Pretrained biodiversity models in future phase
+# torch>=2.4.0            # GPU training (RTX 2050, 4 GB VRAM) in Stage 2+
+# torchvision>=0.19.0     # Vision backbones in Stage 2+
+# timm>=1.0.0             # Pretrained biodiversity models in Stage 2+

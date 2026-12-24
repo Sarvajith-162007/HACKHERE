@@ -1,0 +1,362 @@
+{
+  "artifact_version": "stage8c-v1.0.0",
+  "generated_at_utc": "2026-12-24T15:36:43.225162+00:00",
+  "selection_rationale": "Validation-selected site-held-out configurations from Stage 8B, prioritized for unseen-site generalization.",
+  "dataset_reference": {
+    "name": "Western Ghats Annotated Soundscape Dataset (Project Dhvani / BirdCLEF 2024 subset)",
+    "region": "Kodaikanal & Valparai, Tamil Nadu, India (Lat ~10.3, Lon ~77.2)",
+    "split_regime": "site_heldout",
+    "train_split_path": "datasets/phase8/splits/site_heldout/train.csv",
+    "train_sites": 31,
+    "train_recordings": 852,
+    "train_segments": 13277
+  },
+  "class_labels": [
+    "asfblu1",
+    "barfly1",
+    "blrwar1",
+    "brbfly2",
+    "brcful1",
+    "chbeat1",
+    "crbsun2",
+    "crfbar1",
+    "dafbab1",
+    "emedov2",
+    "grecou1",
+    "grefla1",
+    "grehor1",
+    "grejun2",
+    "grewar3",
+    "grnwar1",
+    "grtdro1",
+    "inbrob1",
+    "indwhe1",
+    "insbab1",
+    "lblwar1",
+    "maghor2",
+    "mawthr1",
+    "moipig1",
+    "orhthr1",
+    "plaflo1",
+    "putbab1",
+    "rewbul",
+    "scamin3",
+    "sohmyn1",
+    "spepic1",
+    "spodov",
+    "sqtbul1",
+    "vefnut1",
+    "vehpar1",
+    "wbbfly1",
+    "whbwoo2",
+    "whcbar1",
+    "yebbul3"
+  ],
+  "num_classes": 39,
+  "species_details": [
+    {
+      "index": 0,
+      "ebird_code": "asfblu1",
+      "scientific_name": "Irena puella",
+      "common_name": "Asian Fairy-bluebird"
+    },
+    {
+      "index": 1,
+      "ebird_code": "barfly1",
+      "scientific_name": "Ficedula nigrorufa",
+      "common_name": "Black-and-orange Flycatcher"
+    },
+    {
+      "index": 2,
+      "ebird_code": "blrwar1",
+      "scientific_name": "Acrocephalus dumetorum",
+      "common_name": "Blyth's Reed Warbler"
+    },
+    {
+      "index": 3,
+      "ebird_code": "brbfly2",
+      "scientific_name": "Muscicapa muttui",
+      "common_name": "Brown-breasted Flycatcher"
+    },
+    {
+      "index": 4,
+      "ebird_code": "brcful1",
+      "scientific_name": "Alcippe poioicephala",
+      "common_name": "Brown-cheeked Fulvetta"
+    },
+    {
+      "index": 5,
+      "ebird_code": "chbeat1",
+      "scientific_name": "Merops leschenaulti",
+      "common_name": "Chestnut-headed Bee-eater"
+    },
+    {
+      "index": 6,
+      "ebird_code": "crbsun2",
+      "scientific_name": "Leptocoma minima",
+      "common_name": "Crimson-backed Sunbird"
+    },
+    {
+      "index": 7,
+      "ebird_code": "crfbar1",
+      "scientific_name": "Psilopogon malabaricus",
+      "common_name": "Malabar Barbet"
+    },
+    {
+      "index": 8,
+      "ebird_code": "dafbab1",
+      "scientific_name": "Dumetia atriceps",
+      "common_name": "Dark-fronted Babbler"
+    },
+    {
+      "index": 9,
+      "ebird_code": "emedov2",
+      "scientific_name": "Chalcophaps indica",
+      "common_name": "Asian Emerald Dove"
+    },
+    {
+      "index": 10,
+      "ebird_code": "grecou1",
+      "scientific_name": "Centropus sinensis",
+      "common_name": "Greater Coucal"
+    },
+    {
+      "index": 11,
+      "ebird_code": "grefla1",
+      "scientific_name": "Chrysocolaptes guttacristatus",
+      "common_name": "Greater Flameback"
+    },
+    {
+      "index": 12,
+      "ebird_code": "grehor1",
+      "scientific_name": "Buceros bicornis",
+      "common_name": "Great Hornbill"
+    },
+    {
+      "index": 13,
+      "ebird_code": "grejun2",
+      "scientific_name": "Gallus sonneratii",
+      "common_name": "Gray Junglefowl"
+    },
+    {
+      "index": 14,
+      "ebird_code": "grewar3",
+      "scientific_name": "Phylloscopus trochiloides",
+      "common_name": "Greenish Warbler"
+    },
+    {
+      "index": 15,
+      "ebird_code": "grnwar1",
+      "scientific_name": "Phylloscopus nitidus",
+      "common_name": "Green Warbler"
+    },
+    {
+      "index": 16,
+      "ebird_code": "grtdro1",
+      "scientific_name": "Dicrurus paradiseus",
+      "common_name": "Greater Racket-tailed Drongo"
+    },
+    {
+      "index": 17,
+      "ebird_code": "inbrob1",
+      "scientific_name": "Larvivora brunnea",
+      "common_name": "Indian Blue Robin"
+    },
+    {
+      "index": 18,
+      "ebird_code": "indwhe1",
+      "scientific_name": "Zosterops palpebrosus",
+      "common_name": "Indian White-eye"
+    },
+    {
+      "index": 19,
+      "ebird_code": "insbab1",
+      "scientific_name": "Pomatorhinus horsfieldii",
+      "common_name": "Indian Scimitar-Babbler"
+    },
+    {
+      "index": 20,
+      "ebird_code": "lblwar1",
+      "scientific_name": "Phylloscopus magnirostris",
+      "common_name": "Large-billed Leaf Warbler"
+    },
+    {
+      "index": 21,
+      "ebird_code": "maghor2",
+      "scientific_name": "Ocyceros griseus",
+      "common_name": "Malabar Gray Hornbill"
+    },
+    {
+      "index": 22,
+      "ebird_code": "mawthr1",
+      "scientific_name": "Myophonus horsfieldii",
+      "common_name": "Malabar Whistling-Thrush"
+    },
+    {
+      "index": 23,
+      "ebird_code": "moipig1",
+      "scientific_name": "Ducula badia",
+      "common_name": "Mountain Imperial-Pigeon"
+    },
+    {
+      "index": 24,
+      "ebird_code": "orhthr1",
+      "scientific_name": "Geokichla citrina",
+      "common_name": "Orange-headed Thrush"
+    },
+    {
+      "index": 25,
+      "ebird_code": "plaflo1",
+      "scientific_name": "Dicaeum concolor",
+      "common_name": "Nilgiri Flowerpecker"
+    },
+    {
+      "index": 26,
+      "ebird_code": "putbab1",
+      "scientific_name": "Pellorneum ruficeps",
+      "common_name": "Puff-throated Babbler"
+    },
+    {
+      "index": 27,
+      "ebird_code": "rewbul",
+      "scientific_name": "Pycnonotus jocosus",
+      "common_name": "Red-whiskered Bulbul"
+    },
+    {
+      "index": 28,
+      "ebird_code": "scamin3",
+      "scientific_name": "Pericrocotus flammeus",
+      "common_name": "Orange Minivet"
+    },
+    {
+      "index": 29,
+      "ebird_code": "sohmyn1",
+      "scientific_name": "Gracula indica",
+      "common_name": "Southern Hill Myna"
+    },
+    {
+      "index": 30,
+      "ebird_code": "spepic1",
+      "scientific_name": "Picumnus innominatus",
+      "common_name": "Speckled Piculet"
+    },
+    {
+      "index": 31,
+      "ebird_code": "spodov",
+      "scientific_name": "Streptopelia chinensis",
+      "common_name": "Spotted Dove"
+    },
+    {
+      "index": 32,
+      "ebird_code": "sqtbul1",
+      "scientific_name": "Hypsipetes ganeesa",
+      "common_name": "Square-tailed Bulbul"
+    },
+    {
+      "index": 33,
+      "ebird_code": "vefnut1",
+      "scientific_name": "Sitta frontalis",
+      "common_name": "Velvet-fronted Nuthatch"
+    },
+    {
+      "index": 34,
+      "ebird_code": "vehpar1",
+      "scientific_name": "Loriculus vernalis",
+      "common_name": "Vernal Hanging-Parrot"
+    },
+    {
+      "index": 35,
+      "ebird_code": "wbbfly1",
+      "scientific_name": "Cyornis pallidipes",
+      "common_name": "White-bellied Blue Flycatcher"
+    },
+    {
+      "index": 36,
+      "ebird_code": "whbwoo2",
+      "scientific_name": "Dryocopus javensis",
+      "common_name": "White-bellied Woodpecker"
+    },
+    {
+      "index": 37,
+      "ebird_code": "whcbar1",
+      "scientific_name": "Psilopogon viridis",
+      "common_name": "White-cheeked Barbet"
+    },
+    {
+      "index": 38,
+      "ebird_code": "yebbul3",
+      "scientific_name": "Iole indica",
+      "common_name": "Yellow-browed Bulbul"
+    }
+  ],
+  "preprocessing": {
+    "channels": "mono (downmixed by mean if >1 channel)",
+    "window_size_s": 5.0,
+    "min_trailing_window_s": 2.0,
+    "expected_sample_rate_hz": 32000,
+    "bandpass_fmin_hz": 0,
+    "bandpass_fmax_hz": 15000,
+    "embedding_normalization": "L2-normalized"
+  },
+  "models": {
+    "perch_v2": {
+      "role": "primary",
+      "artifact_file": "perch_v2_classifier.joblib",
+      "artifact_size_bytes": 226508,
+      "backbone_name": "Perch v2",
+      "backbone_version": "Perch v2 (pb, TF SavedModel)",
+      "embedding_dim": 1536,
+      "expected_sample_rate_hz": 32000,
+      "expected_window_length_s": 5.0,
+      "classifier_config": {
+        "architecture": "OneVsRestClassifier(LogisticRegression)",
+        "C": 0.1,
+        "class_weight": "balanced",
+        "solver": "lbfgs",
+        "max_iter": 1000,
+        "random_state": 42
+      },
+      "thresholds": {
+        "segment": 0.5,
+        "recording": 0.7
+      },
+      "recording_aggregation": "max_pool_across_valid_segments"
+    },
+    "birdnet_v3": {
+      "role": "secondary",
+      "artifact_file": "birdnet_v3_classifier.joblib",
+      "artifact_size_bytes": 189651,
+      "backbone_name": "BirdNET 3.0",
+      "backbone_version": "BirdNET v3.0 (pt, fp32)",
+      "embedding_dim": 1280,
+      "expected_sample_rate_hz": 32000,
+      "expected_window_length_s": 5.0,
+      "internal_backbone_window_s": 3.0,
+      "classifier_config": {
+        "architecture": "OneVsRestClassifier(LogisticRegression)",
+        "C": 1.0,
+        "class_weight": "balanced",
+        "solver": "lbfgs",
+        "max_iter": 1000,
+        "random_state": 42
+      },
+      "thresholds": {
+        "segment": 0.3,
+        "recording": 0.7
+      },
+      "recording_aggregation": "max_pool_across_valid_segments"
+    }
+  },
+  "package_versions": {
+    "fastapi": "0.168.4",
+    "uvicorn": "0.58.0",
+    "python-multipart": "0.0.37",
+    "joblib": "1.6.0",
+    "scikit-learn": "1.10.0",
+    "numpy": "2.5.5",
+    "soundfile": "0.14.0",
+    "birdnet": "1.8.0",
+    "torch": "2.14.1+cu126",
+    "tensorflow": "2.22.1"
+  }
+}

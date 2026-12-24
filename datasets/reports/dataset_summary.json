@@ -1,0 +1,14 @@
+{
+  "schema_version": "1.0",
+  "phase": 1,
+  "status": "initialized_no_images_downloaded",
+  "total_images": 0,
+  "by_kingdom": {
+    "animals": 0,
+    "plants": 0
+  },
+  "by_category": {},
+  "by_dataset_source": {},
+  "species_count": 0,
+  "notes": "No dataset downloads have been performed in Phase 1."
+}

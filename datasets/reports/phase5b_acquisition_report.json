@@ -1,0 +1,33 @@
+{
+  "schema_version": "5b.geoenv.1",
+  "phase": "5B_western_ghats_geospatial_environmental_acquisition",
+  "generated_at_utc": "2026-12-21T05:55:00+00:00",
+  "batch_budget_cap_mb": 50.0,
+  "total_bytes": 43843775,
+  "total_mb": 41.813,
+  "within_50mb_budget": true,
+  "total_files_valid": 10,
+  "total_failures_logged": 0,
+  "category_file_counts": {
+    "terrain": 2,
+    "forest_habitat": 2,
+    "environmental": 6
+  },
+  "nasa_power_stations_ok": 16,
+  "nasa_power_rows": 1040,
+  "duplicates_found": 0,
+  "aquatic_rasters_downloaded": 0,
+  "videos_downloaded": 0,
+  "cdla_downloaded": 0,
+  "outputs": [
+    "datasets/metadata/phase5b_dataset_manifest.csv",
+    "datasets/metadata/phase5b_geospatial_coverage.csv",
+    "datasets/metadata/phase5b_environmental_coverage.csv",
+    "datasets/metadata/phase5b_licence_audit.csv",
+    "datasets/reports/phase5b_download_report.csv",
+    "datasets/metadata/phase5b_duplicate_audit.csv",
+    "datasets/reports/phase5b_acquisition_failures.csv",
+    "datasets/reports/phase5b_acquisition_report.json",
+    "datasets/reports/phase5b_acquisition_report.md"
+  ]
+}

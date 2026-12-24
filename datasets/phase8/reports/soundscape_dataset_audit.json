@@ -1,0 +1,222 @@
+{
+  "soundscape_dir": "datasets/audio/soundscape_data",
+  "total_files_on_disk": 1115,
+  "total_size_gb": 8.84,
+  "metadata_files_present": {
+    "annotation.csv": true,
+    "species.csv": true,
+    "recording_location.txt": true,
+    "description.pdf": true
+  },
+  "unmatched_filenames": [],
+  "unreadable_audio_files": [],
+  "sample_rates_hz": {
+    "32000": 1115
+  },
+  "channels": {
+    "1": 1115
+  },
+  "total_duration_hours": 79.07,
+  "duration_min_median_max_s": [
+    240.0,
+    240.0,
+    299.99
+  ],
+  "unique_site_codes_from_filenames": 45,
+  "site_code_counts": {
+    "001": 284,
+    "002": 10,
+    "003": 26,
+    "004": 15,
+    "005": 14,
+    "006": 13,
+    "007": 19,
+    "008": 15,
+    "009": 28,
+    "010": 18,
+    "011": 10,
+    "012": 15,
+    "013": 13,
+    "014": 18,
+    "015": 22,
+    "016": 9,
+    "017": 27,
+    "018": 24,
+    "019": 34,
+    "020": 15,
+    "021": 7,
+    "022": 26,
+    "023": 16,
+    "024": 15,
+    "025": 19,
+    "026": 17,
+    "027": 20,
+    "028": 26,
+    "029": 25,
+    "030": 11,
+    "031": 22,
+    "032": 16,
+    "033": 22,
+    "034": 26,
+    "035": 21,
+    "036": 20,
+    "037": 18,
+    "038": 19,
+    "039": 16,
+    "040": 18,
+    "041": 7,
+    "042": 22,
+    "043": 22,
+    "044": 32,
+    "045": 23
+  },
+  "date_range_from_filenames": [
+    "20181128",
+    "20210114"
+  ],
+  "exact_sha256_duplicate_groups": 0,
+  "duplicate_examples": [],
+  "ready_for_phase_b_segmentation": true,
+  "blocker": null,
+  "recording_location_summary": "Kodaikanal (Palani Hills) & Valparai (Anamalai Hills), Tamil Nadu, Western Ghats, India (approx Lat 10.3, Lon 77.2; July 2018 - Jan 2021)",
+  "species_in_species_csv": 116,
+  "species_with_annotations": 116,
+  "total_annotations": 30324,
+  "annotated_recordings": 1115,
+  "unannotated_recordings": 0,
+  "missing_audio_files_referenced_in_annotations": [],
+  "unmapped_species_codes": [
+    "????"
+  ],
+  "invalid_timestamps_count": 761,
+  "invalid_timestamps_examples": [
+    {
+      "row": 4813,
+      "file": "WGH_0116_001_20181201_090000.flac",
+      "start": 3.1,
+      "end": 3.1,
+      "file_dur": 299.99021875
+    },
+    {
+      "row": 12104,
+      "file": "WGH_0342_005_20200313_073000.flac",
+      "start": 183.3,
+      "end": 183.3,
+      "file_dur": 240.0
+    },
+    {
+      "row": 12404,
+      "file": "WGH_0360_006_20201219_091000.flac",
+      "start": 55.1,
+      "end": 55.1,
+      "file_dur": 240.0
+    },
+    {
+      "row": 12526,
+      "file": "WGH_0367_007_20200310_165500.flac",
+      "start": 16.7,
+      "end": 16.7,
+      "file_dur": 240.0
+    },
+    {
+      "row": 12528,
+      "file": "WGH_0367_007_20200310_165500.flac",
+      "start": 24.8,
+      "end": 24.8,
+      "file_dur": 240.0
+    }
+  ],
+  "annotation_duration_min_median_max_s": [
+    0.0,
+    0.6,
+    12.0
+  ],
+  "files_with_any_overlap": 238,
+  "files_with_cross_species_overlap": 197,
+  "cross_species_overlap_pairs": 1449,
+  "species_ge_10_recordings": 49,
+  "species_ge_5_recordings": 54,
+  "species_lt_5_recordings": 62,
+  "top_10_species_by_annotations": [
+    {
+      "ebird_code": "gyhcaf1",
+      "scientific_name": "Culicicapa ceylonensis",
+      "common_name": "Gray-headed Canary-Flycatcher",
+      "annotation_count": 4411,
+      "recording_count": 152,
+      "unique_site_count": 7
+    },
+    {
+      "ebird_code": "rewbul",
+      "scientific_name": "Pycnonotus jocosus",
+      "common_name": "Red-whiskered Bulbul",
+      "annotation_count": 3958,
+      "recording_count": 172,
+      "unique_site_count": 18
+    },
+    {
+      "ebird_code": "crfbar1",
+      "scientific_name": "Psilopogon malabaricus",
+      "common_name": "Malabar Barbet",
+      "annotation_count": 1910,
+      "recording_count": 23,
+      "unique_site_count": 9
+    },
+    {
+      "ebird_code": "whcbar1",
+      "scientific_name": "Psilopogon viridis",
+      "common_name": "White-cheeked Barbet",
+      "annotation_count": 1743,
+      "recording_count": 59,
+      "unique_site_count": 32
+    },
+    {
+      "ebird_code": "mawthr1",
+      "scientific_name": "Myophonus horsfieldii",
+      "common_name": "Malabar Whistling-Thrush",
+      "annotation_count": 1396,
+      "recording_count": 113,
+      "unique_site_count": 34
+    },
+    {
+      "ebird_code": "lblwar1",
+      "scientific_name": "Phylloscopus magnirostris",
+      "common_name": "Large-billed Leaf Warbler",
+      "annotation_count": 1108,
+      "recording_count": 77,
+      "unique_site_count": 22
+    },
+    {
+      "ebird_code": "crbsun2",
+      "scientific_name": "Leptocoma minima",
+      "common_name": "Crimson-backed Sunbird",
+      "annotation_count": 1070,
+      "recording_count": 43,
+      "unique_site_count": 16
+    },
+    {
+      "ebird_code": "plaflo1",
+      "scientific_name": "Dicaeum concolor",
+      "common_name": "Nilgiri Flowerpecker",
+      "annotation_count": 977,
+      "recording_count": 34,
+      "unique_site_count": 19
+    },
+    {
+      "ebird_code": "yebbul3",
+      "scientific_name": "Iole indica",
+      "common_name": "Yellow-browed Bulbul",
+      "annotation_count": 915,
+      "recording_count": 41,
+      "unique_site_count": 21
+    },
+    {
+      "ebird_code": "barfly1",
+      "scientific_name": "Ficedula nigrorufa",
+      "common_name": "Black-and-orange Flycatcher",
+      "annotation_count": 758,
+      "recording_count": 91,
+      "unique_site_count": 5
+    }
+  ]
+}

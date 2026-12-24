@@ -1,0 +1,41 @@
+{
+  "schema_version": "5f.acquisition.2",
+  "phase": "5F_poomale_controlled_extraction",
+  "generated_at_utc": "2026-12-21T07:03:07+00:00",
+  "status": "metadata_extracted_image_binaries_not_embedded",
+  "incoming_packages_found": 1,
+  "project_id": "2006208",
+  "project_name": "Poomale",
+  "licence_verified": "CC0 (project metadata, project images, and 1,650/1,650 rows)",
+  "metadata_files_extracted": 7,
+  "extracted_metadata_bytes": 1284841,
+  "extracted_metadata_mb": 1.2253,
+  "total_metadata_rows": 1650,
+  "bucket_counts": {
+    "accepted_blank": 25,
+    "accepted_metadata_only": 1615,
+    "excluded": 8,
+    "unlabelled": 2
+  },
+  "total_images_acquired_accepted": 0,
+  "total_images_acquired_unlabelled": 0,
+  "total_images_verified_on_disk": 0,
+  "total_excluded_or_quarantined": 8,
+  "total_storage_bytes": 1284841,
+  "total_storage_mb": 1.2253,
+  "videos_acquired": 0,
+  "cdla_acquired": 0,
+  "non_commercial_acquired": 0,
+  "protected_assets_modified": false,
+  "outputs": [
+    "datasets/reports/phase5f_package_inspection_report.md",
+    "datasets/metadata/phase5f_camera_trap_manifest.csv",
+    "datasets/reports/phase5f_excluded_records.csv",
+    "datasets/metadata/phase5f_licence_audit.csv",
+    "datasets/metadata/phase5f_species_coverage.csv",
+    "datasets/metadata/phase5f_geographic_coverage.csv",
+    "datasets/reports/phase5f_metadata_quality_report.json",
+    "datasets/reports/phase5f_acquisition_report.md",
+    "datasets/reports/phase5f_acquisition_report.json"
+  ]
+}

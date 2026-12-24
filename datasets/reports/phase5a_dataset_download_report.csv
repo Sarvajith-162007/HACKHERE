@@ -1,0 +1,16 @@
+dataset_id,dataset_name,category_codes,source_repository,doi_or_identifier,licence_normalized,acquisition_group,files_valid,files_failed,total_bytes,total_mb,total_records_or_members,status
+DS_ZENODO_TREEGHATSDATA,TreeGhatsData — Taxonomic and ecological database of trees of Western Ghats,D;G;I,Zenodo,10.5281/zenodo.1193620,CC-BY,newly_acquired,1,0,833138,0.7945,2580,acquired_complete
+DS_ZENODO_WG_FLORA,ChecklistOfWGFlora,D;E,Zenodo,10.5281/zenodo.8400056,CC-BY,newly_acquired,1,0,966932,0.9221,11,acquired_complete
+DS_DRYAD_WG_REPTILES,"Elevational gradients of reptiles: Western Ghats, India",D;E;G;H,Dryad,10.5061/dryad.vx0k6djq3,CC0,newly_acquired,0,4,0,0.0,0,failed
+DS_DRYAD_WG_FROGS,Diversifying in the mountains: spatio-temporal diversification of frogs in the Western Ghats,D;E;H;K,Dryad,10.5061/dryad.8kprr4xv4,CC0,newly_acquired,0,3,0,0.0,0,failed
+DS_DRYAD_WG_HORNBILLS,"Conservation status survey of hornbills (Bucerotidae) in the Western Ghats, India",D;E;G;H,Dryad,10.5061/dryad.63s7r,CC0,newly_acquired,0,2,0,0.0,0,failed
+DS_DRYAD_WG_FLOWERING,Mass flowering and flowering asynchrony in a seasonal herbaceous community (Western Ghats),G;H;I,Dryad,10.5061/dryad.h9w0vt4w0,CC0,newly_acquired,0,4,0,0.0,0,failed
+DS_DRYAD_TIGERS_INDIA_CT,Ten year camera trap dataset of tigers in India,E;H;J,Dryad,10.5061/dryad.bcc2fqzd2,CC0,newly_acquired,0,4,0,0.0,0,failed
+DS_GBIF_BISLE_FROG,"Bisle Frog Watch: Long-term Amphibian Observations from the Western Ghats, India",D;E;G;H;J,GBIF / Gubbi Labs,10.15468/e9wesz,CC-BY,newly_acquired,1,0,9500,0.0091,254,acquired_complete
+DS_GBIF_MANAR_NILGIRIS,"Vegetation survey of plant species within Manar estate region in the southern Nilgiris, India",D;E;G;H,GBIF / Nature Conservation Foundation,10.15468/4d6jj2,CC-BY,newly_acquired,1,0,49837,0.0475,1111,acquired_complete
+DS_GRIIS_INDIA,Global Register of Introduced and Invasive Species — India (GRIIS),D;I;K,GBIF / IUCN ISSG,10.15468/uvnf8m,CC-BY,newly_acquired,1,0,71664,0.0683,2176,acquired_complete
+DS_GBIF_VALPARAI_SEED_PRED,"Valparai Plateau rainforest trees & mammal/bird visitors seed predation experiment (WG, 2020)",D;E;G;I,GBIF / Nature Conservation Foundation,10.15468/utzvkm,CC-BY,newly_acquired,1,0,32675,0.0312,779,acquired_complete
+DS_CAMTRAPASIA_TABULAR,CamTrapAsia: tropical forest vertebrate communities from 239 camera trapping studies (tabular),D;E;G;H;I,Zenodo,10.5281/zenodo.10780971,CC-BY,newly_acquired,3,0,1269467,1.2107,5167,acquired_complete
+DS_ZENODO_WG_BUTTERFLIES,Butterfly distribution along latitudinal & habitat gradients of the Western Ghats,D;E;G;H,Zenodo / Check List,10.15560/8.6.1197,CC-BY,newly_acquired,1,0,1270791,1.2119,1,acquired_complete
+DS_GLOBI_INTERACTIONS,Global Biotic Interactions (GloBI) — 22 target species,D;I,GloBI API,10.5281/zenodo.3950589,CC-BY,newly_acquired,2,0,7724696,7.3668,3872,acquired_complete
+DS_WIKIPEDIA_EN_TEXT,English Wikipedia REST API — 2 missing plant summaries,D,Wikimedia Foundation,Wikipedia REST v1,CC-BY-SA,newly_acquired,2,0,1453,0.0014,2,acquired_complete

@@ -281,3 +281,95 @@
 ### Deferred (Awaiting Explicit Approval)
 - Next controlled camera-trap acquisition (`CT5G_FIGSHARE_TRAIT_32737458` `27.41 MB`, `CT5G_ZENODO_BORNEO_6627707` metadata XLSX `68.86 MB`, or additional WildINTEL batches).
 - Preprocessing, dataset splitting, model training, or UI development.
+
+## Stage 1 – Environment Alignment & Leakage-Resistant Splits (2026-12-23)
+
+### Completed
+- Aligned [configs/training_config.yaml](../configs/training_config.yaml) and [requirements.txt](../requirements.txt) with verified local hardware (`NVIDIA GeForce RTX 2050`, `4 GB VRAM`, `16 GB RAM`, `Windows 11`, `batch_size: 16`, `mixed_precision: true`).
+- Installed `rasterio 1.5.2` (`affine 3.0.1`) in the active Python 3.13.5 environment so `tests/test_phase5j_readiness_audit.py` passes (`82 passed, 1 deselected` across all 22 test files).
+- Attempted CUDA 12.6 PyTorch upgrade (`torch 2.14.1+cu126`, 2.6 GB wheel); aborted with `[Errno 28] No space left on device` because `C:` has only `1.31 GB` free (`D:` has `225.86 GB` free). Active environment retains `torch 2.14.1+cpu` (`cuda_available: False`); Stage 2 GPU acceleration requires a project-local `.venv` on `D:`.
+- Implemented [stage1_split_pipeline.py](../src/preprocessing/stage1_split_pipeline.py) and [test_stage1_split_pipeline.py](../tests/test_stage1_split_pipeline.py) to generate leakage-resistant 70/15/15 grouped splits:
+  - **Animals images (`3,461`):** `train=2,420`, `validation=521`, `test=520` (`leakage_check_passed=True`, `0` insufficient species, Spain WildINTEL strictly excluded).
+  - **Plants images (`784`):** `train=548`, `validation=118`, `test=118` (`leakage_check_passed=True`, `0` insufficient species).
+  - **Animal audio (`106` unique originals, `106/106` 1:1 linked to Phase 3D-1 derived MP3s):** `train=76`, `validation=16`, `test=14` (`leakage_check_passed=True`; 5 low-sample species with 1–3 recordings flagged in `insufficient_species`).
+- Generated `datasets/splits/{animals,plants,audio}_{train,validation,test}.csv` and [stage1_split_report.json](../datasets/reports/stage1_split_report.json).
+
+### Deferred (Awaiting Explicit Approval)
+- Stage 2: DINOv2 frozen visual embedding baseline and BirdNET 3.0 audio baseline pipelines.
+
+## Stage 2 – Environment, DINOv2 Visual Baseline & BirdNET 3.0 Audio Baseline (2026-12-23)
+
+### Completed
+- **Phase A (D: `.venv` & CUDA GPU):** Created `D:\OotyHacks\HACKHERE\.venv` using `D:` temp/cache, installed `torch 2.14.1+cu126`, `torchvision 0.29.1+cu126`, `torchaudio 2.11.0+cu126`, `timm 1.0.32`, `scikit-learn 1.10.0`, `birdnet 1.8.0`, `rasterio 1.5.2`, and `pytest 9.2.0` without modifying system Python. Verified CUDA execution on `NVIDIA GeForce RTX 2050`.
+- **Phase B (DINOv2 `vit_small` Baseline):** Implemented [classification_metrics.py](../src/evaluation/classification_metrics.py), [evaluation_report.py](../src/evaluation/evaluation_report.py), [dinov2_baseline.py](../src/training/dinov2_baseline.py), [animal_training.py](../src/training/animal_training.py), [plant_training.py](../src/training/plant_training.py), and [test_dinov2_baseline.py](../tests/test_dinov2_baseline.py).
+  - **Animals Test (18 spp, 520 images):** Accuracy `0.9038`, Macro F1 `0.9049`, Weighted F1 `0.9035`, Top-3 `0.9731` (peak VRAM `154.03 MB`).
+  - **Plants Test (4 spp, 118 images):** Accuracy `0.9831`, Macro F1 `0.9830`, Weighted F1 `0.9832`, Top-3 `0.9915` (peak VRAM `154.09 MB`).
+- **Phase C (BirdNET 3.0 Baseline):** Implemented [birdnet_baseline.py](../src/training/birdnet_baseline.py) and [test_birdnet_baseline.py](../tests/test_birdnet_baseline.py). Extracted 1,280-dim embeddings (`106/106` valid encoded) and `1,535` segment predictions (`model_version: 3.0`), with quality/silence checks (`1/106` flagged) and chunked recovery for `inat_snd_275571971_1418795.mp3`.
+  - **Evaluated 4 sufficient-sample species (14 test clips):** Accuracy `0.5714`, Macro F1 `0.3974`, Top-3 `1.0000` (*Halcyon smyrnensis* F1 `0.9231`, *Panthera pardus* F1 `0.6667`; 5 low-sample species excluded from 3-way evaluation).
+
+### Deferred (Awaiting Explicit Approval)
+- Stage 3: Late fusion, quality-gated novelty scoring, and HDBSCAN clustering.
+
+## Stage 3 – Quality-Gated Novelty Discovery & Ecological Correlation (2026-12-23)
+
+### Completed
+- Created [novelty_config.yaml](../configs/novelty_config.yaml) with empirically calibrated quality, novelty, HDBSCAN, and ecological correlation thresholds.
+- Implemented [quality_gates.py](../src/evaluation/quality_gates.py) (visual resolution, Laplacian blur variance, embedding norm/NaN; audio duration, RMS, clipping, SNR proxy, segment validity), [novelty_scorer.py](../src/evaluation/novelty_scorer.py) (TRAIN-only prototypes + Ledoit-Wolf Mahalanobis + VALIDATION-calibrated 4-state triage), [novelty_clustering.py](../src/evaluation/novelty_clustering.py) (independent-modality HDBSCAN on L2-normalized embeddings), [ecological_correlator.py](../src/evaluation/ecological_correlator.py) (provenance-preserving GloBI, ESA WorldCover 10m, Copernicus DEM 90m, NASA POWER, taxonomy), and [stage3_pipeline.py](../src/evaluation/stage3_pipeline.py).
+- Generated Stage 3 outputs: `datasets/reports/stage3_{animals,plants,audio}_novelty_results.csv`, `datasets/reports/stage3_novelty_report.{json,md}`, and PCA/distribution plots (`stage3_{animals,plants,audio}_embeddings_pca.png`, `stage3_novelty_score_distributions.png`).
+- Added offline tests in [test_stage3_novelty_pipeline.py](../tests/test_stage3_novelty_pipeline.py).
+
+### Deferred (Awaiting Explicit Approval)
+- Stage 4: Application/API/UI integration or Perch v2 comparative audio experiment.
+
+## Stage 4 – Biodiversity Investigation Dashboard & API (2026-12-23)
+
+### Completed
+- **Scientific Integrity Audits:** Clarified `frame_rms_dynamic_range_db` in [quality_gates.py](../src/evaluation/quality_gates.py) as an uncalibrated 90th-vs-10th-percentile 50ms frame RMS dynamic range (not a calibrated SNR), and explicitly tagged GloBI & taxonomy in [ecological_correlator.py](../src/evaluation/ecological_correlator.py) as `evidence_scope: "species_level"` vs `observation_level` for WorldCover/DEM/NASA POWER.
+- **Backend & Assistant:** Implemented [data_service.py](../app/backend/data_service.py) (cached read-only Stage 3 loader), [explanation_assistant.py](../app/backend/explanation_assistant.py) (evidence-cited, non-hallucinating explainer), and [api.py](../app/backend/api.py) (FastAPI REST endpoints).
+- **Dashboard UI:** Implemented [dashboard.py](../app/frontend/dashboard.py) (5 tabs: Overview, Visual Investigation, Audio Investigation with playback & spectrogram, Cluster Explorer with PCA plot, and Ecological Evidence) and [dashboard_guide.md](dashboard_guide.md).
+- **Tests:** Added [test_stage4_dashboard_api.py](../tests/test_stage4_dashboard_api.py) covering API endpoints, 404 handling, missing media/ecology, and GloBI species-level provenance.
+
+### Deferred (Awaiting Explicit Approval)
+- Perch v2 comparative audio experiment / Stage 5 field integration.
+
+## Stage 5 – Perch v2 Comparative Bioacoustic Experiment (2026-12-23)
+
+### Completed
+- **Perch v2 Setup:** Installed `tensorflow 2.22.1` into `D:\OotyHacks\HACKHERE\.venv` and cached the Perch v2 SavedModel (`379 MB`, `1,536-dim`, `32 kHz`, `5.0 s` segments, `14,795` iNat2024+FSD50K classes) on `D:\OotyHacks\.birdnet_appdata` via `birdnet.load_perch_v2(device="CPU")`.
+- **Extraction & Classification:** Implemented [perch_v2_baseline.py](../src/training/perch_v2_baseline.py) (`106/106` recordings encoded cleanly) and [audio_model_comparison.py](../src/evaluation/audio_model_comparison.py).
+  - **Perch v2 Test (4 evaluated spp, 14 clips):** Accuracy `0.6429`, Macro F1 `0.5750`, Weighted F1 `0.5929`, Top-3 `1.0000` (*Panthera pardus* F1 `1.0000`, *Duttaphrynus melanostictus* F1 `0.5000`, *Halcyon smyrnensis* F1 `0.8000`, *Pavo cristatus* `0.0000`).
+  - **BirdNET 3.0 Test (same splits):** Accuracy `0.5714`, Macro F1 `0.3974`, Weighted F1 `0.4908`, Top-3 `1.0000` (*Halcyon smyrnensis* F1 `0.9231`, *Panthera pardus* F1 `0.6667`).
+- **Dashboard & Tests:** Added `/audio/comparison` in [api.py](../app/backend/api.py), model comparison table & PCA plot in [dashboard.py](../app/frontend/dashboard.py), and [test_perch_v2_comparison.py](../tests/test_perch_v2_comparison.py).
+
+### Deferred (Awaiting Explicit Approval)
+- Stage 6: Field recording / camera-trap acquisition or production packaging.
+
+## Stage 6 – Western Ghats Field Data Expansion & Multimodal Acquisition (2026-12-23)
+
+### Completed
+- **Acquisition Pipeline & Audit:** Audited Phase 3E, 5F, 5G, and 5H pipelines; confirmed `0` legally reusable (`CC0`/`CC-BY`/`CC-BY-SA`), unauthenticated Indian/WG raw camera-trap JPEG binaries exist (Poomale metadata-only, GBIF `IN` `MACHINE_OBSERVATION` returns Smithsonian museum specimens or Xeno-canto NC spectrograms, LILA held `CDLA`, WII `CC-BY-NC`).
+- **Western Ghats Field & Multimodal Acquisition:** Implemented [stage6_wg_acquisition.py](../src/dataset/stage6_wg_acquisition.py) and [test_stage6_wg_acquisition.py](../tests/test_stage6_wg_acquisition.py), acquiring verified `CC0`/`CC-BY`/`CC-BY-SA` Western Ghats (`8.0–21.5°N, 72.5–77.5°E`) Amphibia, Mammalia, Insecta, and paired photo+sound observations into `datasets/phase6/` without modifying Stage 1/2 splits or BirdNET/Perch v2 outputs.
+- **Reports:** Generated `datasets/phase6/multimodal_observations.{csv,jsonl}` and `datasets/reports/stage6_coverage_report.{json,md}`.
+
+### Deferred (Awaiting Explicit Approval)
+- Stage 7: Re-splitting / retraining / dual-model audio routing with Stage 6 expanded corpus.
+
+## Stage 7 – Expanded Dataset Integration, Dual-Model Evaluation & Multimodal Dashboard (2026-12-23)
+
+### Completed
+- **Leakage-Safe Expanded Splits:** Implemented [stage7_expanded_splits.py](../src/preprocessing/stage7_expanded_splits.py) integrating `106` Stage 1 + `75` Stage 6 Western Ghats recordings (`181` total across `44` species; `train=142`, `validation=21`, `test=18`; `8` species eligible for 3-way evaluation; `36` low-sample species flagged in `insufficient_species`; Stage 1 held-out test set preserved untouched).
+- **Dual-Model Expanded Audio Evaluation & Novelty:** Implemented [stage7_dual_audio_eval.py](../src/training/stage7_dual_audio_eval.py) evaluating BirdNET 3.0 (`1,280-dim`) and Perch v2 (`1,536-dim`) independently on the expanded splits, plus independent novelty scoring & HDBSCAN clustering (`datasets/reports/stage7_*`).
+- **Multimodal Paired Dashboard:** Added `list_paired_multimodal()` in [data_service.py](../app/backend/data_service.py), `/multimodal/paired` endpoints in [api.py](../app/backend/api.py), Tab `F. Multimodal Paired (23)` in [dashboard.py](../app/frontend/dashboard.py) (late evidence correlation only), and [test_stage7_multimodal.py](../tests/test_stage7_multimodal.py).
+
+### Deferred (Awaiting Explicit Approval)
+- Stage 8: Production deployment / dual-model audio routing / field camera-trap integration.
+
+## Stage 8A – Western Ghats Annotated Soundscape Training & Evaluation (2026-12-24)
+
+### Completed
+- **Phase A (Soundscape Audit):** Audited all `1,115` `.flac` files (`8.84 GB`, `79.07` hours, `32,000 Hz` mono, `240.0–299.99 s`, `0` corrupt, `0` SHA-256 duplicates, `45` site codes `001`–`045`) and `30,324` annotations across `116` bird species (`datasets/phase8/reports/soundscape_dataset_audit.{json,md}`, `soundscape_species_distribution.csv`).
+- **Phase B (Multilabel Segmentation & QC):** Implemented [phase8_soundscape_segments.py](../src/dataset/phase8_soundscape_segments.py) generating `16,581` valid 5.0 s windows (`2,244` multilabel) across `1,114` recordings while excluding `761` zero/negative-duration rows and `22` unmapped `"????"` rows (`datasets/phase8/segments/soundscape_segments.csv`, `soundscape_segmentation_qc.json`).
+- **Phase C (Leakage-Safe Splits):** Implemented [phase8_soundscape_splits.py](../src/preprocessing/phase8_soundscape_splits.py) creating `recording_heldout` (`780/167/167` recordings, `47` eligible species, `69` excluded) and `site_heldout` (`31/7/7` sites, `39` eligible species, `77` excluded), with `0` cross-dataset SHA-256 duplicates vs Stages 1–7 (`datasets/phase8/reports/phase8_split_leakage_report.json`).
+- **Phases D–E (Separate Feature Extraction):** Implemented [phase8_feature_extraction.py](../src/training/phase8_feature_extraction.py) and extracted `16,581 / 16,581` valid embeddings independently for **BirdNET 3.0** (`1,280` dims, `521.96 s` on GPU) and **Perch v2** (`1,536` dims, `3,162.76 s` on CPU).
+- **Phases F–I (Multilabel Evaluation & Visualizations):** Implemented [phase8_multilabel_eval.py](../src/training/phase8_multilabel_eval.py) comparing `logistic_regression`, `random_forest`, and `svm_calibrated` with validation-only threshold calibration. `logistic_regression` won on validation Macro F1 in all 4 `(model, regime)` settings. On `recording_heldout` test (`167` recordings, `2,689` segments), Perch v2 led segment-level (`Macro F1 0.2061`, `mAP 0.1942` vs BirdNET `0.1708`, `0.1652`) and recording-level `mAP` (`0.2805` vs `0.2562`), while BirdNET led recording-level `Macro F1` (`0.2389` vs `0.2160`). Both dropped sharply on `site_heldout` (`Seg Macro F1`: `0.0497` BirdNET / `0.0604` Perch v2). Generated `phase8_eval_report.{json,md}` and 8 PNG charts under `datasets/phase8/reports/`.
+- **Phase J (Tests):** Added [test_phase8_soundscape.py](../tests/test_phase8_soundscape.py).

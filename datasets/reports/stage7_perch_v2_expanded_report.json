@@ -1,0 +1,359 @@
+{
+  "model_version": "v2",
+  "embedding_dim": 1536,
+  "evaluated_species": [
+    "duttaphrynus_melanostictus",
+    "funambulus_palmarum",
+    "funambulus_tristriatus",
+    "halcyon_smyrnensis",
+    "panthera_pardus",
+    "pavo_cristatus",
+    "pseudophilautus_wynaadensis",
+    "ratufa_indica"
+  ],
+  "excluded_low_sample_species": [
+    "axis_axis",
+    "bos_taurus",
+    "bubalus_bubalis",
+    "canis_aureus",
+    "elephas_maximus",
+    "euphlyctis_cyanophlyctis",
+    "felis_catus",
+    "funambulus_sublineatus",
+    "gryllus_bimaculatus",
+    "hoplobatrachus_tigerinus",
+    "huechys_beata",
+    "hylarana_urbis",
+    "indopurana_cheeveeda",
+    "macaca_radiata",
+    "microhyla_laterite",
+    "muntiacus_vaginalis",
+    "nasikabatrachus_sahyadrensis",
+    "nyctibatrachus_humayuni",
+    "ottugia_cyanea",
+    "platylomia_amicta",
+    "pseudophilautus_kani",
+    "raorchestes_akroparallagi",
+    "raorchestes_anili",
+    "raorchestes_ghatei",
+    "raorchestes_glandulosus",
+    "raorchestes_jayarami",
+    "raorchestes_luteolus",
+    "raorchestes_ponmudi",
+    "raorchestes_tinniens",
+    "raorchestes_tuberohumerus",
+    "rusa_unicolor",
+    "semnopithecus_johnii",
+    "suncus_murinus",
+    "trombonia_pseudolinearis",
+    "uperodon_montanus",
+    "zosterops_palpebrosus"
+  ],
+  "best_hyperparams": {
+    "C": 1.0,
+    "class_weight": "balanced"
+  },
+  "validation_metrics": {
+    "num_samples": 20,
+    "accuracy": 0.5,
+    "macro_f1": 0.3506,
+    "weighted_f1": 0.429,
+    "per_class": {
+      "duttaphrynus_melanostictus": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 3
+      },
+      "funambulus_palmarum": {
+        "precision": 0.5,
+        "recall": 1.0,
+        "f1": 0.6667,
+        "support": 1
+      },
+      "funambulus_tristriatus": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 1
+      },
+      "halcyon_smyrnensis": {
+        "precision": 0.5556,
+        "recall": 0.8333,
+        "f1": 0.6667,
+        "support": 6
+      },
+      "panthera_pardus": {
+        "precision": 0.5,
+        "recall": 0.6667,
+        "f1": 0.5714,
+        "support": 3
+      },
+      "pavo_cristatus": {
+        "precision": 0.5,
+        "recall": 0.3333,
+        "f1": 0.4,
+        "support": 3
+      },
+      "pseudophilautus_wynaadensis": {
+        "precision": 0.5,
+        "recall": 0.5,
+        "f1": 0.5,
+        "support": 2
+      },
+      "ratufa_indica": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 1
+      }
+    },
+    "confusion_matrix": [
+      [
+        0,
+        0,
+        0,
+        2,
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        5,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        2,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        2,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    ],
+    "class_names": [
+      "duttaphrynus_melanostictus",
+      "funambulus_palmarum",
+      "funambulus_tristriatus",
+      "halcyon_smyrnensis",
+      "panthera_pardus",
+      "pavo_cristatus",
+      "pseudophilautus_wynaadensis",
+      "ratufa_indica"
+    ],
+    "top3_accuracy": 0.75
+  },
+  "test_metrics": {
+    "num_samples": 18,
+    "accuracy": 0.3889,
+    "macro_f1": 0.2143,
+    "weighted_f1": 0.3492,
+    "per_class": {
+      "duttaphrynus_melanostictus": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 3
+      },
+      "funambulus_palmarum": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 1
+      },
+      "funambulus_tristriatus": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 1
+      },
+      "halcyon_smyrnensis": {
+        "precision": 0.625,
+        "recall": 0.8333,
+        "f1": 0.7143,
+        "support": 6
+      },
+      "panthera_pardus": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 2
+      },
+      "pavo_cristatus": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 3
+      },
+      "pseudophilautus_wynaadensis": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 1
+      },
+      "ratufa_indica": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 1
+      }
+    },
+    "confusion_matrix": [
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        3,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        5,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        2,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        3,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    ],
+    "class_names": [
+      "duttaphrynus_melanostictus",
+      "funambulus_palmarum",
+      "funambulus_tristriatus",
+      "halcyon_smyrnensis",
+      "panthera_pardus",
+      "pavo_cristatus",
+      "pseudophilautus_wynaadensis",
+      "ratufa_indica"
+    ],
+    "top3_accuracy": 0.7778
+  },
+  "extraction_seconds": {
+    "train": 664.741,
+    "validation": 76.908,
+    "test": 693.688
+  }
+}

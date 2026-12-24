@@ -1,0 +1,223 @@
+{
+  "kingdom": "plants",
+  "backbone": "vit_small_patch14_dinov2.lvd142m",
+  "image_size": 224,
+  "embedding_dim": 384,
+  "device": "cuda",
+  "gpu_name": "NVIDIA GeForce RTX 2050",
+  "batch_size": 16,
+  "extraction_stats": {
+    "train": {
+      "num_images": 548,
+      "elapsed_seconds": 33.592,
+      "peak_vram_mb": 154.09
+    },
+    "validation": {
+      "num_images": 118,
+      "elapsed_seconds": 6.841,
+      "peak_vram_mb": 154.09
+    },
+    "test": {
+      "num_images": 118,
+      "elapsed_seconds": 6.65,
+      "peak_vram_mb": 154.09
+    }
+  },
+  "best_hyperparams": {
+    "C": 1.0,
+    "class_weight": null
+  },
+  "validation_search": [
+    {
+      "C": 0.1,
+      "class_weight": "None",
+      "val_accuracy": 0.9746,
+      "val_macro_f1": 0.9745
+    },
+    {
+      "C": 0.1,
+      "class_weight": "balanced",
+      "val_accuracy": 0.9746,
+      "val_macro_f1": 0.9745
+    },
+    {
+      "C": 1.0,
+      "class_weight": "None",
+      "val_accuracy": 1.0,
+      "val_macro_f1": 1.0
+    },
+    {
+      "C": 1.0,
+      "class_weight": "balanced",
+      "val_accuracy": 1.0,
+      "val_macro_f1": 1.0
+    },
+    {
+      "C": 5.0,
+      "class_weight": "None",
+      "val_accuracy": 1.0,
+      "val_macro_f1": 1.0
+    },
+    {
+      "C": 5.0,
+      "class_weight": "balanced",
+      "val_accuracy": 1.0,
+      "val_macro_f1": 1.0
+    },
+    {
+      "C": 10.0,
+      "class_weight": "None",
+      "val_accuracy": 1.0,
+      "val_macro_f1": 1.0
+    },
+    {
+      "C": 10.0,
+      "class_weight": "balanced",
+      "val_accuracy": 1.0,
+      "val_macro_f1": 1.0
+    },
+    {
+      "C": 25.0,
+      "class_weight": "None",
+      "val_accuracy": 0.9915,
+      "val_macro_f1": 0.9917
+    },
+    {
+      "C": 25.0,
+      "class_weight": "balanced",
+      "val_accuracy": 1.0,
+      "val_macro_f1": 1.0
+    }
+  ],
+  "validation_metrics": {
+    "num_samples": 118,
+    "accuracy": 1.0,
+    "macro_f1": 1.0,
+    "weighted_f1": 1.0,
+    "per_class": {
+      "asystasia_gangetica": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 30
+      },
+      "calotropis_gigantea": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 30
+      },
+      "hibiscus_rosa_sinensis": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 29
+      },
+      "mallotus_philippensis": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 29
+      }
+    },
+    "confusion_matrix": [
+      [
+        30,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        30,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        29,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        29
+      ]
+    ],
+    "class_names": [
+      "asystasia_gangetica",
+      "calotropis_gigantea",
+      "hibiscus_rosa_sinensis",
+      "mallotus_philippensis"
+    ],
+    "top3_accuracy": 1.0
+  },
+  "test_metrics": {
+    "num_samples": 118,
+    "accuracy": 0.9831,
+    "macro_f1": 0.983,
+    "weighted_f1": 0.9832,
+    "per_class": {
+      "asystasia_gangetica": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 30
+      },
+      "calotropis_gigantea": {
+        "precision": 1.0,
+        "recall": 0.9667,
+        "f1": 0.9831,
+        "support": 30
+      },
+      "hibiscus_rosa_sinensis": {
+        "precision": 1.0,
+        "recall": 0.9655,
+        "f1": 0.9825,
+        "support": 29
+      },
+      "mallotus_philippensis": {
+        "precision": 0.9355,
+        "recall": 1.0,
+        "f1": 0.9667,
+        "support": 29
+      }
+    },
+    "confusion_matrix": [
+      [
+        30,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        29,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        28,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        29
+      ]
+    ],
+    "class_names": [
+      "asystasia_gangetica",
+      "calotropis_gigantea",
+      "hibiscus_rosa_sinensis",
+      "mallotus_philippensis"
+    ],
+    "top3_accuracy": 0.9915
+  },
+  "checkpoint_path": "models/dinov2_vits14_plants_classifier.pkl"
+}

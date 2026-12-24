@@ -1,0 +1,42 @@
+{
+  "schema_version": "5c.preflight.1",
+  "phase": "5C_camera_trap_and_habitat_preflight",
+  "generated_at_utc": "2026-12-21T06:03:35+00:00",
+  "preflight_only": true,
+  "large_files_downloaded": 0,
+  "camera_trap_datasets_total": 16,
+  "camera_trap_decision_counts": {
+    "Approved for a future controlled download": 1,
+    "Requires authentication": 3,
+    "Requires explicit licence approval": 7,
+    "Duplicate or overlapping": 2,
+    "Unsuitable": 3
+  },
+  "habitat_datasets_total": 23,
+  "habitat_decision_counts": {
+    "Approved for a future controlled download": 15,
+    "Too large for current acquisition limits": 6,
+    "Requires explicit licence approval": 1,
+    "Unsuitable": 1
+  },
+  "verified_tile_totals_mb": {
+    "esa_worldcover_7_wg_tiles_mb": 540.41,
+    "jrc_gsw_8_wg_layer_tiles_mb": 201.61,
+    "hansen_4_remaining_wg_tiles_mb": 222.79,
+    "resolve_ecoregions_2017_mb": 142.33,
+    "cgls_lc100_2019_global_mb": 1633.97
+  },
+  "total_datasets_discovered": 39,
+  "outputs": [
+    "datasets/metadata/phase5c_camera_trap_master_inventory.csv",
+    "datasets/metadata/phase5c_camera_trap_licence_audit.csv",
+    "datasets/metadata/phase5c_camera_trap_coverage_matrix.csv",
+    "datasets/metadata/phase5c_habitat_dataset_inventory.csv",
+    "datasets/metadata/phase5c_habitat_licence_audit.csv",
+    "datasets/reports/phase5c_dataset_size_access_report.csv",
+    "datasets/metadata/phase5c_existing_dataset_overlap_report.csv",
+    "datasets/reports/phase5c_priority_acquisition_plan.md",
+    "datasets/reports/phase5c_discovery_report.json",
+    "datasets/reports/phase5c_discovery_report.md"
+  ]
+}

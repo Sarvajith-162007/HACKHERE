@@ -63,3 +63,10 @@ External Dataset Metadata (JSON / CSV / TSV / Directory Listings)
 - `src/evaluation/`: Classification metrics and evaluation reporting (not started).
 - `app/backend/` & `app/frontend/`: Discovery platform API and UI (not started).
 - Multimodal features (bioacoustics, live camera, video, unknown-pattern discovery) are out of scope for Phase 1.
+
+## Stage 8A Soundscape Multilabel Pipeline (Current Extension)
+
+- **Segmentation (`src/dataset/phase8_soundscape_segments.py`):** Converts `datasets/audio/soundscape_data/` (1,115 32 kHz mono FLAC recordings, 45 sites) into 16,581 valid 5.0 s multilabel windows preserving `recording_id`, `site_code`, time-frequency bounds (`min_low_freq_hz`, `max_high_freq_hz`), and excluding invalid (`end <= start`) and `"????"` annotations.
+- **Leakage-Safe Splits (`src/preprocessing/phase8_soundscape_splits.py`):** Enforces independent `recording_heldout` (47 eligible species) and `site_heldout` (39 eligible species) splits under `datasets/phase8/splits/`, verified against Stages 1–7 via SHA-256 (`0` cross-dataset duplicates).
+- **Separate Embedding Spaces (`src/training/phase8_feature_extraction.py`):** Extracts and persists BirdNET 3.0 (`1,280`-dim) and Perch v2 (`1,536`-dim) embeddings separately under `datasets/phase8/embeddings/`; embeddings are never concatenated.
+- **Multilabel Classification & Reporting (`src/training/phase8_multilabel_eval.py`):** Evaluates `OneVsRestClassifier(LogisticRegression)`, `RandomForestClassifier`, and `OneVsRestClassifier(CalibratedClassifierCV(LinearSVC))` with validation-only threshold calibration, reporting both segment-level and max-pooled recording-level metrics under `datasets/phase8/reports/`.

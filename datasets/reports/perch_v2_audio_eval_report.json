@@ -1,0 +1,177 @@
+{
+  "model_version": "v2",
+  "backend": "pb (TensorFlow SavedModel)",
+  "device": "CPU",
+  "sample_rate_hz": 32000,
+  "segment_duration_s": 5.0,
+  "embedding_dim": 1536,
+  "total_predictions_logged": 2560,
+  "extraction_stats": {
+    "train": {
+      "num_recordings": 76,
+      "valid_encoded": 76,
+      "unprocessable": 0,
+      "elapsed_seconds": 154.87
+    },
+    "validation": {
+      "num_recordings": 16,
+      "valid_encoded": 16,
+      "unprocessable": 0,
+      "elapsed_seconds": 67.969
+    },
+    "test": {
+      "num_recordings": 14,
+      "valid_encoded": 14,
+      "unprocessable": 0,
+      "elapsed_seconds": 72.261
+    }
+  },
+  "evaluated_species": [
+    "duttaphrynus_melanostictus",
+    "halcyon_smyrnensis",
+    "panthera_pardus",
+    "pavo_cristatus"
+  ],
+  "excluded_low_sample_species": [
+    "axis_axis",
+    "euphlyctis_cyanophlyctis",
+    "hoplobatrachus_tigerinus",
+    "macaca_radiata",
+    "zosterops_palpebrosus"
+  ],
+  "best_hyperparams": {
+    "C": 1.0,
+    "class_weight": null
+  },
+  "validation_metrics": {
+    "num_samples": 15,
+    "accuracy": 0.6,
+    "macro_f1": 0.4542,
+    "weighted_f1": 0.5133,
+    "per_class": {
+      "duttaphrynus_melanostictus": {
+        "precision": 0.5,
+        "recall": 0.3333,
+        "f1": 0.4,
+        "support": 3
+      },
+      "halcyon_smyrnensis": {
+        "precision": 0.6,
+        "recall": 1.0,
+        "f1": 0.75,
+        "support": 6
+      },
+      "panthera_pardus": {
+        "precision": 0.6667,
+        "recall": 0.6667,
+        "f1": 0.6667,
+        "support": 3
+      },
+      "pavo_cristatus": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 3
+      }
+    },
+    "confusion_matrix": [
+      [
+        1,
+        2,
+        0,
+        0
+      ],
+      [
+        0,
+        6,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        2,
+        0
+      ],
+      [
+        1,
+        1,
+        1,
+        0
+      ]
+    ],
+    "class_names": [
+      "duttaphrynus_melanostictus",
+      "halcyon_smyrnensis",
+      "panthera_pardus",
+      "pavo_cristatus"
+    ],
+    "top3_accuracy": 0.8
+  },
+  "test_metrics": {
+    "num_samples": 14,
+    "accuracy": 0.6429,
+    "macro_f1": 0.575,
+    "weighted_f1": 0.5929,
+    "per_class": {
+      "duttaphrynus_melanostictus": {
+        "precision": 1.0,
+        "recall": 0.3333,
+        "f1": 0.5,
+        "support": 3
+      },
+      "halcyon_smyrnensis": {
+        "precision": 0.6667,
+        "recall": 1.0,
+        "f1": 0.8,
+        "support": 6
+      },
+      "panthera_pardus": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 2
+      },
+      "pavo_cristatus": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 3
+      }
+    },
+    "confusion_matrix": [
+      [
+        1,
+        0,
+        0,
+        2
+      ],
+      [
+        0,
+        6,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        2,
+        0
+      ],
+      [
+        0,
+        3,
+        0,
+        0
+      ]
+    ],
+    "class_names": [
+      "duttaphrynus_melanostictus",
+      "halcyon_smyrnensis",
+      "panthera_pardus",
+      "pavo_cristatus"
+    ],
+    "top3_accuracy": 1.0
+  },
+  "checkpoint_path": "models/perch_v2_audio_classifier.pkl"
+}
